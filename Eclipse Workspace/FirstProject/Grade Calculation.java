@@ -16,8 +16,11 @@ public class GradeCalculation
         double finaldemonstration= 89.0
         // lines above tell computer what each variable is equal to use double for decimals
         finalgrade = (classparticipation*.15)+(guidedexplorations*.20)+(quizzess*.25)+(projects*.30)+(finaldemonstration*.20)
+       //add each grade to weight 
         answer=(finalgrade/5)
+        //divide by amount to get average
         System.out.println(answer)
+        //print out answer to user
 
         
     }
