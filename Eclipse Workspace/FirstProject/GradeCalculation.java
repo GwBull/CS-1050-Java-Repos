@@ -17,9 +17,9 @@ public class GradeCalculation
         // lines above tell computer what each variable is equal to use double for decimals
         double finalgrade = (classparticipation*.15)+(guidedexplorations*.20)+(quizzes*.25)+(projects*.30)+(finaldemonstration*.20);
        //add each grade to weight 
-       double Answer=(finalgrade/5);
+       double Finalgrade=(finalgrade/5);
         //divide by amount to get average
-        System.out.println(Answer);
+        System.out.println(Finalgrade);
         //print out answer to user
 
     }
