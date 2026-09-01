@@ -9,19 +9,19 @@ public class GradeCalculation
 {
     public static void main(String[] args)
     // tell computer what each grade is equal to 
-    { double classparticipation = 90.0
-        double guidedexplorations = 87.0
-        double quizzes = 56.0
-        double projects = 100.0
-        double finaldemonstration= 89.0
+    { double classparticipation = 90.0;
+        double guidedexplorations = 87.0;
+        double quizzes = 56.0;
+        double projects = 100.0;
+        double finaldemonstration= 89.0;
         // lines above tell computer what each variable is equal to use double for decimals
-        finalgrade = (classparticipation*.15)+(guidedexplorations*.20)+(quizzess*.25)+(projects*.30)+(finaldemonstration*.20)
+        double finalgrade = (classparticipation*.15)+(guidedexplorations*.20)+(quizzes*.25)+(projects*.30)+(finaldemonstration*.20);
        //add each grade to weight 
-        answer=(finalgrade/5)
+       double Answer=(finalgrade/5);
         //divide by amount to get average
-        System.out.println(answer)
+        System.out.println(Answer);
         //print out answer to user
 
-        
     }
+}
 
