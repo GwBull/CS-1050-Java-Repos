@@ -1,5 +1,5 @@
 
-public class CS1050M02 
+public class LO6MathCharStrings 
 { 
 	
 	public static void main(String[] args)
