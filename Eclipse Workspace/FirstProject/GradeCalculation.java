@@ -15,7 +15,7 @@ public class GradeCalculation
         double projects = 100.0;
         double finaldemonstration= 89.0;
         // lines above tell computer what each variable is equal to use double for decimals
-        double finalgrade = (classparticipation*.15) + (guidedexplorations*.20) + (quizzes*.25) + (projects*.30) + (finaldemonstration*.20);
+        double finalgrade = classparticipation*.15 + guidedexplorations*.20 + quizzes*.25 + projects*.30 + finaldemonstration*.20;
        //add each grade to weight 
        double Finalgrade=(finalgrade/5);
         //divide by amount to get average
