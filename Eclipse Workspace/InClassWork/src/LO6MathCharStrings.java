@@ -1,4 +1,6 @@
 
+
+import java.util.Scanner;
 public class LO6MathCharStrings 
 { 
 	
@@ -12,6 +14,8 @@ public class LO6MathCharStrings
 	String firstName= "George";
 	
 	int stringlength = firstName.length();
+	
+	Scanner input  = new Scanner  
 	
 	}
 
