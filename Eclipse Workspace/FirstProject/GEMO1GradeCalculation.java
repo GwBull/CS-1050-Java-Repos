@@ -5,7 +5,7 @@
  *  The program will calculate a final grade for this class based on the category weights 
  */
 
-public class GradeCalculation
+public class GEMO1GradeCalculation
 {
     public static void main(String[] args)
     // tell computer what each grade is equal to 
