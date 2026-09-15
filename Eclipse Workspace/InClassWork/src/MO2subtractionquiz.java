@@ -19,7 +19,7 @@
 	    // 3. Prompt the student to answer "what is number1 – number2?"
 	    System.out.print
 	      ("What is " + number1 + " - " + number2 + "? ");
-	    Scanner input = new Scanner(System.in);
+	    Scanner input = new Scanner(System.in);j
 	    int answer = input.nextInt();
 
 	    // 4. Grade the answer and display the result
