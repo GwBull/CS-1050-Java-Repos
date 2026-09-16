@@ -15,7 +15,9 @@ public class LO6MathCharStrings
 	
 	int stringlength = firstName.length();
 	
-	Scanner input  = new Scanner  
+
+	
+	
 	
 	}
 
