@@ -1,10 +1,25 @@
 
+import java.util.Scanner;
+
 public class madlib
 {
 
 	public static void main(String[] args)
 	{
-		// TODO Auto-generated method stub
+		Scanner KeyboardInput = new Scanner(System.in);
+
+		System.out.println("Please enter a first name: ");
+
+		Scanner KeyboardInput = new Scanner(System.in);
+
+		System.out.println("Please enter a last name: ");
+
+		Scanner KeyboardInput = new Scanner(System.in);
+
+		System.out.println("Please enter a last name: ");
+
+
+
 
 	}
 
