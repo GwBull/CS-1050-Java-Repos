@@ -38,7 +38,7 @@ public class madlib
 		
 		Scanner KeyboardInputAdjective = new Scanner(System.in);
 
-		System.out.println("Please enter a Adjective: ");
+		System.out.println("Please enter an Adjective: ");
 		
 		String Adjective = KeyboardInputAdjective.next();
 		
@@ -50,15 +50,17 @@ public class madlib
 		
 		Scanner KeyboardInputFavorite = new Scanner(System.in);
 
-		System.out.println("Please enter your Favorite letter ");
+		System.out.println("Please enter your Favorite letter: ");
 		
 		char Favorite = KeyboardInputFavorite.next() .charAt(0);
 		
 		// uses the first character in the input this is a char data type that is in position zero which is the first one 
 		
-		System.out.println("Once upon a time, "+First +" " + Last + " was " +Ing+"through the "+Place+" with a "+Noun+". It was a very funny day. Their favorite letter was "+Favorite+"");
+		System.out.println("Once upon a time, "+First +" " + Last + " was " +Ing+ "through the "+Place+" with a "+Noun+". It was a very funny day. Their favorite letter was "+Favorite+"");
 
+		// this is concatenate by joining together text and variables that were 
 		
+
 		
 
 		
