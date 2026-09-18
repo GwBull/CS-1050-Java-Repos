@@ -11,6 +11,7 @@ public class GradeCalc {
         final double quizzessweight = .20;
         final double projectsweight = .20;
         final double finaldemoweight = .20;
+
         //Name our constants for the weights of each category these should not change 
 
         Scanner keyboardInput = new Scanner(System.in);
@@ -20,6 +21,7 @@ public class GradeCalc {
         System.out.println("Please enter your name: ");
 
         String name = keyboardInput.nextLine()
+        
         // this take the input from the next line and assigns it to the variable name
 
         System.out.println("Please enter class participation grade: ");
@@ -81,7 +83,7 @@ public class GradeCalc {
             // if the grade is greter than 90 its an A that achieved and then goes down 
             //else if are so we can check the next category
 
-            System.out.prinln("students name: " + name);
+            System.out.println("students name: " + name);
 
             // this outputs the students name using concatonation 
 
