@@ -49,7 +49,7 @@ public class GradeCalc {
         double totalprojectgrade = projectsgrade * projectsweight;
         double totaldemograde = finaldemograde * finaldemoweight;
 
-        // calculated each grad eby multiplying grade achived by the weight 
+        // calculated each grade by multiplying grade achived by the weight 
 
         double classgrade = totalparticipationgrade + totalguidedgrade + totalquizgrade + totalprojectgrade + totaldemograde;
 
@@ -78,7 +78,7 @@ public class GradeCalc {
 
             // this if statment decides what letter grade is acchived and assigns that to classlettergrade
             // this is done by chekcing the classgrade an dcomparing to grade categories
-            // if the grade is greter than 90 its an A that achieved and then goes down 
+            // if the grade is greater than 90 its an A that achieved and then goes down 
             //else if are so we can check the next category
 
             System.out.prinln("students name: " + name);
