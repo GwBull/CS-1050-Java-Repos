@@ -38,7 +38,6 @@ public class madlib
 		
 		String Place = KeyboardInput.next();
 		
-
 		System.out.println("Please enter your Favorite letter: ");
 		
 		char Favorite = KeyboardInput.next() .charAt(0);
