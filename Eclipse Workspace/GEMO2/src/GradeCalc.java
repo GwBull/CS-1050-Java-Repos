@@ -19,8 +19,7 @@ public class GradeCalc {
         
         System.out.println("Please enter your name: ");
 
-        String name = keyboardInput.nextLine();
-
+        String name = keyboardInput.nextLine()
         // this take the input from the next line and assigns it to the variable name
 
         System.out.println("Please enter class participation grade: ");
@@ -50,7 +49,54 @@ public class GradeCalc {
         double totalprojectgrade = projectsgrade * projectsweight;
         double totaldemograde = finaldemograde * finaldemoweight;
 
-        // 
+        // calculated each grad eby multiplying grade achived by the weight 
+
+        double classgrade = totalparticipationgrade + totalguidedgrade + totalquizgrade + totalprojectgrade + totaldemograde;
+
+        // this calculates student final grade by adding all of them together
+
+        if (classgrade >= 90) {
+
+            classgradeletter = "A";
+
+            else if (classgrade >= 80) {
+
+                classgradeletter = "B";
+            
+            else if (classgrade >= 70)   {
+
+                classgradeletter = "C";
+
+            else if (classgrade >= 60) {
+
+                classgradeletter = "D";
+
+            else 
+
+                classgradeletter="F"
+            }
+
+            // this if statment decides what letter grade is acchived and assigns that to classlettergrade
+            // this is done by chekcing the classgrade an dcomparing to grade categories
+            // if the grade is greter than 90 its an A that achieved and then goes down 
+            //else if are so we can check the next category
+
+            System.out.prinln("students name: " + name);
+
+            // this outputs the students name using concatonation 
+
+            System.out.println("students final grade is: " + classgrade);
+
+            // this outputs the stduewnts final class grade in percent
+        
+            System.out.println("students letter grade is: " + classgradeletter);
+
+            // this outputs the letter grade
+
+
+            }
+            }
+        }
 
 
 
