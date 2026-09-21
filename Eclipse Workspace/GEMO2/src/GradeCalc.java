@@ -16,11 +16,11 @@ public class GradeCalc {
 
         Scanner keyboardInput = new Scanner(System.in);
 
-        // tells the computer everytime we want to take input in we will use keybaord input 
+        // tells the computer every time we want to take input in we will use keyboard input 
         
         System.out.println("Please enter your name: ");
 
-        String name = keyboardInput.nextLine()
+        String name = keyboardInput.nextLine();
         
         // this take the input from the next line and assigns it to the variable name
 
@@ -59,27 +59,27 @@ public class GradeCalc {
 
         if (classgrade >= 90) {
 
-            classgradeletter = "A";
+            classgradeletter = "A";}
 
             else if (classgrade >= 80) {
 
-                classgradeletter = "B";
+                classgradeletter = "B";}
             
             else if (classgrade >= 70)   {
 
-                classgradeletter = "C";
+                classgradeletter = "C";}
 
             else if (classgrade >= 60) {
 
-                classgradeletter = "D";
+                classgradeletter = "D";}
 
             else 
 
-                classgradeletter="F"
+                classgradeletter="F";
             }
 
-            // this if statment decides what letter grade is achieved and assigns that to classlettergrade
-            // this is done by chekcing the classgrade and comparing to grade categories
+            // this if statement decides what letter grade is achieved and assigns that to classlettergrade
+            // this is done by checking the classgrade and comparing to grade categories
             // if the grade is greater than 90 its an A that achieved and then goes down 
             //else if are so we can check the next category
 
