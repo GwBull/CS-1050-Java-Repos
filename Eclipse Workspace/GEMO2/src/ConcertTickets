@@ -40,9 +40,9 @@ public class ConcertTickets {
                 system.out.println("you have selected a invalid section please try again")
             }
 
-        // If statement that checks if th esystem is valid the Lab asked to determine if its valid 
-        // if user enter the the worng charecter this should check it
-        // we explicility casted it to be a Char above so it should work 
+        // If statement that checks if the system is valid the Lab asked to determine if its valid 
+        // if user enter the the wrong character this should check it
+        // we explicitly casted it to be a Char above so it should work 
 
         system.out.println("please enetr the Row number 1-60");
 
@@ -75,23 +75,23 @@ public class ConcertTickets {
 
                 system.out.println("invalid row number!")
 
-            // this if statment checks what the row number is based on the number input 
-            // after it checked that it assigns price based =what was slected
+            // this if statement checks what the row number is based on the number input 
+            // after it checked that it assigns price based on what was selected
             // if its invvalid it will say invlaid using else 
-            // this uses ifs to check and assing the price 
+            // this uses ifs to check and assigning the price 
 
         
         system.out.println("the section you selcted is" + seatsection)
 
-        // prints the section the user selcted back out 
+        // prints the section the user selected back out 
         
         system.out.println("the row number you chose is" + rownumber)
 
-        // prints out the row number the user selcted back out
+        // prints out the row number the user selected back out
 
         system.out.println("the price of your ticket is" + rowprice)
 
-        // prints out the prrice of the selcted row back out 
+        // prints out the prrice of the selected row back out 
 
 
         }
