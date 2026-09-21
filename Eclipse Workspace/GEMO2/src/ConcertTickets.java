@@ -89,15 +89,15 @@ public class ConcertTickets {
             // this uses ifs to check and assigning the price 
 
         
-        System.out.println("the section you selected is"+seatsection);
+        System.out.println("the section you selected is " + seatsection);
 
         // prints the section the user selected back out 
         
-        System.out.println("the row number you chose is" + rownumber);
+        System.out.println("the row number you chose is " + rownumber);
 
         // prints out the row number the user selected back out
 
-        System.out.println("the price of your ticket is" + rowprice);
+        System.out.println("the price of your ticket is " + rowprice);
 
         // prints out the price of the selected row back out 
 
@@ -112,4 +112,3 @@ public class ConcertTickets {
 
 
     }
-}
