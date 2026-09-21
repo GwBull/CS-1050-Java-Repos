@@ -44,7 +44,7 @@ public class ConcertTickets {
         // if user enter the the wrong character this should check it
         // we explicitly casted it to be a Char above so it should work 
 
-        system.out.println("please enetr the Row number 1-60");
+        system.out.println("please enter the Row number 1-60");
 
         // gets the row number from the user
 
