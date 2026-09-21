@@ -1,0 +1,81 @@
+
+import java.util.Scanner;
+
+public class ConcertTickets {
+
+    public static void main (String[] args) {
+
+        System.out.println("Please enter the Section Character (F,C,S,U):  ");
+
+        //m prompt user for input of seat section 
+
+        Scanner KeyboardInput = new Scanner(System.in);
+
+        Char seatsection = KeyboardIinput.nextln();
+
+        // assign the character inputed from the user as the users seat section
+
+        Char seatsection = character.toUpperCase();
+
+        // makes Character inputed uppercase
+
+        if (seatsection == "F") {
+
+            system.out.println("you have selected valid Section F")
+
+            else if (seatsection == "C")
+
+                system.out.println("you have selected valid Section C")
+
+            else if (seatsection == "S")
+
+                system.out.println("you have selected valid Section S")
+            
+            else if (seatsection == "U")
+
+                system.out.println("you have selected valid section U")
+            
+            else 
+
+                system.out.println("you have selected a invalid section please try again")
+            }
+
+        // If statement that checks if th esystem is valid the Lab asked to determine if its valid 
+        // if user enter the the worng charecter this should check it
+        // we explicility casted it to be a Char above so it should work 
+
+        system.out.println("please enetr the Row number 1-60");
+
+        // gets the row number from the user
+
+        Scanner keyboardInput = new Scanner(System.in);
+
+        double rownnumber = keyboardInput.nextln();
+
+        // get user input of row for in a double form
+
+        if (rownumber >= 15)){
+
+            system.out.println("Price for this ticket is 450$")
+
+            int rowprice = 450;
+
+            else if (rownumber <= 30 && rownumber > 15 )
+                system.out.println("the price for this ticket is 300$")
+
+                int rowprice = 300;
+
+            else if ()
+        }
+
+        
+
+
+
+
+
+
+
+
+    }
+}
