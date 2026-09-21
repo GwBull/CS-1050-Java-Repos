@@ -11,29 +11,29 @@ public class ConcertTickets {
 
         Scanner KeyboardInput = new Scanner(System.in);
 
-        char seatsection = KeyboardInput.nextln();
+        char seatsection = KeyboardInput.next().charAt(0);
 
         // assign the character inputed from the user as the users seat section
 
-        char seatsection = character.toUpperCase();
+        seatsection = Character.toUpperCase();
 
         // makes Character inputed uppercase
 
-        if (seatsection == "F") {
+        if (seatsection == 'F') {
 
             system.out.println("you have selected valid Section F");
             
         }
 
-            else if (seatsection == "C")
+            else if (seatsection == 'C')
 
                 system.out.println("you have selected valid Section C");
 
-            else if (seatsection == "S")
+            else if (seatsection == 'S')
 
                 system.out.println("you have selected valid Section S");
             
-            else if (seatsection == "U")
+            else if (seatsection == 'U')
 
                 system.out.println("you have selected valid section U");
             
@@ -63,22 +63,21 @@ public class ConcertTickets {
 
             int rowprice = 200;}
 
-            else if (rownumber <= 30 && rownumber >= 16 )
-                System.out.println("the price for this ticket is 300$");
+            else if (rownumber <= 30 && rownumber >= 16 ){
+                System.out.println(" price for this ticket is 300$");
 
                 int rowprice = 300;}
 
-            else if (rownumber <= 15 )
+            else if (rownumber <= 15 ){
 
                 System.out.println("the price of this ticket is 450$");
 
                 int rowprice = 450;}
             
-            else 
+            else {
 
-                system.out.println("invalid row number!");
-           
-                
+                system.out.println("invalid row number!");}
+
 
             // this if statement checks what the row number is based on the number input 
             // after it checked that it assigns price based on what was selected
@@ -86,22 +85,20 @@ public class ConcertTickets {
             // this uses ifs to check and assigning the price 
 
         
-        system.out.println("the section you selcted is" + seatsection)
+        System.out.println("the section you selected is"+seatsection);
 
         // prints the section the user selected back out 
         
-        system.out.println("the row number you chose is" + rownumber)
+        System.out.println("the row number you chose is" + rownumber);
 
         // prints out the row number the user selected back out
 
-        system.out.println("the price of your ticket is" + rowprice)
+        System.out.println("the price of your ticket is" + rowprice);
 
         // prints out the price of the selected row back out 
 
 
         }
-
-        
 
 
 
