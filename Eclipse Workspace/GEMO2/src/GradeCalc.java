@@ -29,7 +29,7 @@ public class GradeCalc {
 
         String name = keyboardInput.nextLine();
         
-        // this take the input from the next line and assigns it to the variable name
+        // this takes the input from the next line and assigns it to the variable name
 
         System.out.println("Please enter class participation grade: ");
 
@@ -68,6 +68,8 @@ public class GradeCalc {
 
        // this makes class grade letter a variable outside of the if
         // this is so its in the whole program not just within that scope 
+        // so we can overwrite it when deciding what grade is earned 
+        //within this if statment 
 
         if (classgrade >= 90) {
 
@@ -91,8 +93,11 @@ public class GradeCalc {
             }
 
             // this if statement decides what letter grade is achieved and assigns that to classlettergrade
+    
             // this is done by checking the classgrade and comparing to grade categories
+    
             // if the grade is greater than 90 its an A that achieved and then goes down 
+    
             //else if are so we can check the next category
 
             System.out.println("students name: " + name);
