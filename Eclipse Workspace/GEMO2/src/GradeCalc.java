@@ -54,8 +54,13 @@ public class GradeCalc {
         // calculated each grade by multiplying grade achieved by the weight 
 
         double classgrade = totalparticipationgrade + totalguidedgrade + totalquizgrade + totalprojectgrade + totaldemograde;
+        
+        // this calculates the student final grade by adding them all up 
+        
+        Char classgradeletter = 'A';
 
-        // this calculates student final grade by adding all of them together
+       // this makes class grade letter a variable outside of the if
+        // this is so its in the whole program not just within that scope 
 
         if (classgrade >= 90) {
 
@@ -65,7 +70,7 @@ public class GradeCalc {
 
                 classgradeletter = "B";}
             
-            else if (classgrade >= 70)   {
+            else if (classgrade >= 70) {
 
                 classgradeletter = "C";}
 
