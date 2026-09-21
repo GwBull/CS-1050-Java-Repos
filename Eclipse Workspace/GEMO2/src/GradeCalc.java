@@ -1,0 +1,116 @@
+
+import java.util.Scanner;
+//import the scanner needed to take input in from the user
+
+public class GradeCalc {
+
+    public static void main(String[] args) {
+       
+       final double classparticipationweight = .15;
+        final double guidedexplorationweight = .20;
+        final double quizzessweight = .20;
+        final double projectsweight = .20;
+        final double finaldemoweight = .20;
+
+        //Name our constants for the weights of each category these should not change 
+
+        Scanner keyboardInput = new Scanner(System.in);
+
+        // tells the computer everytime we want to take input in we will use keybaord input 
+        
+        System.out.println("Please enter your name: ");
+
+        String name = keyboardInput.nextLine()
+        
+        // this take the input from the next line and assigns it to the variable name
+
+        System.out.println("Please enter class participation grade: ");
+
+        double classpartgrade = keyboardInput.nextDouble();
+
+        // this takes in input and assigns it a double value to classpartgrade
+        // this will be repeated for each category of grades
+
+        System.out.println("Please enter guided exploration grade: ");
+        double guidedgrade = keyboardInput.nextDouble();
+
+        System.out.println("Please enter quizzes grade: ");
+        double quizgrade = keyboardInput.nextDouble();
+
+        System.out.println("Please enter projects grade: ");
+        double projectsgrade = keyboardInput.nextDouble();
+
+        System.out.println("Please enter final demo grade: ");
+        double finaldemograde = keyboardInput.nextDouble();
+
+        // done with getting user input for grades 
+
+        double totalparticipationgrade = classpartgrade * classparticipationweight;
+        double totalguidedgrade = guidedgrade * guidedexplorationweight;
+        double totalquizgrade = quizgrade * quizzessweight;
+        double totalprojectgrade = projectsgrade * projectsweight;
+        double totaldemograde = finaldemograde * finaldemoweight;
+
+        // calculated each grade by multiplying grade achieved by the weight 
+
+        double classgrade = totalparticipationgrade + totalguidedgrade + totalquizgrade + totalprojectgrade + totaldemograde;
+
+        // this calculates student final grade by adding all of them together
+
+        if (classgrade >= 90) {
+
+            classgradeletter = "A";
+
+            else if (classgrade >= 80) {
+
+                classgradeletter = "B";
+            
+            else if (classgrade >= 70)   {
+
+                classgradeletter = "C";
+
+            else if (classgrade >= 60) {
+
+                classgradeletter = "D";
+
+            else 
+
+                classgradeletter="F"
+            }
+
+            // this if statment decides what letter grade is achieved and assigns that to classlettergrade
+            // this is done by chekcing the classgrade and comparing to grade categories
+            // if the grade is greater than 90 its an A that achieved and then goes down 
+            //else if are so we can check the next category
+
+            System.out.println("students name: " + name);
+
+            // this outputs the students name using concatonation 
+
+            System.out.println("students final grade is: " + classgrade);
+
+            // this outputs the students final class grade in percent
+        
+            System.out.println("students letter grade is: " + classgradeletter);
+
+            // this outputs the letter grade
+
+
+            }
+            }
+        }
+
+
+
+
+
+
+
+
+         
+
+
+
+    }
+
+}
