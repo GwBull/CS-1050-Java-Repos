@@ -96,9 +96,9 @@ public class GradeCalc {
             // this outputs the letter grade
 
 
-            }
-            }
-        }
+            
+}
+        
 
 
 
