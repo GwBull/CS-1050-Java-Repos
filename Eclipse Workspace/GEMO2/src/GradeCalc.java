@@ -1,5 +1,12 @@
+/*
+ *  Name: [George Bull]
+ *  Class: CS1050 T/TH)
+ *  Description: Guided Exploration 02      
+ *  The program will calculate a final grade for this class based on the category weights 
+ */
 
 import java.util.Scanner;
+
 //import the scanner needed to take input in from the user
 
 public class GradeCalc {
@@ -57,30 +64,30 @@ public class GradeCalc {
         
         // this calculates the student final grade by adding them all up 
         
-        Char classgradeletter = 'A';
+        char classgradeletter = 'A';
 
        // this makes class grade letter a variable outside of the if
         // this is so its in the whole program not just within that scope 
 
         if (classgrade >= 90) {
 
-            classgradeletter = "A";}
+            classgradeletter = 'A';}
 
             else if (classgrade >= 80) {
 
-                classgradeletter = "B";}
+                classgradeletter = 'B';}
             
             else if (classgrade >= 70) {
 
-                classgradeletter = "C";}
+                classgradeletter = 'C';}
 
             else if (classgrade >= 60) {
 
-                classgradeletter = "D";}
+                classgradeletter = 'D';}
 
             else 
 
-                classgradeletter="F";
+                classgradeletter = 'F';
             }
 
             // this if statement decides what letter grade is achieved and assigns that to classlettergrade
