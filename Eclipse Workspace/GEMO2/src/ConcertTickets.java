@@ -15,31 +15,31 @@ public class ConcertTickets {
 
         // assign the character inputed from the user as the users seat section
 
-        seatsection = Character.toUpperCase();
+        seatsection = Character.toUpperCase(seatsection);
 
-        // makes Character inputed uppercase
+        // makes Character inputed Upper case
 
         if (seatsection == 'F') {
 
-            system.out.println("you have selected valid Section F");
+            System.out.println("you have selected valid Section F");
             
         }
 
             else if (seatsection == 'C')
 
-                system.out.println("you have selected valid Section C");
+                System.out.println("you have selected valid Section C");
 
             else if (seatsection == 'S')
 
-                system.out.println("you have selected valid Section S");
+                System.out.println("you have selected valid Section S");
             
             else if (seatsection == 'U')
 
-                system.out.println("you have selected valid section U");
+                System.out.println("you have selected valid section U");
             
             else 
 
-                system.out.println("you have selected a invalid section please try again");
+                System.out.println("you have selected a invalid section please try again");
         
 
         // If statement that checks if the system is valid the Lab asked to determine if its valid 
@@ -47,13 +47,17 @@ public class ConcertTickets {
         // we explicitly casted it to be a Char above so it should work 
         
       
-        system.out.println("please enter the Row number 1-60");
+        int rowprice = 0;
+        
+        // int variables because of scope 
+        
+        System.out.println("please enter the Row number 1-60");
 
         // gets the row number from the user
 
         Scanner keyboardInput = new Scanner(System.in);
 
-        double rownumber = keyboardInput.nextln();
+        double rownumber = keyboardInput.nextDouble();
 
         // get user input of row for in a double form
 
@@ -61,22 +65,22 @@ public class ConcertTickets {
 
             System.out.println("Price for this ticket is 200$");
 
-            int rowprice = 200;}
+             rowprice = 200;}
 
             else if (rownumber <= 30 && rownumber >= 16 ){
                 System.out.println(" price for this ticket is 300$");
 
-                int rowprice = 300;}
+                 rowprice = 300;}
 
             else if (rownumber <= 15 ){
 
                 System.out.println("the price of this ticket is 450$");
 
-                int rowprice = 450;}
+                 rowprice = 450;}
             
             else {
 
-                system.out.println("invalid row number!");}
+                System.out.println("invalid row number!");}
 
 
             // this if statement checks what the row number is based on the number input 
