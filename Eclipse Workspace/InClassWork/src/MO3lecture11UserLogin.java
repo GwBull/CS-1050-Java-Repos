@@ -8,19 +8,21 @@ public class MO3lecture11UserLogin
 	{
 		Scanner Keyboardinput = new Scanner(System.in);
 		
+		//import scanner 
+		
 		String correctusername = "Test";
 		
-		// get correct username string 
+		// get correct user name string 
 		
 		String correctpassword  = "p@$$";
 		
 		// get correct password string 
 		
-		String username = "UserGuess";
+		String usernameguessed = "UserGuess";
 		
-		// user place holder for username 
+		// user place holder for user name 
 		
-		String password = "UserGuessPassword";
+		String passwordguessed = "UserGuessPassword";
 		
 		//  user place holder for password 
 		
@@ -33,26 +35,31 @@ public class MO3lecture11UserLogin
 			
 			System.out.println("Please enter a Username: ");
 		
-			username = Keyboardinput.next();
+			usernameguessed = Keyboardinput.next();
 			
 			System.out.println("Please enter a Password: ");
 			
-			password = Keyboardinput.next();
+			passwordguessed = Keyboardinput.next();
+			
+			attempts++;
+			
+			if (usernameguessed.equals(correctusername));
+			
+				System.out.println("Correct Username");
+				
+				if (passwordguessed.equals(correctpassword));
+				
+					System.out.println("Correct password");
+					
+			
+				// was only able to get the Loop to run once when the correct is entered for both 
+				
+				
+			
+			//
 			
 				
-				if (correctusername != username && correctpassword == password )
 				
-				System.out.println("Incorrect Username or password ");
-			
-				else if (correctusername == username && correctpassword != password )
-				
-				System.out.println("Incorrect Usernmae or password");
-			
-				else if (correctusername == username && correctpassword == password )
-				
-				System.out.println("Correct Password Unlocking");
-				
-				loginsuccess = true ;
 			}
 			
 		
