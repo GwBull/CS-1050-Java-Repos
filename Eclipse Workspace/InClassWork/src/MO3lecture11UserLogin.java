@@ -28,9 +28,11 @@ public class MO3lecture11UserLogin
 		
 		int attempts = 0;
 		
+		int attemptsallowed  = 3 ;
+		
 		boolean loginsuccess = false; 
 		
-		while (attempts <= 3 || loginsuccess)
+		while (attempts <= attemptsallowed || loginsuccess)
 		{
 			
 			System.out.println("Please enter a Username: ");
@@ -56,7 +58,7 @@ public class MO3lecture11UserLogin
 				
 				
 			
-			//
+			
 			
 				
 				
