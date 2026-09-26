@@ -1,3 +1,9 @@
+/*
+ *  Name: [George Bull]
+ *  Class: CS1050 T/TH)
+ *  Description: Guided Exploration 02      
+ *  The program will calculate a Concert ticket prices based on section 
+ */
 
 import java.util.Scanner;
 

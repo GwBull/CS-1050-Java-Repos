@@ -1,5 +1,12 @@
+/*
+ *  Name: [George Bull]
+ *  Class: CS1050 T/TH)
+ *  Description: Guided Exploration 02      
+ *  The program will calculate a final grade for this class based on the category weights 
+ */
 
 import java.util.Scanner;
+
 //import the scanner needed to take input in from the user
 
 public class GradeCalc {
@@ -22,7 +29,7 @@ public class GradeCalc {
 
         String name = keyboardInput.nextLine();
         
-        // this take the input from the next line and assigns it to the variable name
+        // this takes the input from the next line and assigns it to the variable name
 
         System.out.println("Please enter class participation grade: ");
 
@@ -54,33 +61,43 @@ public class GradeCalc {
         // calculated each grade by multiplying grade achieved by the weight 
 
         double classgrade = totalparticipationgrade + totalguidedgrade + totalquizgrade + totalprojectgrade + totaldemograde;
+        
+        // this calculates the student final grade by adding them all up 
+        
+        char classgradeletter = 'A';
 
-        // this calculates student final grade by adding all of them together
+       // this makes class grade letter a variable outside of the if
+        // this is so its in the whole program not just within that scope 
+        // so we can overwrite it when deciding what grade is earned 
+        //within this if statment 
 
         if (classgrade >= 90) {
 
-            classgradeletter = "A";}
+            classgradeletter = 'A';}
 
             else if (classgrade >= 80) {
 
-                classgradeletter = "B";}
+                classgradeletter = 'B';}
             
-            else if (classgrade >= 70)   {
+            else if (classgrade >= 70) {
 
-                classgradeletter = "C";}
+                classgradeletter = 'C';}
 
             else if (classgrade >= 60) {
 
-                classgradeletter = "D";}
+                classgradeletter = 'D';}
 
             else 
 
-                classgradeletter="F";
+                classgradeletter = 'F';
             }
 
             // this if statement decides what letter grade is achieved and assigns that to classlettergrade
+    
             // this is done by checking the classgrade and comparing to grade categories
+    
             // if the grade is greater than 90 its an A that achieved and then goes down 
+    
             //else if are so we can check the next category
 
             System.out.println("students name: " + name);
