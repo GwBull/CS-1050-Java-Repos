@@ -9,11 +9,13 @@ public class M03L12Lab2PowerMethod {
 
         // initialize scanner input for user input and equal to keyboardInput
 
+    system.out.println("welcome to the Power Program using A Method");
+
     System.out.println("Please enter the base number: ");
 
     int base = keyboardInput.nextInt();
 
-    //prompt user for the base and assign is to base 
+    //prompt user for the base and assign is to integer base  
 
     System.out.println("Please enter the exponent number: ");
 
@@ -23,7 +25,11 @@ public class M03L12Lab2PowerMethod {
 
     int solve = poweralgorithm (exponent , base);
 
+    // uses method power method to calculate a power of two numbers given 
+
     System.out.println("the asnwer to the base and exponents given are "+solve );
+
+    //prints out the asnwer 
 
     }
 
@@ -54,11 +60,13 @@ public class M03L12Lab2PowerMethod {
         // second time through the loop its multiplies itslef by itself like ot the power of two 
         // then that answer multiplied by the base for the third time and so on an so forth 
         // count get update and when the count is bigger than the exponent its stops 
-        // exponent is given to us by the user 
+        // exponent is given to us by the user and then used by the algortitm to create an output 
 
         
 
         return start 
+
+        // return start which is the answer back to main program 
 
 
     }
