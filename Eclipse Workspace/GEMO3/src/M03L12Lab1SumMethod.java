@@ -1,3 +1,7 @@
+
+
+
+
 import java.util.scanner;
 
 public class M03L12Lab1SumMethod {
@@ -23,7 +27,7 @@ num2 = keyboardInput.nextInt();
 //prompt user for the second number and assign is ot num2 
 
 
-answer = sSumOfTwoNumbers (num1, num2);
+answer = SumOfTwoNumbers (num1, num2);
 
 system.out.println("The sum of the two numbers is: " + answer);
 
