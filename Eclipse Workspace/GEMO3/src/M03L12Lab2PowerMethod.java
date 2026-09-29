@@ -9,7 +9,7 @@ public class M03L12Lab2PowerMethod {
 
         // initialize scanner input for user input and equal to keyboardInput
 
-    system.out.println("welcome to the Power Program using A Method");
+    System.out.println("welcome to the Power Program using A Method");
 
     System.out.println("Please enter the base number: ");
 
@@ -29,7 +29,7 @@ public class M03L12Lab2PowerMethod {
 
     System.out.println("the asnwer to the base and exponents given are "+solve );
 
-    //prints out the asnwer 
+    //prints out the answer 
 
     }
 
@@ -39,10 +39,10 @@ public class M03L12Lab2PowerMethod {
     {
         int start = 1;
 
-        // this is the starting number for the power mutiplication
+        // this is the starting number for the power multiplication
         // anything multiplied by one is itself so its the right starting point 
 
-        for (int count = 1; count <= exponent; count++); 
+        for (int count = 1; count <= exponent; count++) 
 
         
 
@@ -50,24 +50,25 @@ public class M03L12Lab2PowerMethod {
         // while count is less than or equal to exponent keep running through loop
         // update count
 
-        // each time through the loop[ it get multiplie by the base one more time 
+        // each time through the loop[ it get multiple by the base one more time 
         // second pass: start = (previous result) * base   (base to the power of 2)
         // third pass: start = (previous result) * base   (base to the power of 3)
 
-        start = start * Base;
+        start = start * base;
 
         // start is equal to one when multiplied by the base it will equal itself 
-        // second time through the loop its multiplies itslef by itself like ot the power of two 
+        // second time through the loop its multiplies itself by itself like to the power of two 
         // then that answer multiplied by the base for the third time and so on an so forth 
         // count get update and when the count is bigger than the exponent its stops 
-        // exponent is given to us by the user and then used by the algortitm to create an output 
+        // exponent is given to us by the user and then used by the algorithm to create an output 
 
         
 
-        return start 
+        return start;
 
         // return start which is the answer back to main program 
 
 
     }
+}
 
