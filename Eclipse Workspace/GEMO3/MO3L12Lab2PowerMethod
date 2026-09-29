@@ -1,0 +1,65 @@
+
+import java.util.Scanner;
+
+public class M03L12Lab2PowerMethod {
+
+    public static void main(String[] args) {
+
+        Scanner keyboardInput = new Scanner(System.in);
+
+        // initialize scanner input for user input and equal to keyboardInput
+
+    System.out.println("Please enter the base number: ");
+
+    int base = keyboardInput.nextInt();
+
+    //prompt user for the base and assign is to base 
+
+    System.out.println("Please enter the exponent number: ");
+
+    int exponent = keyboardInput.nextInt();
+
+    // prompt use for exponent input and assign it to exponent 
+
+    int solve = poweralgorithm (exponent , base);
+
+    System.out.println("the asnwer to the base and exponents given are "+solve );
+
+    }
+
+
+    public static int poweralgorithm (int exponent , int base) 
+
+    {
+        int start = 1;
+
+        // this is the starting number for the power mutiplication
+        // anything multiplied by one is itself so its the right starting point 
+
+        for (int count = 1; count <= exponent; count++); 
+
+        
+
+        // set count equal to one 
+        // while count is less than or equal to exponent keep running through loop
+        // update count
+
+        // each time through the loop[ it get multiplie by the base one more time 
+        // second pass: start = (previous result) * base   (base to the power of 2)
+        // third pass: start = (previous result) * base   (base to the power of 3)
+
+        start = start * Base;
+
+        // start is equal to one when multiplied by the base it will equal itself 
+        // second time through the loop its multiplies itslef by itself like ot the power of two 
+        // then that answer multiplied by the base for the third time and so on an so forth 
+        // count get update and when the count is bigger than the exponent its stops 
+        // exponent is given to us by the user 
+
+        
+
+        return start 
+
+
+    }
+
