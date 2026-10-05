@@ -4,9 +4,81 @@ public class L13Methodstesting
 
 	public static void main(String[] args)
 	{
-	
-				
+
+String category ="0";
+
+
+	 public static String weightcategory (int Weight)
+	 {
+
+	 if (Weight <= 20);
+	 {
+		 Category = "Small";
+	 }
+	 else if (Weight > 20 && Weight <= 50);
+	 {
+		 category = "Medium";
+	 }
+	 else if (Weight > 50 && Weight <= 100);
+	 {
+		 category = "Large";
+	 }
+	 else 
+	 {
+		 category = "Extra Large";
+	 }
+
+
+	public static Double Weeklyfood (Double Dailyfood)
+
+	// start method to calulate weekly food
+
+	if Dailyfood >0
+
+	// validate input form user using nested if 
+
+	{
+		Double Weeklyfood = Dailyfood * 7
+
+		// calculate weekly food and assign it to Double Weeklyfood
 
 	}
+	else 
+	{
+		System.out.println("invalid");
+
+		// report invalid input to user
+
+	}
+
+	return Weeklyfood;
+
+	// return the weekley food calculation
+
+	public static Boolean Validinput (Double Weight) {}
+
+	while (Weight <= 0)
+	{
+		System.out.println("invalid");
+		return false;
+	}
+	 else return true;
+
+	 pulbic static PrintSummary ( Boolean Repeat true)
+	 
+	 // boolean changes when amount opf animals entered is the same as user input of total animals 
+	 
+	 {
+
+		if repeat == true
+
+			syststem.out.println("Sumary of the animal");
+			system.out.println("animal name: " + name);
+			syststem.out.println("Weight category: " + category);
+			system.out.println("Weekly food: " + Weeklyfood);
+			system.out.println("Daily food: " + Dailyfood);
+		
+			else 
+
 
 }
