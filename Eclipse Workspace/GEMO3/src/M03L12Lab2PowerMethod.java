@@ -42,7 +42,7 @@ public class M03L12Lab2PowerMethod {
         // this is the starting number for the power multiplication
         // anything multiplied by one is itself so its the right starting point 
 
-        for (int count = 1; count <= exponent; count++) 
+        for (double count = 1; count <= exponent; count++) 
 
         
 
