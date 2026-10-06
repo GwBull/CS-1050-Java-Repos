@@ -21,7 +21,7 @@ public class M03L12Lab2PowerMethod {
 
     int exponent = keyboardInput.nextInt();
 
-    // prompt use for exponent input and assign it to exponent 
+    // prompt user for exponent input and assign it to exponent 
 
     int solve = poweralgorithm (exponent , base);
 
@@ -29,7 +29,7 @@ public class M03L12Lab2PowerMethod {
 
     System.out.println("the asnwer to the base and exponents given are "+solve );
 
-    //prints out the answer 
+    //prints out the answer to console 
 
     }
 
@@ -50,7 +50,7 @@ public class M03L12Lab2PowerMethod {
         // while count is less than or equal to exponent keep running through loop
         // update count
 
-        // each time through the loop[ it get multiple by the base one more time 
+        // each time through the loop [ it gets multiplied by the base one more time 
         // second pass: start = (previous result) * base   (base to the power of 2)
         // third pass: start = (previous result) * base   (base to the power of 3)
 
