@@ -23,7 +23,7 @@ public class M03L12Lab2PowerMethod {
 
     // prompt user for exponent input and assign it to exponent 
 
-    int solve = poweralgorithm (exponent , base);
+    int solve = powercalculation (exponent , base);
 
     // uses method power method to calculate a power of two numbers given 
 
@@ -34,7 +34,7 @@ public class M03L12Lab2PowerMethod {
     }
 
 
-    public static int poweralgorithm (int exponent , int base) 
+    public static int powercalculation (int exponent , int base) 
 
     {
         int start = 1;
