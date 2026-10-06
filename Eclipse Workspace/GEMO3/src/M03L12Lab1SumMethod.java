@@ -12,30 +12,27 @@ Scanner keyboardInput = new Scanner (System.in);
 
 // create and make scanner input KeyboardInput 
 
-System.out.println("please enter the first number: ");
+System.out.println("please enter the maximum number: ");
 
-int num1 = keyboardInput.nextInt();
+int max = keyboardInput.nextInt();
 
-// prompt the user for the first number and assigning it to num1
+// prompt the user for the max number and assigning it to max
+ 
+int answer = sumOfMaxnumber (max);
 
-System.out.println("please enter the second number: ");
-
-int num2 = keyboardInput.nextInt();
-
-//prompt user for the second number and assign is to num2 
-
-
-int answer = SumOfTwoNumbers (num1, num2);
-
-System.out.println("The sum of the two numbers is: " + answer);
+System.out.println("The sum of the numbers is: " + answer);
 
     }
 
-public static int SumOfTwoNumbers (int num1, int num2) {
+public static int sumOfMaxnumber (int max) {
+	
+	int sum = 0; 
 
-int result = num1 + num2;
-
-return result; 
+for (int i = 1; i <= max; i++)
+	
+	sum = sum +i;
+ 
+return sum; 
 
 }
 
