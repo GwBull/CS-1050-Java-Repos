@@ -7,22 +7,27 @@ public class AnalyzeNumbers
 	public static void main(String[] args)
 	{
 		
-		System.out.println("Please Enter the number of students: ");
-		
 		Scanner KeyboardInput = new Scanner(System.in);
-			
+
+		
+		System.out.println("Please Enter the number of students: ");
+					
 		
 		int Studentnumber = KeyboardInput.nextInt();
 		
 		
 		System.out.println("Please Enter the number of grades: ");
 
-		int StudentGrades = KeyboardInput.nextInt();
+		int gradeNumber = KeyboardInput.nextInt();
 
 		
 		String firstNames[] = new String[Studentnumber];
 		
-		double studentGrades[] = new double
+		// creates an array and the array length is the amount of students
+		
+		double studentGrades[] = new double [gradeNumber];
+		
+		// creates an array and length is grade numbers
 		
 		
 		
