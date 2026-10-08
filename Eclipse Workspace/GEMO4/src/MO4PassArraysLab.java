@@ -1,7 +1,4 @@
 
-public class MO4PassArraysLab
-{
-
 	
 	/*
 	 * Add comments to the code
@@ -11,6 +8,7 @@ public class MO4PassArraysLab
 	{
 
 		public static void main(String[] args)
+		
 		{
 
 			// Part 1: explore assigning one array to another
@@ -176,4 +174,4 @@ public class MO4PassArraysLab
 	}// end of class
 	
 	
-}
+
