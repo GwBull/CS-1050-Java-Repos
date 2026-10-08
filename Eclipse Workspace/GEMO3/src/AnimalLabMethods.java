@@ -49,7 +49,13 @@ public class AnimalLabMethods
 		      return weightClass;
 
 	        }
-
+		public static int weeklyfood(int dailyfood);
+		
+		{
+			int weeklyfood = dailyfood*7;
+			
+			return weeklyfood;
+		}
 		
 	}
 
