@@ -29,6 +29,18 @@ public class AnalyzeNumbers
 		
 		// creates an array and length is grade numbers
 		
+		// start the for statement 
+		
+		for (int count = 0 ; count <= Studentnumber; count++)
+		
+		{
+		
+		System.out.println("please enter student "+(count+1)+"name:");
+		
+		 firstNames[count] = KeyboardInput.next();
+		}
+		
+		
 		
 		
 		

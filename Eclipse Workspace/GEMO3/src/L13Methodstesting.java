@@ -5,10 +5,13 @@ public class L13Methodstesting
 	public static void main(String[] args)
 	{
 
-String category ="0";
 
 
-	 public static String weightcategory (int Weight)
+
+	 public static String weightcategory (int Weight);
+	 
+	 String category ="0";
+	 
 	 {
 
 	 if (Weight <= 20)
@@ -31,6 +34,8 @@ String category ="0";
 	 return category;
 	 
 	 }
+	 
+
 
 	 
 	 int DailyFood = 0;
@@ -82,23 +87,25 @@ String category ="0";
 	
 	}
 	
-	
 
-	 public static PrintSummary ( BooleanRepeat true)
+	 public static boolean PrintSummary ( Boolean Repeat)
 	 
-	 // boolean changes when amount opf animals entered is the same as user input of total animals 
+	 // boolean changes when amount of animals entered is the same as user input of total animals 
 	 
 	 {
 
 		if repeat == true
 
-			syststem.out.println("Sumary of the animal");
-			system.out.println("animal name: " + name);
-			syststem.out.println("Weight category: " + category);
-			system.out.println("Weekly food: " + Weeklyfood);
-			system.out.println("Daily food: " + Dailyfood);
+			Syststem.out.println("Sumary of the animal");
+			System.out.println("animal name: " + name);
+			Syststem.out.println("Weight category: " + category);
+			System.out.println("Weekly food: " + Weeklyfood);
+			System.out.println("Daily food: " + Dailyfood);
 		
 			else 
+				
+		
+			return void; 
 
 
 }
