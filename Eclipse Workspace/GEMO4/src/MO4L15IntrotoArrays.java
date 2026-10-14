@@ -30,7 +30,7 @@
 			
 			// creates an array and length is grade numbers
 			
-			// start the for statement 
+			// start the for statement beloow
 			
 			for (int count = 0 ; count < Studentnumber; count++)
 			
@@ -76,6 +76,18 @@
 				// calculates average by dividing total by the number of grades in the array 
 			
 		  }
+
+		  System.out.printarray(firstNames);
+
+		  System.out.printarray(studentGrades);
+
+		  // prints out the arrays firstNames and studentGrades
+
+		  System.out.println("The average of the grades is: " + average);
+
+		  //prints out final grade using the average for loop above 
+
+		
 
 
 		
