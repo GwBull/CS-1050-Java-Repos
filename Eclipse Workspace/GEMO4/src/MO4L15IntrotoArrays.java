@@ -32,7 +32,7 @@
 			
 			// start the for statement 
 			
-			for (int count = 0 ; count <= Studentnumber; count++)
+			for (int count = 0 ; count < Studentnumber; count++)
 			
 			{
 			
@@ -46,7 +46,7 @@
 			// put the first names into the array firstNames
 			// start the for statement to get the grades for each student
 
-			for (int count = 0 ; count <= gradeNumber; count++)
+			for (int count = 0 ; count < gradeNumber; count++)
 			{
 				System.out.println("please enter student "+(count+1)+" grade:");
 
@@ -62,7 +62,7 @@
 
 			// create variables for average and total to use in the for loop 
 
-			for (int count = 0 ; count <= gradeNumber; count++)
+			for (int count = 0 ; count < gradeNumber; count++)
 			{
 
 				// uses for loop to loop based on array length 
