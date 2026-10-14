@@ -2,7 +2,7 @@
 
 	import java.util.Scanner;
 
-	public class MO4Lab15IntrotoArrays
+	public class MO4L15IntrotoArrays
 	{
 
 		public static void main(String[] args)
