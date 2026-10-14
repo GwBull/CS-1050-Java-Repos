@@ -53,13 +53,23 @@ public class AnalyzeNumbers
 
 			studentGrades[count] = KeyboardInput.nextDouble();
 
-			// put the next keybpoard input after the prompt into the array studentGrades
+			// put the next keyboard input after the prompt into the array studentGrades
 		}
 
-		
-		
-		
-		
+		double average = 0; 
+
+		for (int count = 0 ; count <= gradeNumber; count++)
+		{
+
+			// uses for looop to loop based on array length 
+
+			total = total + studentGrades[count];
+
+			// calculates total by adding each grade in the array studentGrades to the total variable
+
+			average = average / gradeNumber;
+
+			// calculates average by dividing total by the number of grades in the array 
 		
 	  }
 	
