@@ -25,10 +25,12 @@
 			String firstNames[] = new String[Studentnumber];
 
 			// creates an arrary called first names and the array length is the amount of students
+			// using string data type to hold the first names of the students
 					
 			double studentGrades[] = new double [gradeNumber];
 			
 			// creates an array and length is grade numbers
+			//using a double data type 
 			
 			// start the for statement below
 			
@@ -53,7 +55,7 @@
 				// prompt user to enter student grade 
 
 				studentGrades[count] = KeyboardInput.nextDouble();
-
+a
 				// put the next keyboard input after the prompt into the array studentGrades
 			}
 
