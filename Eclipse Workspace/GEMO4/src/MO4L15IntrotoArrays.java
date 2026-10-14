@@ -39,7 +39,7 @@
 			{
 			
 			System.out.println("please enter student "+(count+1)+" name:");
-
+s
 			// prompt user to enter student name 
 			
 			 firstNames[count] = KeyboardInput.next();
