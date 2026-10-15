@@ -24,7 +24,7 @@
 			
 			String firstNames[] = new String[Studentnumber];
 
-			// creates an arrary called first names and the array length is the amount of students
+			// creates an array called first names and the array length is the amount of students
 			// using string data type to hold the first names of the students
 					
 			double studentGrades[] = new double [gradeNumber];
@@ -32,6 +32,14 @@
 			// creates an array and length is grade numbers
 			//using a double data type 
 			
+			System.out.println("firstNames: " + firstNames);
+			
+			//prints out first names and the reference   
+			
+			System.out.println("finalGrades: " + studentGrades);
+			
+			// prints out final grades no contents 
+						
 			// start the for statement below
 			
 			for (int count = 0 ; count < Studentnumber; count++)
