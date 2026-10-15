@@ -32,14 +32,6 @@
 			// creates an array and length is grade numbers
 			//using a double data type 
 			
-			System.out.println("firstNames: " + firstNames);
-			
-			//prints out first names and the reference   
-			
-			System.out.println("finalGrades: " + studentGrades);
-			
-			// prints out final grades no contents 
-						
 			// start the for statement below
 			
 			for (int count = 0 ; count < Studentnumber; count++)
@@ -84,14 +76,23 @@
 				average = total / gradeNumber;
 
 				// calculates average by dividing total by the number of grades in the array 
-			
-		  }
+				
+			}
 
-		
 
 		  System.out.println("The average of the grades is: " + average);
-
+		  
 		  //prints out final grade using the average for loop above to the console 
+
+		  
+		  System.out.println("firstNames: " + firstNames);
+			
+			//prints out first names and the reference   
+			
+		  System.out.println("finalGrades: " + studentGrades);
+			
+			// prints out final grades no contents 
+						
 
 		
 
