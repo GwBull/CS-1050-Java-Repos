@@ -84,7 +84,6 @@
 		  
 		  //prints out final grade using the average for loop above to the console 
 
-		  
 		  System.out.println("firstNames: " + firstNames);
 			
 			//prints out first names and the reference   
