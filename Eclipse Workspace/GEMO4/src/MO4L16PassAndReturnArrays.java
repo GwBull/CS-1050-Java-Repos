@@ -63,12 +63,13 @@ public class MO4L16PassAndReturnArrays
 		public static int InputGradesNumber()
 		
 		{
-		
+
+		Scanner KeyboardInput = new Scanner(System.in);
+
 		System.out.println("Please Enter the number of grades: ");
 		
 		Scanner KeyboardInput = new Scanner(System.in);
 		
-
 		int gradeNumber = KeyboardInput.nextInt();
 		
 		return gradeNumber; 
