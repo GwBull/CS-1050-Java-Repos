@@ -20,27 +20,15 @@ public class MO4L16PassAndReturnArrays
 		// creates an array and length is grade numbers
 		//using a double data type
 
-		double average = 0; 
-		double total = 0;
-
-		// intitialize variables for average and total to use in the for loop so they are in main method 
+		
 		
 		askinput(firstNames,studentGrades);
 		studentnameentry(firstNames);
 		studentgradesentry(studentGrades);
-		studentgradesaverage(studentGrades);
+		double average = studentgradesaverage(studentGrades);
+		printgrades(average);
+		aboveaverage(average,firstNames,studentGrades);
 
-		System.out.println("The average of the grades is: " + average);
-	  
-	  //prints out final grade using the average for loop above to the console 
-
-	  System.out.println("firstNames: " + firstNames);
-		
-		//prints out first names and the reference   
-		
-	  System.out.println("finalGrades: " + studentGrades);
-
-	  // prints out final grades no contents 
 
 	  //end of main method
 	}
@@ -63,6 +51,8 @@ public class MO4L16PassAndReturnArrays
 
 		// end the input method 
 
+		}
+
 		
 		// start the student data entry method 
 		
@@ -80,7 +70,9 @@ public class MO4L16PassAndReturnArrays
 		// prompt user to enter student name 
 		
 		 firstNames[count] = KeyboardInput.next();
+
 		}
+		
 	}
 
 		// end of student data entry method
@@ -110,8 +102,12 @@ public class MO4L16PassAndReturnArrays
 
 		// start the student grades average method
 
-		public static void studentgradesaverage (double studentGrades[])
+		public static double studentgradesaverage (double studentGrades[])
 		{
+		
+		double average = 0; 
+		double total = 0;
+		
 
 		for (int count = 0 ; count < gradeNumber; count++)
 		{
@@ -124,6 +120,8 @@ public class MO4L16PassAndReturnArrays
 
 			average = total / gradeNumber;
 
+			return average;
+
 			// calculates average by dividing total by the number of grades in the array 
 
 			// end of student grades average method
@@ -132,6 +130,40 @@ public class MO4L16PassAndReturnArrays
 		}
 
 	}
+
+		public static void aboveaverage  (double average, String firstNames[], double studentGrades[])
+
+		{
+			for (int count = 0 ; count < gradeNumber; count++)
+			{
+				if (studentGrades[count] > average)
+				
+					System.out.println(firstNames[count] + " has a grade above the average of " + average);
+				
+			}
+		}
+
+
+
+		{
+
+		public static void printgrades (double average)
+		{
+		System.out.println("The average of the grades is: " + average);
+		  
+		//prints out final grade using the average for loop above to the console 
+
+		System.out.println("firstNames: " + firstNames);
+
+		//prints out first names and the reference
+
+		System.out.println("finalGrades: " + studentGrades);
+
+		// prints out final grades no contents 
+
+		// end of print average method
+
+		}
 
 		
 					
