@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class MO4L16PassaAndReturnArrays
+public class MO4L16PassAndReturnArrays
 {
 
 	public static void main(String[] args)
