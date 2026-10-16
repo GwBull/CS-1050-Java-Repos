@@ -31,7 +31,7 @@ public class MO4L16PassAndReturnArrays
 		studentnameentry(firstNames);
 		studentgradesentry(studentGrades);
 		double average = studentgradesaverage(studentGrades);
-		printgrades(average);
+		printgrades(average, firstNames, studentGrades);
 		aboveaverage(average,firstNames,studentGrades);
 
 
@@ -67,9 +67,7 @@ public class MO4L16PassAndReturnArrays
 		Scanner KeyboardInput = new Scanner(System.in);
 
 		System.out.println("Please Enter the number of grades: ");
-		
-		Scanner KeyboardInput = new Scanner(System.in);
-		
+				
 		int gradeNumber = KeyboardInput.nextInt();
 		
 		return gradeNumber; 
@@ -86,14 +84,10 @@ public class MO4L16PassAndReturnArrays
 		{
 			Scanner KeyboardInput = new Scanner(System.in);
 
-
 		for (int count = 0 ; count < NumberOfStudents; count++)
-		
 		{
-		
 		System.out.println("please enter student "+(count+1)+" name:");
 
-		// prompt user to enter student name 
 		
 		 firstNames[count] = KeyboardInput.next();
 
@@ -111,8 +105,6 @@ public class MO4L16PassAndReturnArrays
 		for (int count = 0 ; count < NumberOfGrades; count++)
 		{
 			System.out.println("please enter student "+(count+1)+" grade:");
-
-			// prompt user to enter student grade 
 
 			studentGrades[count] = KeyboardInput.nextDouble();
 
@@ -138,17 +130,11 @@ public class MO4L16PassAndReturnArrays
 		for (int count = 0 ; count < NumberOfGrades; count++)
 		{
 
-			// uses for loop to loop based on array length 
-
 			total = total + studentGrades[count];
-
-			// calculates total by adding each grade in the array studentGrades to the total variable
 
 			average = total / NumberOfGrades;
 
 			return average;
-
-			// calculates average by dividing total by the number of grades in the array 
 
 			// end of student grades average method
 
@@ -170,10 +156,7 @@ public class MO4L16PassAndReturnArrays
 		}
 
 
-
-		
-
-		public static void printgrades (double average)
+		public static void  printgrades (double average, final String firstNames[], final double studentGrades[])
 		{
 		System.out.println("The average of the grades is: " + average);
 		  
