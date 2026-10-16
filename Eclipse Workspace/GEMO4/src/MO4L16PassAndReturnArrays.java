@@ -29,9 +29,32 @@ public class MO4L16PassAndReturnArrays
 		
 		// creates an array and length is grade numbers
 		//using a double data type 
+
+		studentnameentry(firstNames);
+		studentgradesentry(studentGrades);
+		studentgradesaverage(studentGrades);
+
+		System.out.println("The average of the grades is: " + average);
+	  
+	  //prints out final grade using the average for loop above to the console 
+
+	  System.out.println("firstNames: " + firstNames);
 		
-		// start the for statement below
+		//prints out first names and the reference   
 		
+	  System.out.println("finalGrades: " + studentGrades);
+		
+		// prints out final grades no contents 
+
+		// end of main method 
+		
+		// start the student data entry method 
+		
+		public static void studentnameentry(String firstNames[])
+		{
+			Scanner KeyboardInput = new Scanner(System.in);
+
+
 		for (int count = 0 ; count < Studentnumber; count++)
 		
 		{
@@ -42,9 +65,15 @@ public class MO4L16PassAndReturnArrays
 		
 		 firstNames[count] = KeyboardInput.next();
 		}
+	}
 
-		// put the first names into the array firstNames
-		// start the for statement to get the grades for each student
+		// end of student data entry method
+
+		// start the student grades entry method  
+
+		public static void studentgradesentry(double studentGrades[])
+		{
+			Scanner KeyboardInput = new Scanner(System.in);
 
 		for (int count = 0 ; count < gradeNumber; count++)
 		{
@@ -57,10 +86,19 @@ public class MO4L16PassAndReturnArrays
 			// put the next keyboard input after the prompt into the array studentGrades
 		}
 
+	}
+
+		// end of student grades entry method
+
 		double average = 0; 
 		double total = 0;
 
-		// create variables for average and total to use in the for loop 
+		// intitialize variables for average and total to use in the for loop so they are in main method 
+
+		// start the student grades average method
+
+		public static void studentgradesaverage (double studentGrades[])
+		{
 
 		for (int count = 0 ; count < gradeNumber; count++)
 		{
@@ -77,20 +115,14 @@ public class MO4L16PassAndReturnArrays
 			
 		}
 
+	}
 
-	  System.out.println("The average of the grades is: " + average);
-	  
-	  //prints out final grade using the average for loop above to the console 
+		// end of student grades average method
 
-	  System.out.println("firstNames: " + firstNames);
-		
-		//prints out first names and the reference   
-		
-	  System.out.println("finalGrades: " + studentGrades);
-		
-		// prints out final grades no contents 
 					
 
 	}
 
 }
+
+// end of main class
