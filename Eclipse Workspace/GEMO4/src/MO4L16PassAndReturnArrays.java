@@ -150,7 +150,11 @@ public class MO4L16PassAndReturnArrays
 			{
 				if (studentGrades[count] > average)
 				
-					System.out.println(firstNames[count] + " has a grade above the average of " + average);
+					System.out.println(firstNames[count] + " has a grade above the average");
+
+					else 
+
+						System.out.println(firstNames[count] + " has a grade below the average");
 				
 			}
 		}
@@ -159,8 +163,6 @@ public class MO4L16PassAndReturnArrays
 		public static void  printgrades (double average, final String firstNames[], final double studentGrades[])
 		{
 		System.out.println("The average of the grades is: " + average);
-		  
-		//prints out final grade using the average for loop above to the console 
 
 		System.out.println("firstNames: " + firstNames);
 
