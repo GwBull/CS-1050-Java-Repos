@@ -8,28 +8,24 @@ public class MO4L16PassAndReturnArrays
 	{
 		Scanner KeyboardInput = new Scanner(System.in);
 
-		
-		System.out.println("Please Enter the number of students: ");
-					
-		
-		int Studentnumber = KeyboardInput.nextInt();
-		
-		
-		System.out.println("Please Enter the number of grades: ");
+		// initialize scanner to get keyboard input from user
 
-		int gradeNumber = KeyboardInput.nextInt();
-
-		
 		String firstNames[] = new String[Studentnumber];
 
 		// creates an array called first names and the array length is the amount of students
 		// using string data type to hold the first names of the students
 				
 		double studentGrades[] = new double [gradeNumber];
-		
-		// creates an array and length is grade numbers
-		//using a double data type 
 
+		// creates an array and length is grade numbers
+		//using a double data type
+
+		double average = 0; 
+		double total = 0;
+
+		// intitialize variables for average and total to use in the for loop so they are in main method 
+		
+		askinput(firstNames,studentGrades);
 		studentnameentry(firstNames);
 		studentgradesentry(studentGrades);
 		studentgradesaverage(studentGrades);
@@ -43,10 +39,30 @@ public class MO4L16PassAndReturnArrays
 		//prints out first names and the reference   
 		
 	  System.out.println("finalGrades: " + studentGrades);
-		
-		// prints out final grades no contents 
 
-		// end of main method 
+	  // prints out final grades no contents 
+
+	  //end of main method
+	}
+		
+
+		// start of the ask input method to get the number of students and grades from the user
+
+		public static void askinput(String firstNames[], double studentGrades[])
+		{
+
+		System.out.println("Please Enter the number of students: ");
+					
+		
+		int Studentnumber = KeyboardInput.nextInt();
+		
+		
+		System.out.println("Please Enter the number of grades: ");
+
+		int gradeNumber = KeyboardInput.nextInt();
+
+		// end the input method 
+
 		
 		// start the student data entry method 
 		
@@ -73,7 +89,6 @@ public class MO4L16PassAndReturnArrays
 
 		public static void studentgradesentry(double studentGrades[])
 		{
-			Scanner KeyboardInput = new Scanner(System.in);
 
 		for (int count = 0 ; count < gradeNumber; count++)
 		{
@@ -83,17 +98,15 @@ public class MO4L16PassAndReturnArrays
 
 			studentGrades[count] = KeyboardInput.nextDouble();
 
-			// put the next keyboard input after the prompt into the array studentGrades
+			// put the next keyboard input after the prompt into the array [studentGrades]
+
+			// end of student grades entry method
+
+
+
 		}
 
 	}
-
-		// end of student grades entry method
-
-		double average = 0; 
-		double total = 0;
-
-		// intitialize variables for average and total to use in the for loop so they are in main method 
 
 		// start the student grades average method
 
@@ -112,13 +125,15 @@ public class MO4L16PassAndReturnArrays
 			average = total / gradeNumber;
 
 			// calculates average by dividing total by the number of grades in the array 
+
+			// end of student grades average method
+
 			
 		}
 
 	}
 
-		// end of student grades average method
-
+		
 					
 
 	}
