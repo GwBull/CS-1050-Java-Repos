@@ -102,7 +102,7 @@ public class GradeCalc {
 
             System.out.println("students name: " + name);
 
-            // this outputs the students name using concatonation 
+            // this outputs the students name using concatenation` 
 
             System.out.println("students final grade is: " + classgrade);
 
