@@ -28,11 +28,12 @@ public class MO4L16PassAndReturnArrays
 		
 		
 		
-		studentnameentry(firstNames);
-		studentgradesentry(studentGrades);
-		double average = studentgradesaverage(studentGrades);
+		
+		studentnameentry(firstNames, NumberOfStudents);
+		studentgradesentry(studentGrades, NumberOfGrades);
+		double average = studentgradesaverage(studentGrades, NumberOfGrades);
 		printgrades(average, firstNames, studentGrades);
-		aboveaverage(average,firstNames,studentGrades);
+		aboveaverage(average,firstNames,studentGrades, NumberOfGrades);
 
 
 	  //end of main method
@@ -80,7 +81,7 @@ public class MO4L16PassAndReturnArrays
 		
 		// start the student data entry method 
 		
-		public static void studentnameentry(String firstNames[])
+		public static void studentnameentry(String firstNames[], int NumberOfStudents)
 		{
 			Scanner KeyboardInput = new Scanner(System.in);
 
@@ -99,8 +100,11 @@ public class MO4L16PassAndReturnArrays
 
 		// start the student grades entry method  
 
-		public static void studentgradesentry(double studentGrades[])
+		public static void studentgradesentry(double studentGrades[], int NumberOfGrades)
 		{
+
+			Scanner KeyboardInput = new Scanner(System.in);
+
 
 		for (int count = 0 ; count < NumberOfGrades; count++)
 		{
@@ -120,10 +124,9 @@ public class MO4L16PassAndReturnArrays
 
 		// start the student grades average method
 
-		public static double studentgradesaverage (double studentGrades[])
+		public static double studentgradesaverage (double studentGrades[], int NumberOfGrades)
 		{
-		
-		double average = 0; 
+		 
 		double total = 0;
 		
 
@@ -131,19 +134,23 @@ public class MO4L16PassAndReturnArrays
 		{
 
 			total = total + studentGrades[count];
+			// adds the grades in the array to the total variable
+			//close for loop to calculate the total of the grades in the array
+		}
 
-			average = total / NumberOfGrades;
+			double average = total / NumberOfGrades;
+
+			// calculates the average of the grades in the array by using the total variable and dividing it by the number of grades
 
 			return average;
 
-			// end of student grades average method
+			// returns the average to the main method to be used in the printgrades method
 
-			
 		}
 
-	}
+		// end of student grades average method
 
-		public static void aboveaverage  (double average, String firstNames[], double studentGrades[])
+		public static void aboveaverage (double average, String firstNames[], double studentGrades[], int NumberOfGrades)
 
 		{
 			for (int count = 0 ; count < NumberOfGrades; count++)
