@@ -77,8 +77,6 @@ public class MO4L16PassAndReturnArrays
 		
 		// end of ask number of grades method 
 		
-
-		
 		// start the student data entry method 
 		
 		public static void studentnameentry(String firstNames[], int NumberOfStudents)
@@ -86,6 +84,7 @@ public class MO4L16PassAndReturnArrays
 			Scanner KeyboardInput = new Scanner(System.in);
 
 		for (int count = 0 ; count < NumberOfStudents; count++)
+			
 		{
 		System.out.println("please enter student "+(count+1)+" name:");
 
@@ -102,9 +101,7 @@ public class MO4L16PassAndReturnArrays
 
 		public static void studentgradesentry(double studentGrades[], int NumberOfGrades)
 		{
-
 			Scanner KeyboardInput = new Scanner(System.in);
-
 
 		for (int count = 0 ; count < NumberOfGrades; count++)
 		{
