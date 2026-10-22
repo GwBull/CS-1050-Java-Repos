@@ -19,15 +19,14 @@ public class MO4L16PassAndReturnArrays
 
 		// creates an array called first names and the array length is the amount of students
 		// using string data type to hold the first names of the students
+		// we need the number of students to create the array length first then create the array 
 				
 		double studentGrades[] = new double [NumberOfGrades];
 
 		// creates an array and length is grade numbers
 		//using a double data type
+		//same as above 
 
-		
-		
-		
 		
 		studentnameentry(firstNames, NumberOfStudents);
 		studentgradesentry(studentGrades, NumberOfGrades);
@@ -37,6 +36,9 @@ public class MO4L16PassAndReturnArrays
 
 
 	  //end of main method
+	
+	  // start methods 
+
 	}
 		
 
@@ -84,7 +86,7 @@ public class MO4L16PassAndReturnArrays
 			Scanner KeyboardInput = new Scanner(System.in);
 
 		for (int count = 0 ; count < NumberOfStudents; count++)
-			
+
 		{
 		System.out.println("please enter student "+(count+1)+" name:");
 
