@@ -77,7 +77,6 @@ public class ProjectIteration1AnimalRescue
 		{
 			total  = total + DailyFood[i];
 		}
-
 		// use a for loop to iterate through the array and add the daily food of each pet to the total variable
 		// total is adding each part of the array to the variable 
 
