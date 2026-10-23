@@ -80,29 +80,29 @@ public class ProjectIteration1AnimalRescue
 		// use a for loop to iterate through the array and add the daily food of each pet to the total variable
 		// total is adding each part of the array to the variable 
 
-		double average = total / NumberOfPets;
+		double averagedailyfood = total / NumberOfPets;
 
 		// calculate the average by dividing the total daily food by the number of pets
 
-		return average;
+		return averagedailyfood;
 
 			// end of the average method
 
 	}
 
-	public static void CompareAvg (double average, double DailyFood[], int NumberOfPets)
+	public static void CompareAvg (double averagedailyfood, double DailyFood[], int NumberOfPets, String petNames[])
 	{
 		for (int i = 0; i < NumberOfPets; i++)
 		{
-			if (DailyFood[i] >= average)
+			if (DailyFood[i] >= averagedailyfood )
 			{
-				System.out.println("Pet " + (i) + " is above average with a daily food of: " + DailyFood[i]);
+				System.out.println("Pet " + petNames[i] + " is above average with a daily food of: " + DailyFood[i]);
 			}
 			// if the pet's daily food is above average, print out the pet number and its daily food
 
 				else 
 			{
-				System.out.println("Pet " + (i) + " is below average with a daily food of: " + DailyFood[i]);
+				System.out.println("Pet " + petNames[i] + " is below average with a daily food of: " + DailyFood[i]);
 			}
 
 			// if the pet's daily food is below average, print out the pet number and its daily food
