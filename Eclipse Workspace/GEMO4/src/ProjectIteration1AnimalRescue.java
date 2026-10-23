@@ -98,7 +98,6 @@ public class ProjectIteration1AnimalRescue
 			if (DailyFood[i] >= average)
 			{
 				System.out.println("Pet " + (i) + " is above average with a daily food of: " + DailyFood[i]);
-
 			}
 			// if the pet's daily food is above average, print out the pet number and its daily food
 
