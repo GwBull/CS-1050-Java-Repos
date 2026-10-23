@@ -10,8 +10,8 @@ public class MO4L16PassAndReturnArrays
 
 		// initialize scanner to get keyboard input from user
 		
-		int NumberOfStudents = InputFirstNameNumber();
-		int NumberOfGrades = InputGradesNumber();
+		int NumberOfStudents = InputFirstNameNumber(KeyboardInput);
+		int NumberOfGrades = InputGradesNumber(KeyboardInput);
 		
 		//use these methods to use the arrays
 
@@ -19,37 +19,33 @@ public class MO4L16PassAndReturnArrays
 
 		// creates an array called first names and the array length is the amount of students
 		// using string data type to hold the first names of the students
-		// we need the number of students to create the array length first then create the array 
 				
 		double studentGrades[] = new double [NumberOfGrades];
 
 		// creates an array and length is grade numbers
 		//using a double data type
-		//same as above 
 
 		
-		studentnameentry(firstNames, NumberOfStudents);
-		studentgradesentry(studentGrades, NumberOfGrades);
+		
+		
+		
+		studentnameentry(firstNames, NumberOfStudents, KeyboardInput);
+		studentgradesentry(studentGrades, NumberOfGrades, KeyboardInput);
 		double average = studentgradesaverage(studentGrades, NumberOfGrades);
-		printgrades(average, firstNames, studentGrades);
 		aboveaverage(average,firstNames,studentGrades, NumberOfGrades);
+		printgrades(average, firstNames, studentGrades);
 
 
 	  //end of main method
-	
-	  // start methods 
-
 	}
 		
 
 		// start of the ask input method to get the number of students and grades from the user
 
-		public static int InputFirstNameNumber()
+		public static int InputFirstNameNumber(Scanner KeyboardInput)
 		
 		{
 			
-		Scanner KeyboardInput = new Scanner(System.in);
-
 
 		System.out.println("Please Enter the number of students: ");
 					
@@ -63,11 +59,9 @@ public class MO4L16PassAndReturnArrays
 
 		}
 		
-		public static int InputGradesNumber()
+		public static int InputGradesNumber(Scanner KeyboardInput)
 		
 		{
-
-		Scanner KeyboardInput = new Scanner(System.in);
 
 		System.out.println("Please Enter the number of grades: ");
 				
@@ -79,14 +73,14 @@ public class MO4L16PassAndReturnArrays
 		
 		// end of ask number of grades method 
 		
+
+		
 		// start the student data entry method 
 		
-		public static void studentnameentry(String firstNames[], int NumberOfStudents)
+		public static void studentnameentry(String firstNames[], int NumberOfStudents, Scanner KeyboardInput)
 		{
-			Scanner KeyboardInput = new Scanner(System.in);
-
+			
 		for (int count = 0 ; count < NumberOfStudents; count++)
-
 		{
 		System.out.println("please enter student "+(count+1)+" name:");
 
@@ -101,9 +95,8 @@ public class MO4L16PassAndReturnArrays
 
 		// start the student grades entry method  
 
-		public static void studentgradesentry(double studentGrades[], int NumberOfGrades)
+		public static void studentgradesentry(double studentGrades[], int NumberOfGrades, Scanner KeyboardInput)
 		{
-			Scanner KeyboardInput = new Scanner(System.in);
 
 		for (int count = 0 ; count < NumberOfGrades; count++)
 		{
@@ -125,7 +118,8 @@ public class MO4L16PassAndReturnArrays
 
 		public static double studentgradesaverage (double studentGrades[], int NumberOfGrades)
 		{
-		 
+		
+		double average = 0; 
 		double total = 0;
 		
 
@@ -133,23 +127,18 @@ public class MO4L16PassAndReturnArrays
 		{
 
 			total = total + studentGrades[count];
-			// adds the grades in the array to the total variable
-			//close for loop to calculate the total of the grades in the array
+
+			average = total / NumberOfGrades;
+
+			// end of student grades average method
+
+			
 		}
 
-			double average = total / NumberOfGrades;
+		return average;
+	}
 
-			// calculates the average of the grades in the array by using the total variable and dividing it by the number of grades
-
-			return average;
-
-			// returns the average to the main method to be used in the printgrades method
-
-		}
-
-		// end of student grades average method
-
-		public static void aboveaverage (double average, String firstNames[], double studentGrades[], int NumberOfGrades)
+		public static void aboveaverage  (double average, String firstNames[], double studentGrades[], int NumberOfGrades)
 
 		{
 			for (int count = 0 ; count < NumberOfGrades; count++)
