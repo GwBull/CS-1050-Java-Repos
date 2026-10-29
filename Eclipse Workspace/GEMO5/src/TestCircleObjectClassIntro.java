@@ -7,28 +7,30 @@ public class TestCircleObjectClassIntro
 	/** Main method */
 	public static void main(String[] args)
 	{
-		System.out.println("Class of " + SimpleCircle.getShape());
-		int totalCircles = SimpleCircle.getNumberOfObjects();
+		System.out.println("Class of " + SimpleCircle1.getShape());
+		int totalCircles = SimpleCircle1.getNumberOfObjects();
 		System.out.println("Total number of circles: " + totalCircles);
 
-		SimpleCircle circle1 = new SimpleCircle();
+		SimpleCircle1 circle1 = new SimpleCircle1();
 		System.out.println("Total number of circles: " + totalCircles);
 		System.out.println("Circle 1 radius: " + circle1.getRadius() + " area: " + circle1.getArea());
 
-		SimpleCircle circle2 = new SimpleCircle(25);
+		SimpleCircle1 circle2 = new SimpleCircle1(25);
 		System.out.println("Total number of circles: " + totalCircles);
 		System.out.println("Circle 1 radius: " + circle2.getRadius() + " area: " + circle2.getArea());
 		System.out.println("Total number of circles: " + totalCircles);
+		
+		
 
 		// Add code to create a third circle
 		// Call the method to print the number of circles
 		// set the radius to a new value
-		// print the area of the thrid circle
+		// print the area of the third circle
 
 	}
 }
 
-class SimpleCircle
+class SimpleCircle1
 {
 	private double radius;
 
@@ -36,16 +38,16 @@ class SimpleCircle
 	private static String shape = "circle";
 
 	/** Construct a circle with radius 1 */
-	public SimpleCircle()
+	public SimpleCircle1()
 	{
 		radius = 1;
 		numberOfObjects++;
 	}
 
 	// fix the code below.
-	public SimpleCircle(double radius)
+	public SimpleCircle1(double radius)
 	{
-		radius = radius;
+		this.radius = radius;
 		numberOfObjects++;
 	}
 
@@ -57,7 +59,7 @@ class SimpleCircle
 	// fix the code below.
 	public void setRadius(double radius)
 	{
-		radius = radius;
+		this.radius = radius;
 	}
 
 	public double getArea()
@@ -74,5 +76,7 @@ class SimpleCircle
 	{
 		return shape;
 	}
-
+	 
+	
 }
+
