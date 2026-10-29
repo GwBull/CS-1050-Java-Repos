@@ -34,6 +34,8 @@ public class ProjectIteration1AnimalRescue
 	public static int NumberOfPets(Scanner KeyboardInput)
 	{
 		// initialize scanner to get keyboard input from user
+
+		System.out.println("pet number Section");
 		
 		System.out.println("How many pets do you have?");
 
@@ -59,7 +61,9 @@ public class ProjectIteration1AnimalRescue
 
 		// create an array called pet names that gets returned 
 		// start the for loop 
-		
+
+		System.out.println("Enter Pet Name Section");
+
 		for (int i = 0; i < NumberOfPets; i++)
 		{
 			System.out.println("What is the name of pet " + (i + 1) + "in the rescue center");
