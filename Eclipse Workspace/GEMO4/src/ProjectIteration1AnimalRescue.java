@@ -11,6 +11,8 @@ public class ProjectIteration1AnimalRescue
 
 		// initialize scanner to get keyboard input from user
 		
+		int NumberOfPets = NumberOfPets();
+
 		String PetNames[] = new String[NumberOfPets];
 
 		// creates an array called first names and the array length is the amount of pets from the user 
@@ -25,6 +27,123 @@ public class ProjectIteration1AnimalRescue
 
 	}
 	
+	public static int NumberOfPets()
+	{
+		Scanner KeyboardInput = new Scanner(System.in);
+
+		// initialize scanner to get keyboard input from user
+		
+		System.out.println("How many pets do you have?");
+
+		//prompt user to input the number of pets they have
+		
+		int NumberOfPets = KeyboardInput.nextInt();
+
+		// store the number of pets in a variable called NumberOfPets
+		
+		return NumberOfPets;
+
+		// return the value of NumberOfPets to the main method
+	}
+
+	// end of number of pets method
+
+	//start of pet names method
+
+	public static String[] PetNames(int NumberOfPets, Scanner KeyboardInput)
+	{
+		
+		String PetNames[] = new String[NumberOfPets];
+
+		// create an array called pet names that gets returned 
+		// start the for loop 
+		
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			System.out.println("What is the name of pet " + (i + 1) + "in the rescue center");
+			
+			PetNames[i] = KeyboardInput.nextLine();
+		}
+		
+		return PetNames;
+	}
+
+	// end of the pet names method 
+	// start the daily food method 
+
+	public static double[] DailyFood(int NumberOfPets, Scanner KeyboardInput, String[] petNames)
+	{
+		double DailyFood[] = new double[NumberOfPets];
+
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			System.out.println("How much food does " + petNames[i] + " eat daily?");
+			
+			DailyFood[i] = KeyboardInput.nextDouble();
+		}
+		
+		return DailyFood;
+	}
+
+	// end of the daily food method
+	// start of the weekly food method
+
+	public static void weeklyFood(double DailyFood[], int NumberOfPets)
+	{
+		double WeeklyFood[] = new double[NumberOfPets];
+		
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			WeeklyFood[i] = DailyFood[i] * 7;
+			
+			System.out.println("Pet " + (i + 1) + " eats " + WeeklyFood[i] + " units of food weekly.");
+		}
+	}
+
+	public static void getweight(double weight[], int NumberOfPets,Scanner KeyboardInput)
+	{		
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			System.out.println("What is the weight of pet " + (i + 1) + "?");
+			
+			weight[i] = KeyboardInput.nextDouble();
+		}
+	}
+
+	public static void getaverageweight(double weight[], int NumberOfPets)
+	{
+		double totalWeight = 0;
+		
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			totalWeight = totalWeight + weight[i];
+		}
+		
+		double averageWeight = totalWeight / NumberOfPets;
+		
+		System.out.println("The average weight of the pets is: " + averageWeight);
+	}
+
+	// end of the average weight method
+	// start of the compare average weight method
+
+	public static void compareaverageweight(double weight[], int NumberOfPets, double averageWeight)
+	{
+		
+		
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			if (weight[i] >= averageWeight)
+			{
+				System.out.println("Pet " + (i + 1) + " is above or at the average weight.");
+			}
+			else if (weight[i] < averageWeight)
+			{
+				System.out.println("Pet " + (i + 1) + " is below average weight.");
+			}
+			
+		}
+	}
 	
 
 }
