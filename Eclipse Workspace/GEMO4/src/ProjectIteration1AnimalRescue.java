@@ -100,6 +100,9 @@ public class ProjectIteration1AnimalRescue
 		}
 	}
 
+	// end of the weekly food method
+	// start of the weight method
+
 	public static void getweight(double weight[], int NumberOfPets,Scanner KeyboardInput)
 	{		
 		for (int i = 0; i < NumberOfPets; i++)
@@ -109,6 +112,9 @@ public class ProjectIteration1AnimalRescue
 			weight[i] = KeyboardInput.nextDouble();
 		}
 	}
+
+	// end of the weight method
+	// start of the average weight method
 
 	public static void getaverageweight(double weight[], int NumberOfPets)
 	{
@@ -144,6 +150,10 @@ public class ProjectIteration1AnimalRescue
 			
 		}
 	}
+
+	// end of the compare average weight method
 	
 
 }
+
+//end of class/file
