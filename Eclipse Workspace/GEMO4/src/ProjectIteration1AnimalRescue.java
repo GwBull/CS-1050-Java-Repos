@@ -20,6 +20,10 @@ public class ProjectIteration1AnimalRescue
 				
 		double DailyFood[] = new double [NumberOfPets];
 
+		double weight[] = new double[NumberOfPets];
+
+		// create weight array to store animals weights in parralell array to the other arrays
+
 		// creates an array and length input from the user using an method \
 		// the length should be parallel to the number of pets 
 		// to hold the daily food of each do 
@@ -27,10 +31,8 @@ public class ProjectIteration1AnimalRescue
 
 	}
 	
-	public static int NumberOfPets()
+	public static int NumberOfPets(Scanner KeyboardInput)
 	{
-		Scanner KeyboardInput = new Scanner(System.in);
-
 		// initialize scanner to get keyboard input from user
 		
 		System.out.println("How many pets do you have?");
@@ -107,10 +109,13 @@ public class ProjectIteration1AnimalRescue
 	{		
 		for (int i = 0; i < NumberOfPets; i++)
 		{
-			System.out.println("What is the weight of pet " + (i + 1) + "?");
+			System.out.println("What is the weight of pet " + (i + 1) + "in the rescue center");
 			
 			weight[i] = KeyboardInput.nextDouble();
+			
+			//store the eight of each pet in a weight array 
 		}
+
 	}
 
 	// end of the weight method
@@ -119,6 +124,9 @@ public class ProjectIteration1AnimalRescue
 	public static void getaverageweight(double weight[], int NumberOfPets)
 	{
 		double totalWeight = 0;
+
+		//set local totalWeight to zero
+		// start for loop to go through and get average weight 
 		
 		for (int i = 0; i < NumberOfPets; i++)
 		{
