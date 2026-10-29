@@ -7,7 +7,6 @@ public class ProjectIteration1AnimalRescue
 	public static void main(String[] args)
 	{
 		
-		Scanner KeyboardInput = new Scanner(System.in);
 
 		// initialize scanner to get keyboard input from user
 		
@@ -100,10 +99,13 @@ public class ProjectIteration1AnimalRescue
 		
 		for (int i = 0; i < NumberOfPets; i++)
 		{
+			
 			WeeklyFood[i] = DailyFood[i] * 7;
+			
 			
 			System.out.println("Pet " + (i + 1) + " eats " + WeeklyFood[i] + " units of food weekly.");
 		}
+		
 	}
 
 	// end of the weekly food method
@@ -134,7 +136,9 @@ public class ProjectIteration1AnimalRescue
 		
 		for (int i = 0; i < NumberOfPets; i++)
 		{
+			
 			totalWeight = totalWeight + weight[i];
+			
 		}
 		
 		double averageWeight = totalWeight / NumberOfPets;
@@ -153,12 +157,16 @@ public class ProjectIteration1AnimalRescue
 		{
 			if (weight[i] >= averageWeight)
 			{
+				
 				System.out.println("Pet " + (i + 1) + " is above or at the average weight.");
+				
 			}
 			else if (weight[i] < averageWeight)
 			{
+				
 				System.out.println("Pet " + (i + 1) + " is below average weight.");
 			}
+			
 			
 		}
 	}
