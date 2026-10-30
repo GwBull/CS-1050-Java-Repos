@@ -263,9 +263,7 @@ public class ProjectIteration1AnimalRescue
 
 	// end of the compare average weight method
 	
-	// THIS is a test for githu  
-	
-	
+// make a comment on this file 
 	
 	
 
