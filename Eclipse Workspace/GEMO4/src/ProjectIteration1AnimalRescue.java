@@ -263,7 +263,7 @@ public class ProjectIteration1AnimalRescue
 
 	// end of the compare average weight method
 	
-// this is a test comment for git hub   
+// this is a test  for git hub   
 	
 	
 
