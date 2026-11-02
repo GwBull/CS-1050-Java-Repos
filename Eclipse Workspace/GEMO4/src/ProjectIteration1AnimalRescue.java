@@ -14,9 +14,10 @@ public class ProjectIteration1AnimalRescue
 		
 
 		int NumberOfPets = getAnimalNumber(KeyboardInput);
-		
-		int NumberOfPets = NumberOfPets();
 
+		// calls the get animal number method and assigns the return of that method to the number of pets variable 
+
+		// this is then used to decide the length of the arrays that will be created to hold the data for each pet
 
 		String PetNames[] = new String[NumberOfPets];
 
@@ -43,6 +44,10 @@ public class ProjectIteration1AnimalRescue
 		getweight(weight, NumberOfPets, KeyboardInput);
 
 		DailyFood( NumberOfPets, KeyboardInput, PetNames);
+		
+		// after these methods the arrays should be filled with datd from the user and parrel to each other
+
+
 
 
 
@@ -149,7 +154,7 @@ public class ProjectIteration1AnimalRescue
 
 		for (int i = 0; i < NumberOfPets; i++)
 		{
-			System.out.println("What is the name of pet " + (i + 1) + "in the rescue center");
+			System.out.println("What is the name of pet " + (i + 1) + "in the rescue center:");
 			
 			PetNames[i] = KeyboardInput.nextLine();
 		}
