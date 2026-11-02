@@ -192,7 +192,7 @@ public class ProjectIteration1AnimalRescue
 	}
 
 	// end of the pet names method 
-	
+
 	// start the daily food method 
 
 	public static void DailyFood(int NumberOfPets, Scanner KeyboardInput, String[] PetNames, double DailyFood[])
@@ -222,8 +222,6 @@ public class ProjectIteration1AnimalRescue
 			System.out.println("Pet " + (i + 1) + " eats " + WeeklyFood[i] + " units of food weekly.");
 		}
 
-		
-		
 	}
 
 	// end of the weekly food method
