@@ -15,6 +15,7 @@ public class ProjectIteration1AnimalRescue
 
 		int NumberOfPets = getAnimalNumber(KeyboardInput);
 
+
 		// calls the get animal number method and assigns the return of that method to the number of pets variable 
 
 		// this is then used to decide the length of the arrays that will be created to hold the data for each pet
@@ -37,15 +38,32 @@ public class ProjectIteration1AnimalRescue
 
 		PetNames( NumberOfPets, KeyboardInput);
 
+		// fills the pet names array with data from the user
+
 		getweight(weight, NumberOfPets, KeyboardInput);
 
+		// fills the weight array with data from the user
+
 		DailyFood( NumberOfPets, KeyboardInput, PetNames);
+
+		// fills the daily food array with data from the user
 		
 		// after these methods the arrays should be filled with datd from the user and parallel to each other
 
 		weeklyFood(DailyFood, NumberOfPets);
+
+		// calls the weekly food method to calculate the weekly food of each pet and print it to the console
+
+
+		double totalweeklyfood = totalweeklyfood(DailyFood, NumberOfPets);
+
+		// calls the total weekly food method to calculate the total weekly food for all animals and assigns whats returned to a variable called total weekly food
 		
-		// this 
+		double AverageDaily = CalcAvg(DailyFood, NumberOfPets);
+
+		// calls the average daily food method to calculate the average daily food for all animals and assigns whats returned to a variable called average daily
+
+		double averageWeight = averageweight(weight, NumberOfPets);
 
 	}
 
