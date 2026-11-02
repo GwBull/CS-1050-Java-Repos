@@ -36,19 +36,9 @@ public class ProjectIteration1AnimalRescue
 
 		// start the methods 
 
-		PetNames(NumberOfPets, KeyboardInput, PetNames);
+		enterAnimalData(NumberOfPets, KeyboardInput, PetNames, weight, DailyFood);
 
-		// fills the pet names array with data from the user
-
-		getweight(weight, NumberOfPets, KeyboardInput);
-
-		// fills the weight array with data from the user
-
-		DailyFood(NumberOfPets, KeyboardInput, PetNames, DailyFood);
-
-		// fills the daily food array with data from the user
-		
-		// after these methods the arrays should be filled with datd from the user and parallel to each other
+		// fills all the arrays with data from the user
 
 		weeklyFood(DailyFood, NumberOfPets);
 
@@ -165,11 +155,11 @@ public class ProjectIteration1AnimalRescue
 
 	//start of pet names method
 
-	public static void PetNames (int NumberOfPets, Scanner KeyboardInput, String[] PetNames)
+	public static void enterAnimalData (int NumberOfPets, Scanner KeyboardInput, String[] PetNames,double weight[], double DailyFood[])
 	{
 		// start the for loop 
 
-		System.out.println("Enter Pet Name Section");
+		System.out.println("Enter Pet Data Entry Section");
 
 		for (int i = 0; i < NumberOfPets; i++)
 		{
@@ -178,11 +168,31 @@ public class ProjectIteration1AnimalRescue
 			PetNames[i] = KeyboardInput.nextLine();
 		}
 
+		// use for loop for pet names to iterate through the array and fill it with data from the user
+
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			System.out.println("What is the weight of pet " + (i + 1) + "in the rescue center:");
+			
+			weight[i] = KeyboardInput.nextDouble();
+		}
+
+		// use for loop for pet weights to iterate through the array and fill it with data from the user
+
+		for (int i = 0; i < NumberOfPets; i++)
+		{
+			System.out.println("How much food does " + PetNames[i] + " eat daily:");
+			
+			DailyFood[i] = KeyboardInput.nextDouble();
+		}
+
+		// use for loop for pet daily food to iterate through the array and fill it with data from the user
 		
 		
 	}
 
 	// end of the pet names method 
+	
 	// start the daily food method 
 
 	public static void DailyFood(int NumberOfPets, Scanner KeyboardInput, String[] PetNames, double DailyFood[])
