@@ -193,7 +193,6 @@ public class ProjectIteration1AnimalRescue
 
 		}
 		
-		KeyboardInput.nextLine();
 
 		
 		}
