@@ -36,7 +36,7 @@ public class ProjectIteration1AnimalRescue
 
 		// start the methods 
 
-		enterAnimalData(NumberOfPets, KeyboardInput, PetNames, weight, DailyFood);
+		enterAnimalData( KeyboardInput, PetNames, weight, DailyFood);
 
 		// fills all the arrays with data from the user.. all three of them 
 
@@ -155,13 +155,13 @@ public class ProjectIteration1AnimalRescue
 
 	//start of pet names method
 
-	public static void enterAnimalData (int NumberOfPets, Scanner KeyboardInput, String[] PetNames,double weight[], double DailyFood[])
+	public static void enterAnimalData (Scanner KeyboardInput, String[] PetNames,double weight[], double DailyFood[])
 	{
 		// start the for loop 
 
 		System.out.println("Enter Pet Data Entry Section");
 
-		for (int i = 0; i < NumberOfPets; i++)
+		for (int i = 0; i < PetNames.length; i++)
 		{
 			System.out.println("What is the name of pet " + (i + 1) + "in the rescue center:");
 			
@@ -170,7 +170,7 @@ public class ProjectIteration1AnimalRescue
 
 		// use for loop for pet names to iterate through the array and fill it with data from the user
 
-		for (int i = 0; i < NumberOfPets; i++)
+		for (int i = 0; i < PetNames.length; i++)
 		{
 			System.out.println("What is the weight of pet " + (i + 1) + "in the rescue center:");
 			
@@ -179,7 +179,7 @@ public class ProjectIteration1AnimalRescue
 
 		// use for loop for pet weights to iterate through the array and fill it with data from the user
 
-		for (int i = 0; i < NumberOfPets; i++)
+		for (int i = 0; i < PetNames.length; i++)
 		{
 			System.out.println("How much food does " + PetNames[i] + " eat daily:");
 			
