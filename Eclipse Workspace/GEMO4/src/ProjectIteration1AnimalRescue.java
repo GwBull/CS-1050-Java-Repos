@@ -26,16 +26,12 @@ public class ProjectIteration1AnimalRescue
 				
 		double DailyFood[] = new double [NumberOfPets];
 
+		// creates an array called daily food and the array length is the amount of pets from the user
+		// using a double data type to hold the daily food of each pet
+
 		double weight[] = new double[NumberOfPets];
 
-		double dailyFood[] =new DailyFood[NumberOfPets];
-
-		// create weight array to store animals weights in parralell array to the other arrays
-
-		// creates an array and length input from the user using an method \
-		// the length should be parallel to the number of pets 
-		// to hold the daily food of each do 
-		//using a double data type
+		// creates an array called weight and the array length is the amount of pets from the user
 
 		// start the methods 
 
@@ -45,11 +41,11 @@ public class ProjectIteration1AnimalRescue
 
 		DailyFood( NumberOfPets, KeyboardInput, PetNames);
 		
-		// after these methods the arrays should be filled with datd from the user and parrel to each other
+		// after these methods the arrays should be filled with datd from the user and parallel to each other
 
-
-
-
+		weeklyFood(DailyFood, NumberOfPets);
+		
+		// this 
 
 	}
 
@@ -194,6 +190,8 @@ public class ProjectIteration1AnimalRescue
 			
 			System.out.println("Pet " + (i + 1) + " eats " + WeeklyFood[i] + " units of food weekly.");
 		}
+
+		
 		
 	}
 
