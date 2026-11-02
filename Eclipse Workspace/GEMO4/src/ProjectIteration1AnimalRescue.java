@@ -272,7 +272,6 @@ public class ProjectIteration1AnimalRescue
 		
 		double averageWeight = totalWeight / NumberOfPets;
 		
-		System.out.println("The average weight of the pets is: " + averageWeight);
 
 		return averageWeight;
 	}
