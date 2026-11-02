@@ -36,7 +36,7 @@ public class ProjectIteration1AnimalRescue
 
 		// start the methods 
 
-		PetNames( NumberOfPets, KeyboardInput);
+		PetNames(NumberOfPets, KeyboardInput, PetNames);
 
 		// fills the pet names array with data from the user
 
@@ -44,7 +44,7 @@ public class ProjectIteration1AnimalRescue
 
 		// fills the weight array with data from the user
 
-		DailyFood( NumberOfPets, KeyboardInput, PetNames);
+		DailyFood(NumberOfPets, KeyboardInput, PetNames, DailyFood);
 
 		// fills the daily food array with data from the user
 		
@@ -53,7 +53,6 @@ public class ProjectIteration1AnimalRescue
 		weeklyFood(DailyFood, NumberOfPets);
 
 		// calls the weekly food method to calculate the weekly food of each pet and print it to the console
-
 
 		double totalweeklyfood = totalweeklyfood(DailyFood, NumberOfPets);
 
@@ -166,12 +165,8 @@ public class ProjectIteration1AnimalRescue
 
 	//start of pet names method
 
-	public static String[] PetNames(int NumberOfPets, Scanner KeyboardInput)
+	public static void PetNames (int NumberOfPets, Scanner KeyboardInput, String[] PetNames)
 	{
-		
-		String PetNames[] = new String[NumberOfPets];
-
-		// create an array called pet names that gets returned 
 		// start the for loop 
 
 		System.out.println("Enter Pet Name Section");
@@ -182,25 +177,23 @@ public class ProjectIteration1AnimalRescue
 			
 			PetNames[i] = KeyboardInput.nextLine();
 		}
+
 		
-		return PetNames;
+		
 	}
 
 	// end of the pet names method 
 	// start the daily food method 
 
-	public static double[] DailyFood(int NumberOfPets, Scanner KeyboardInput, String[] petNames)
+	public static void DailyFood(int NumberOfPets, Scanner KeyboardInput, String[] PetNames, double DailyFood[])
 	{
-		double DailyFood[] = new double[NumberOfPets];
-
 		for (int i = 0; i < NumberOfPets; i++)
 		{
-			System.out.println("How much food does " + petNames[i] + " eat daily:");
+			System.out.println("How much food does " + PetNames[i] + " eat daily:");
 			
 			DailyFood[i] = KeyboardInput.nextDouble();
 		}
 		
-		return DailyFood;
 	}
 
 	// end of the daily food method
@@ -236,6 +229,8 @@ public class ProjectIteration1AnimalRescue
 			
 			//store the eight of each pet in a weight array 
 		}
+
+		// reurn void to main becasue th earray has been passed 
 
 	}
 
