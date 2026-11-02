@@ -166,21 +166,19 @@ public class ProjectIteration1AnimalRescue
 			System.out.println("What is the name of pet " + (i + 1) + " in the rescue center:");
 			
 			PetNames[i] = KeyboardInput.nextLine();
-		}
+		
 
 		// use for loop for pet names to iterate through the array and fill it with data from the user
 
-		for (int i = 0; i < PetNames.length; i++)
-		{
+		
 			System.out.println("What is the weight of pet " + (i + 1) + " in the rescue center:");
 			
 			weight[i] = KeyboardInput.nextDouble();
-		}
+		
 
 		// use for loop for pet weights to iterate through the array and fill it with data from the user
 
-		for (int i = 0; i < PetNames.length; i++)
-		{
+		
 			System.out.println("How much food does " + PetNames[i] + " eat daily:");
 			
 			DailyFood[i] = KeyboardInput.nextDouble();
