@@ -182,6 +182,10 @@ public class ProjectIteration1AnimalRescue
 			System.out.println("How much food does " + PetNames[i] + " eat daily:");
 			
 			DailyFood[i] = KeyboardInput.nextDouble();
+
+			KeyboardInput.nextLine();
+
+			// clear lines 
 		}
 
 		// use for loop for pet daily food to iterate through the array and fill it with data from the user
