@@ -201,7 +201,7 @@ public class ProjectIteration1AnimalRescue
 		// use for loop for pet daily food to iterate through the array and fill it with data from the user
 		
 		
-	}
+	
 
 	// end of the pet names method 
 
