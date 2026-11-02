@@ -38,7 +38,7 @@ public class ProjectIteration1AnimalRescue
 
 		enterAnimalData(NumberOfPets, KeyboardInput, PetNames, weight, DailyFood);
 
-		// fills all the arrays with data from the user
+		// fills all the arrays with data from the user.. all three of them 
 
 		weeklyFood(DailyFood, NumberOfPets);
 
