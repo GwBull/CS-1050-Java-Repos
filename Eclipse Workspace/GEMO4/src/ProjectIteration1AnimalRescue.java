@@ -171,8 +171,9 @@ public class ProjectIteration1AnimalRescue
 			System.out.println("What is the name of pet " + (i + 1) + " in the rescue center:");
 			
 			PetNames[i] = KeyboardInput.nextLine();
-		
 
+		}
+		
 		// use for loop for pet names to iterate through the array and fill it with data from the user
 
 		for (int G = 0; G < weight.length; G++)
