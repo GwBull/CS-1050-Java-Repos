@@ -78,6 +78,10 @@ public class ProjectIteration1AnimalRescue
 		
 		return NumberOfPets;
 
+		KeyboardInput.nextLine();
+
+		//clear the enter key for user 
+
 		// return the number of pets to main method on the heap 
 		
 		// end the number of pets method 
