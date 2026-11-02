@@ -6,6 +6,8 @@ public class ProjectIteration1AnimalRescue
 
 	public static void main(String[] args)
 	{
+
+		Scanner KeyboardInput = new Scanner(System.in);
 		
 
 		// initialize scanner to get keyboard input from user
@@ -25,6 +27,8 @@ public class ProjectIteration1AnimalRescue
 
 		double weight[] = new double[NumberOfPets];
 
+		double dailyFood[] =new DailyFood[NumberOfPets];
+
 		// create weight array to store animals weights in parralell array to the other arrays
 
 		// creates an array and length input from the user using an method \
@@ -32,13 +36,23 @@ public class ProjectIteration1AnimalRescue
 		// to hold the daily food of each do 
 		//using a double data type
 
+		// start the methods 
+
+		PetNames( NumberOfPets, KeyboardInput);
+
+		getweight(weight, NumberOfPets, KeyboardInput);
+
+		DailyFood( NumberOfPets, KeyboardInput, PetNames);
+
+
+
 	}
 
 	public static int getAnimalNumber(Scanner KeyboardInput)
 	{
 		System.out.println("Please Enter the number of pets: ");
 		
-		// propmt the user to enter the number of pets 
+		// prompt the user to enter the number of pets 
 		
 		int NumberOfPets = KeyboardInput.nextInt();
 
@@ -120,26 +134,6 @@ public class ProjectIteration1AnimalRescue
 
 	}
 	
-	public static int NumberOfPets(Scanner KeyboardInput)
-	{
-		// initialize scanner to get keyboard input from user
-
-		System.out.println("pet number Section");
-		
-		System.out.println("How many pets do you have?");
-
-		//prompt user to input the number of pets they have
-		
-		int NumberOfPets = KeyboardInput.nextInt();
-
-		// store the number of pets in a variable called NumberOfPets
-		
-		return NumberOfPets;
-
-		// return the value of NumberOfPets to the main method
-	}
-
-	// end of number of pets method
 
 	//start of pet names method
 
@@ -172,7 +166,7 @@ public class ProjectIteration1AnimalRescue
 
 		for (int i = 0; i < NumberOfPets; i++)
 		{
-			System.out.println("How much food does " + petNames[i] + " eat daily?");
+			System.out.println("How much food does " + petNames[i] + " eat daily:");
 			
 			DailyFood[i] = KeyboardInput.nextDouble();
 		}
@@ -262,9 +256,6 @@ public class ProjectIteration1AnimalRescue
 	}
 
 	// end of the compare average weight method
-	
-// this is a test  for git
-	
 	
 
 }
