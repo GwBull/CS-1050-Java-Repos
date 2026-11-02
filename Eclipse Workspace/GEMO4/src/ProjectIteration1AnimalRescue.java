@@ -75,12 +75,13 @@ public class ProjectIteration1AnimalRescue
 		int NumberOfPets = KeyboardInput.nextInt();
 
 		// assign the user input to a variable called number of pets
-		
-		return NumberOfPets;
 
 		KeyboardInput.nextLine();
 
 		//clear the enter key for user 
+		
+		return NumberOfPets;
+
 
 		// return the number of pets to main method on the heap 
 		
