@@ -163,7 +163,7 @@ public class ProjectIteration1AnimalRescue
 
 		for (int i = 0; i < PetNames.length; i++)
 		{
-			System.out.println("What is the name of pet " + (i + 1) + "in the rescue center:");
+			System.out.println("What is the name of pet " + (i + 1) + " in the rescue center:");
 			
 			PetNames[i] = KeyboardInput.nextLine();
 		}
@@ -172,7 +172,7 @@ public class ProjectIteration1AnimalRescue
 
 		for (int i = 0; i < PetNames.length; i++)
 		{
-			System.out.println("What is the weight of pet " + (i + 1) + "in the rescue center:");
+			System.out.println("What is the weight of pet " + (i + 1) + " in the rescue center:");
 			
 			weight[i] = KeyboardInput.nextDouble();
 		}
