@@ -59,11 +59,21 @@ public class ProjectIteration1AnimalRescue
 
 		// calls the total weekly food method to calculate the total weekly food for all animals and assigns whats returned to a variable called total weekly food
 		
-		double AverageDaily = CalcAvg(DailyFood, NumberOfPets);
+		double AverageDailyFood = CalcAvg(DailyFood, NumberOfPets);
 
 		// calls the average daily food method to calculate the average daily food for all animals and assigns whats returned to a variable called average daily
 
-		double averageWeight = averageweight(weight, NumberOfPets);
+		double averageWeight = getaverageweight(weight, NumberOfPets);
+
+		// calls the average weight method to calculate the average weight for all animals and assigns whats returned to a variable called average weight'
+
+		compareaverageweight(weight, NumberOfPets, averageWeight);
+
+		// call compare average weight method to compare each pet's weight to the average weight and print out if they are above or below average
+
+		CompareAvgfood(AverageDailyFood, DailyFood, NumberOfPets, PetNames);
+
+		// call compare average food method to compare each pet's daily food to the average daily food and print out if they are above or below average
 
 	}
 
@@ -130,7 +140,7 @@ public class ProjectIteration1AnimalRescue
 
 	}
 
-	public static void CompareAvg (double averagedailyfood, double DailyFood[], int NumberOfPets, String petNames[])
+	public static void CompareAvgfood (double averagedailyfood, double DailyFood[], int NumberOfPets, String petNames[])
 	{
 		for (int i = 0; i < NumberOfPets; i++)
 		{
@@ -232,7 +242,7 @@ public class ProjectIteration1AnimalRescue
 	// end of the weight method
 	// start of the average weight method
 
-	public static void getaverageweight(double weight[], int NumberOfPets)
+	public static double getaverageweight(double weight[], int NumberOfPets)
 	{
 		double totalWeight = 0;
 
@@ -249,6 +259,8 @@ public class ProjectIteration1AnimalRescue
 		double averageWeight = totalWeight / NumberOfPets;
 		
 		System.out.println("The average weight of the pets is: " + averageWeight);
+
+		return averageWeight;
 	}
 
 	// end of the average weight method
