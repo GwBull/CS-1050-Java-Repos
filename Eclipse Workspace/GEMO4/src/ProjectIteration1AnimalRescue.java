@@ -185,8 +185,11 @@ public class ProjectIteration1AnimalRescue
 			
 			DailyFood[L] = KeyboardInput.nextDouble();
 
-			KeyboardInput.nextLine();
+		}
+		
+		KeyboardInput.nextLine();
 
+		
 		}
 
 		// use for loop for pet daily food to iterate through the array and fill it with data from the user
