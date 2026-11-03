@@ -9,6 +9,8 @@ public class GEMO5SimpleRectangleClass
 		 
 		 double area = BasicRectangle.getArea;
 		 
+		 Basicrectangle[] Rectangle = new BasicRectangle();
+		 
 		 System.out.println("the area is"+area);
 		 
 		 // create an array to store rectangle objects with a length of 4
