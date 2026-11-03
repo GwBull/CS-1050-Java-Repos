@@ -235,24 +235,7 @@ public class ProjectIteration1AnimalRescue
 	}
 
 	// end of the weekly food method
-	// start of the weight method
-
-	public static void getweight(double weight[], int NumberOfPets,Scanner KeyboardInput)
-	{		
-		for (int i = 0; i < NumberOfPets; i++)
-		{
-			System.out.println("What is the weight of pet " + (i + 1) + "in the rescue center");
-			
-			weight[i] = KeyboardInput.nextDouble();
-			
-			//store the eight of each pet in a weight array 
-		}
-
-		// reurn void to main becasue th earray has been passed 
-
-	}
-
-	// end of the weight method
+	
 	// start of the average weight method
 
 	public static double getaverageweight(double weight[], int NumberOfPets)
