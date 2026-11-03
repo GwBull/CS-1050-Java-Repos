@@ -42,7 +42,7 @@ public class ProjectIteration1AnimalRescue
 
 		weeklyFood(DailyFood, NumberOfPets);
 
-		// calls the weekly food method to calculate the weekly food of each pet and print it to the console
+		// calls the weekly food method to calculate the weekly food of each pet and prints it to the console
 
 		double totalweeklyfood = totalweeklyfood(DailyFood, NumberOfPets);
 
@@ -166,6 +166,8 @@ public class ProjectIteration1AnimalRescue
 
 		System.out.println("Enter Pet Data Entry Section");
 
+		// use a for loop to iterate through the array and fill it with data from the user
+
 		for (int i = 0; i < PetNames.length; i++)
 		{
 			System.out.println("What is the name of pet " + (i + 1) + " in the rescue center:");
@@ -193,12 +195,9 @@ public class ProjectIteration1AnimalRescue
 
 		}
 		
-
-		
 		}
 
-		// use for loop for pet daily food to iterate through the array and fill it with data from the user
-		
+		// use for loop for all arrays to fill them with data from the user 
 		
 	
 
