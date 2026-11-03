@@ -6,6 +6,8 @@ public class GEMO5SimpleRectangleClass
 	{
 		
 		 BasicRectangle [] Rectangle = new BasicRectangle [4];
+		 
+		 // create an array to store rectangle objects with a length of 4
 		
 		}
 
@@ -39,7 +41,7 @@ public class GEMO5SimpleRectangleClass
 		
 		{
 			
-	/** Return the area of this circle */
+	
 		 getArea(); {
 		
 			return Length * Width; 
