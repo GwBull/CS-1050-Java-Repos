@@ -283,8 +283,7 @@ public class ProjectIteration1AnimalRescue
 		}
 	}
 
-	// end of the compare average weight method
-	
+		// end of the compare average weight method
 
 }
 
