@@ -54,7 +54,7 @@ class SimpleCircle {
     radius = newRadius;
   }
   
-  void set radius (double newradius)
+  void setradius (double newradius)
   
 {
 	  if (newradius >0);
