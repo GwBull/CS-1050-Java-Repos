@@ -6,6 +6,8 @@ public class GEMO5SimpleRectangleClass
 	{
 		
 		 BasicRectangle [] Rectangle = new BasicRectangle [4];
+
+		 // creates an array of 4 slots that can hold data type rectangle of the BasicRectangle class
 		 		 
 		  Rectangle[0] = new BasicRectangle();
 
@@ -86,5 +88,5 @@ public class GEMO5SimpleRectangleClass
 		}
 
 	
-	}
+	
 
