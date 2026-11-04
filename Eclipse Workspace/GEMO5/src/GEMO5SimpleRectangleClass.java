@@ -6,18 +6,23 @@ public class GEMO5SimpleRectangleClass
 	{
 		
 		 BasicRectangle [] Rectangle = new BasicRectangle [4];
+		 		 
+		  Rectangle[0] = new BasicRectangle();
+
+		// puts a new real rectnagle in slot 0 of the array
+
+		 double area = Rectangle[0].getArea();
+
+		 // sets area varibale to the area of the rectangle in slot 0 of the array
 		 
-		 double area = BasicRectangle.getArea;
+		 System.out.println("the area is "+area);
+
+		 // prints out the area of the rectangle
+		 //from the basic rectangle class
 		 
-		 Basicrectangle[] Rectangle = new BasicRectangle();
-		 
-		 System.out.println("the area is"+area);
-		 
-		 // create an array to store rectangle objects with a length of 4
-		
 		}
 
-	class BasicRectangle
+	static class BasicRectangle
 	
 	// implement class name set to BasicRectangle 
 	
@@ -44,11 +49,9 @@ public class GEMO5SimpleRectangleClass
 		return Length; 
 		
 		}
-		
-		{
 			
 	
-		 double getArea(); 
+		 double getArea() 
 		 
 		 {
 		
@@ -63,4 +66,4 @@ public class GEMO5SimpleRectangleClass
 
 	
 	}
-}
+
