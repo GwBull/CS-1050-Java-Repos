@@ -9,11 +9,13 @@ public class GEMO5SimpleRectangleClass
 		 		 
 		  Rectangle[0] = new BasicRectangle();
 
+		//creates a new object of the basci reectangle class and puts it in slot 0 of the array
+
 		// puts a new real rectnagle in slot 0 of the array
 
 		 double area = Rectangle[0].getArea();
 
-		 // sets area varibale to the area of the rectangle in slot 0 of the array
+		 // sets area variable to the area of the rectangle in slot 0 of the array
 		 
 		 System.out.println("the area is "+area);
 
@@ -24,7 +26,9 @@ public class GEMO5SimpleRectangleClass
 
 	static class BasicRectangle
 	
-	// implement class name set to BasicRectangle 
+	// implement class name set to BasicRectangle  
+
+	// creates essentially a new data type called BasicRectangle
 	
 	{
 		private double Width = 5;
@@ -39,12 +43,22 @@ public class GEMO5SimpleRectangleClass
 			
 		}
 		double getWidth() {
+
+			// method to get the width of the rectangle
+			//when we call this method into the main method it will return the width of the rectangle to the main method
 		
 		return Width;
+
+		// returns the width of the rectangle to the main method when called 
 		
 		}
 		
-		double getLength() {
+		double getLength()
+		
+		{
+			
+			// method to get the length of the rectangle
+			//when we call this method into the main method it will return the length of the rectangle to the main method
 			
 		return Length; 
 		
@@ -52,10 +66,17 @@ public class GEMO5SimpleRectangleClass
 			
 	
 		 double getArea() 
+
+		 // method to get the area of the rectangle
+		//when we call this method into the main method it will return the area of the rectangle to the main method
 		 
 		 {
 		
 			return Length * Width; 
+
+			// returns the area of the rectangle to the main method when called 
+		 
+		 }
 			  
 		}
 		
