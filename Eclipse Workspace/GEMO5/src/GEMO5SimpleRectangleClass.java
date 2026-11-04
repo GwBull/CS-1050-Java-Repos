@@ -11,9 +11,9 @@ public class GEMO5SimpleRectangleClass
 		 		 
 		  Rectangle[0] = new BasicRectangle();
 
-		//creates a new object of the basci reectangle class and puts it in slot 0 of the array
+		//creates a new object of the basic rectangle class and puts it in slot 0 of the array
 
-		// puts a new real rectnagle in slot 0 of the array
+		// puts a new real rectangle in slot 0 of the array
 
 		 double area = Rectangle[0].getArea();
 
@@ -63,6 +63,8 @@ public class GEMO5SimpleRectangleClass
 			//when we call this method into the main method it will return the length of the rectangle to the main method
 			
 		return Length; 
+		
+		//returns the length to the main method
 		
 		}
 			
