@@ -17,9 +17,12 @@ public class GEMO5SimpleRectangleClass
 
 		 double area = Rectangle[0].getArea();
 
+		 double permiter = Rectangle[0].getPermiter();
+
 		 // sets area variable to the area of the rectangle in slot 0 of the array
 		 
 		 System.out.println("the area is "+area);
+		 System.out.println("the permiter is "+permiter);
 
 		 // prints out the area of the rectangle
 		 //from the basic rectangle class
@@ -80,6 +83,19 @@ public class GEMO5SimpleRectangleClass
 
 			// returns the area of the rectangle to the main method when called 
 		 
+		 }
+
+		 double getPermiter()
+
+		 // method to get the permiter of a rectangle
+		//when we call this method into the main method it will return the permiter of the rectangle to the main method
+
+		 {
+			 
+			 return (Length * 2) + (Width * 2);
+			 
+			 // returns the permiter of the rectangle to the main method when called 
+			 
 		 }
 			  
 		}
