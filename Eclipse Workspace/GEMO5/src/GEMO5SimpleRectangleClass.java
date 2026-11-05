@@ -1,4 +1,6 @@
 
+import java.util.Scanner;
+
 public class GEMO5SimpleRectangleClass
 {
 
@@ -15,7 +17,37 @@ public class GEMO5SimpleRectangleClass
 
 		// puts a new real rectangle in slot 0 of the array
 
-		 double area = Rectangle[0].getArea();
+		Rectangle[1] = new BasicRectangle();
+
+		//creates a new object of the basic rectangle class and puts it in slot 1 of the array
+
+		Rectangle[1].setWidth(10);
+
+		// sets the width of the rectangle in slot 1 of the array to 10 using the setWidth method from the basic rectangle class
+
+		Scanner KeyboardInput = new Scanner(System.in); 
+
+		System.out.println("Please set the width of the rectangle is:");
+
+		// prompts user for the input of the width 
+
+		double width = KeyboardInput.nextDouble();
+
+		// sets user input to a variable called width
+
+		Rectangle[0].setWidth(width);
+
+		//sets the width of rectangle in slot 0 of the array
+		//using the setwidth method from basic rectangle class
+		// we are passing in the user input to set the width of the rectangle in slot 0 of the array
+		// we use that method to chnage the private data field of the rectangle in slot 0 of the array to the user input
+		//we use . set width to call the method from the basic rectangle class 
+		// we use the rectangle[0] to call the object in slot 0 of the array
+		// we use the . to call the method from the basic rectangle class
+		// the user input set == width is passed into the method 
+		// this will chnage the private data feild of the rectangle in slot 0 of the array to the user input
+
+		double area = Rectangle[0].getArea();
 
 		 double permiter = Rectangle[0].getPermiter();
 
