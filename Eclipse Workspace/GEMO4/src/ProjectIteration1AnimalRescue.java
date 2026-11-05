@@ -12,6 +12,13 @@ public class ProjectIteration1AnimalRescue
 
 		// initialize scanner to get keyboard input from user
 		
+		System.out.println("*********************************************");
+		System.out.println("Welcome to the animal rescue center Program");
+		System.out.println("*********************************************");
+
+		
+		
+		
 
 		int NumberOfPets = getAnimalNumber(KeyboardInput);
 
@@ -110,8 +117,9 @@ public class ProjectIteration1AnimalRescue
 			// end of the total weekly food method
 
 	}
-
-	public static double CalcAvg (double DailyFood[], int NumberOfPets)
+	
+		
+		public static double CalcAvg (double DailyFood[], int NumberOfPets)
 	{
 		double total = 0;
 
