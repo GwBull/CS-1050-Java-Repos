@@ -93,7 +93,7 @@ public class ProjectIteration1AnimalRescue
 	{
 		double total = 0;
 
-		// insert local varible and set total to 0 
+		// insert local variable and set total to 0 
 
 		for (int i = 0; i < NumberOfPets; i++)
 		{
@@ -115,7 +115,7 @@ public class ProjectIteration1AnimalRescue
 	{
 		double total = 0;
 
-		// insert local varible and set total to 0 
+		// insert local variable and set total to 0 
 
 		for (int i = 0; i < NumberOfPets; i++)
 		{
