@@ -61,7 +61,7 @@ public class GEMO5SimpleRectangleClass
 		//sets the length of rectangle in slot 0 of the array
 		//using the setlength method from basic rectangle class
 		// we are passing in the user input to set the length of the rectangle in slot
-		// we use that method to chnage the private data field of the rectangle in slot 0 of the array to the user input
+		// we use that method to change the private data field of the rectangle in slot 0 of the array to the user input
 		//we use . set length to call the method from the basic rectangle class
 		// we use the rectangle[0] to call the object in slot 0 
 
