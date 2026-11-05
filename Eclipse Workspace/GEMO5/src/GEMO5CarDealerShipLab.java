@@ -63,6 +63,9 @@ public class GEMO5CarDealerShipLab
 
 	}
 	
+	// print out to console make models and price 
+	// start 
+	
 	static class Dealership
 	
 	{
@@ -72,6 +75,14 @@ public class GEMO5CarDealerShipLab
 		
 		private String Name;
 	
+	
+	
+	public void Dealership(double lotsize,doulbe currentlot,String Name);
+	
+	{
+		this.lotsize = lotsize;
+		this.currentlot = currentlot;
+		this.Name = Name;
 	}
 	
 
