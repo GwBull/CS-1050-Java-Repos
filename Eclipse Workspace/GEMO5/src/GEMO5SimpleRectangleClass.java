@@ -35,6 +35,15 @@ public class GEMO5SimpleRectangleClass
 
 		// sets user input to a variable called width
 
+		System.out.println("please set the length of the rectangle is:");
+
+		//prompts user for the input of the length
+
+		double length = KeyboardInput.nextDouble();
+
+		// sets user input to a variable called length
+
+
 		Rectangle[0].setWidth(width);
 
 		//sets the width of rectangle in slot 0 of the array
@@ -46,6 +55,15 @@ public class GEMO5SimpleRectangleClass
 		// we use the . to call the method from the basic rectangle class
 		// the user input set == width is passed into the method 
 		// this will chnage the private data feild of the rectangle in slot 0 of the array to the user input
+
+		Rectangle[0].setLength(length);
+
+		//sets the length of rectangle in slot 0 of the array
+		//using the setlength method from basic rectangle class
+		// we are passing in the user input to set the length of the rectangle in slot
+		// we use that method to chnage the private data field of the rectangle in slot 0 of the array to the user input
+		//we use . set length to call the method from the basic rectangle class
+		// we use the rectangle[0] to call the object in slot 0 
 
 		double area = Rectangle[0].getArea();
 
@@ -159,6 +177,24 @@ public class GEMO5SimpleRectangleClass
 			 
 			 return Width;
 			 // returns the width of the rectangle to the main method when called
+
+
+		 }
+		 
+
+			double setLength(double Length)
+
+			 // create a method using a setter to set the length of the rectangle to a new value that is passed in when called from the main method
+
+			 {
+
+			this.Length = Length;
+			 
+			 // sets the length of the rectangle to the value passed in when called from the main method
+			 
+			 return Length;
+			 // returns the length of the rectangle to the main method when called
+
 
 
 		 }
