@@ -45,6 +45,8 @@ public class GEMO5CarDealerShipLab
 	  double getPrice(){
 	  
 	  return price;
+	  // returns the price of the car object to the user input using the return keyword
+	  // if we do .getPrice() it will return the price of the car object
 			  
 	}
 	  // get make method 
