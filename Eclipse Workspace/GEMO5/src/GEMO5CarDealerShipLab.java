@@ -119,8 +119,14 @@ public class GEMO5CarDealerShipLab
 	
 	{
 		this.lotsize = lotsize;
+		// sets the lotsize of the dealership object to the user input using the this keyword
 		this.currentlot = currentlot;
 		this.Name = Name;
+
+		// these are essentially say this.name = Name meaning make the name of the dealership object equal = to anything 
+		//we can call this in the main method by doing d1.Name = "Georges Dealership" and it will set the name of the dealership object to Georges Dealership
+		// it sets the current lot of the dealership object to the user input using the this keyword
+		// so in main method we can do d1.currentlot = 50 and it will set the current lot of the dealership object to 50
 	}
 	
 
