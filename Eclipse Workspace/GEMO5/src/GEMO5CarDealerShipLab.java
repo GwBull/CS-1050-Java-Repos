@@ -26,7 +26,7 @@ public class GEMO5CarDealerShipLab
 	
 	// creates an attribute of the car model
 	
-	public void car(String Make,String Model,Double Price)
+	public  Car (String Make,String Model,Double Price)
 	
 	{ 
 		this.price = Price;
@@ -71,6 +71,9 @@ public class GEMO5CarDealerShipLab
 		// sets the make of the car object to the user input using the this keyword
 		return make;
 		// returns the make of the car object to the user input using the return keyword
+
+		// if we do .setmake("Subaru") it will set the make of the car object to Subaru and return Subaru
+		// we can do car1.setMake("Subaru") and it will set the make of the car object to Subaru and return Subaru
 	}
 
 	String setModel(String Model){
@@ -109,9 +112,7 @@ public class GEMO5CarDealerShipLab
 		//this data type will hold the lot size, current lot and name of the dealership
 	
 	
-	
-	
-	public void Dealership(double lotsize,double currentlot,String Name)
+	public Dealership(double lotsize,double currentlot,String Name)
 
 	// constructor to make a new dealership object
 	// the user will input this data 
@@ -126,8 +127,12 @@ public class GEMO5CarDealerShipLab
 		// these are essentially say this.name = Name meaning make the name of the dealership object equal = to anything 
 		//we can call this in the main method by doing d1.Name = "Georges Dealership" and it will set the name of the dealership object to Georges Dealership
 		// it sets the current lot of the dealership object to the user input using the this keyword
+		// so dealership.name = "Georges Dealership" will set the name of the dealership object to Georges Dealership
 		// so in main method we can do d1.currentlot = 50 and it will set the current lot of the dealership object to 50
 	}
+
+
+
 	
 
 	 
@@ -141,4 +146,5 @@ public class GEMO5CarDealerShipLab
 	
 	
 	
-}
+
+	
