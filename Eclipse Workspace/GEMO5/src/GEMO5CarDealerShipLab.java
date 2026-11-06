@@ -1,4 +1,7 @@
 
+import java.util.Scanner;
+//bring in scanner class 
+
 public class GEMO5CarDealerShipLab
 {
 
@@ -93,6 +96,7 @@ public class GEMO5CarDealerShipLab
 		// prints out the make of the car object
 
 	}
+}
 	
 	// print out to console make models and price 
 	// start 
@@ -129,6 +133,41 @@ public class GEMO5CarDealerShipLab
 		// so dealership.name = "Georges Dealership" will set the name of the dealership object to Georges Dealership
 		// so in main method we can do d1.currentlot = 50 and it will set the current lot of the dealership object to 50
 	}
+
+	public double getLotsize() {
+		return lotsize;
+	}
+
+	public double getCurrentlot() {
+		return currentlot;
+	}
+
+	public String getName() {
+		return Name;
+	}
+
+	public String setName(String Name) {
+		this.Name = Name;
+		return Name;
+	}
+
+	public double setLotsize(double lotsize) {
+		this.lotsize = lotsize;
+		return lotsize;
+	}
+
+	public double setCurrentlot(double currentlot) {
+		this.currentlot = currentlot;
+		return currentlot;
+	}
+}
+
+// end of dealership class
+
+}
+
+//end of main class 
+
 
 
 
