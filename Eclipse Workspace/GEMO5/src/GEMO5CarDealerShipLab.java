@@ -136,29 +136,47 @@ public class GEMO5CarDealerShipLab
 
 	public double getLotsize() {
 		return lotsize;
+		// returns the lot size of the dealership data type
+		// so we can do d1.getLotsize() and it will return the lot size of the dealership object
 	}
 
 	public double getCurrentlot() {
 		return currentlot;
+		// returns the current lot of the dealership data type
+		// so we can do d1.getCurrentlot() and it will return the current lot of the dealership object
 	}
 
 	public String getName() {
 		return Name;
+		// returns the name of the dealership data type
+		// so we can do d1.getName() and it will return the name of the dealership object
 	}
 
 	public String setName(String Name) {
 		this.Name = Name;
 		return Name;
+		// sets the name of the dealership data type
+		// so we can do d1.setName("Georges Dealership") and it will set the name of the dealership object to Georges Dealership
+		// this is becuase the varibale in this class is private and we cannot access it directly 
+		// from the main method 
 	}
 
 	public double setLotsize(double lotsize) {
 		this.lotsize = lotsize;
 		return lotsize;
+		// sets the lot size of the dealership data type
+		// so we can do d1.setLotsize(100) and it will set the lot size 
+		// this is becuase the varibale in this class is private and we cannot access it directly
+		//we use this to change the private variable lotsize to the user input lotsize and return the new lotsize
 	}
 
 	public double setCurrentlot(double currentlot) {
 		this.currentlot = currentlot;
 		return currentlot;
+		// sets the current lot of the dealership data type
+		// so we can do d1.setCurrentlot(50) and it will set the current lot 
+		// this is becuase the varibale in this class is private and we cannot access it directly
+		//we use this to change the private variable currentlot to the user input currentlot and return the new currentlot
 	}
 }
 
