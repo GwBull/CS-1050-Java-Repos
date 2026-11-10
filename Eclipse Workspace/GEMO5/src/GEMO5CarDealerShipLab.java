@@ -40,7 +40,7 @@ public class GEMO5CarDealerShipLab
 	// for example if we want to get the model of the car we will need to use the getModel method to access it from the car class
 	// get.make and get.model are methods that will be used to access the make and model of the car from the car class
 	
-	public Car(String make,String Model,Double Price);
+	public Car(String make,String Model,Double Price)
 	// constructor to make a new car
 	
 	{ 
@@ -88,9 +88,9 @@ public class GEMO5CarDealerShipLab
 	  
 	public void PrintCarDetails() {
 		
-		System.out.println("Price:"+Car.getPrice());
-		System.out.println("Model:"+Car.getModel());
-		System.out.println("Make:"+Car.getMake());
+		System.out.println("Price:"+Car.getPrice())
+		System.out.println("Model:"+Car.getModel())
+		System.out.println("Make:"+Car.getMake())
 
 	}
 	// end of the car class
@@ -116,7 +116,7 @@ public class GEMO5CarDealerShipLab
 		// to get the lot size, current lot and name of the dealership we will need to use a get method to access it from the dealership class
 		
 
-	public void Dealership(double lotsize,double currentlot,String Name);
+	public void Dealership(double lotsize,double currentlot,String Name)
 	
 	{
 		this.lotsize = lotsize;
@@ -142,8 +142,13 @@ public class GEMO5CarDealerShipLab
 		
 		return currentlot;
 	}
-	// this will get the current
+	// this will get the current lot and return it to the main method 
+	// if we code car1().getcurrentlot 
+	// it will return it to the main method 
 	// end of the get lot size method 
+
+	
+	
 
 	
 
@@ -158,4 +163,5 @@ public class GEMO5CarDealerShipLab
 	
 	
 	
+	}
 }
