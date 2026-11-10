@@ -5,6 +5,8 @@ public class GEMO5CarDealerShipLab
 	public static void main(String[] args)
 	{
 		// TODO Auto-generated method stub
+		
+
 
 	}
 	// end of main class
