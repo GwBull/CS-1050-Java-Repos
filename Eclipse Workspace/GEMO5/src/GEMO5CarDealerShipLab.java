@@ -10,22 +10,32 @@ public class GEMO5CarDealerShipLab
 
 		// intialize scanner 
 
-		System.out.println("Please enter the amount of dealerships");
+		//  example for a car
+        Car myCar = new Car("Toyota","Tacoma",40000);
 
-		int DealershipAmount = KeyboardInput.nextInt();
+		// sets unchangable values to the car 
+		// make is toyota model is tacoma price is 40000
+        
+        //  example for a dealership
+        Dealership myDealership = new Dealership(60.0, 22.0, "Georges Dealer");
+		// create new dealership that has final values that wont change 
+		// 22.0 is the current lot size 
+		//and 60.0 is the max lot based on the dealership class
 
-		System.out.println("Please enter the amount of cars");
+		// sets the hardcoded dealership 
 
-		int CarAmount = KeyboardInput.nextInt();
+        // Print out the details of both objects
+        System.out.println("  the Car Details are ");
 
-		// asks user for amount of cars and amount of dealerships for lengths
+		// formatting for car details print out a cars make model and price 
 
-		Dealership [] Dealerships = new Dealership[DealershipAmount];
-		// create new dealerships array with a length of 10 
+        myCar.PrintCarDetails();
 
-		Car[] Cars = new Car[CarAmount];
-		// creates new car array 
-		
+        System.out.println("dealer deatils");
+		// format the dealer deatils 
+
+        myDealership.printDealershipDetails();
+		// print out each attribute of a car dealership 
 
 	}
 	// end of main class
