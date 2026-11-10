@@ -17,7 +17,7 @@ public class GEMO5CarDealerShipLab
 
 		System.out.println("Please enter the amount of cars");
 
-		double CarAmount = KeyboardInput.nextDouble();\
+		double CarAmount = KeyboardInput.nextDouble();
 
 		// asks user for amount of cars and amount of dealerships for lengths
 
