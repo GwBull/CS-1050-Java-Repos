@@ -24,19 +24,24 @@ public class GEMO5CarDealerShipLab
 
 		//  example for a car
         allcars[0] = new Car("Toyota","Tacoma",40000);
+        allcars[1] = new Car("Subaru","CrossTrek",20000);
 
 		// sets  values to the car that cannot be changed
 		// make is Toyota model is Tacoma price is 40000
         // puts it into the all cars array at position one
+        // add a second car Subaru CrossTrek 20000
         
         //  example for a dealer ship
         allDealerships[0] = new Dealership(60.0, 22.0, "Georges Dealer");
+        allDealerships[0] = new Dealership(40.0, 30.0, "Toms Dealer");
+
 		// create new dealer ship that has final values that wont change 
 		// 22.0 is the current lot size 
 		//and 60.0 is the max lot based on the dealer ship class
         // puts it into the all dealerships array 
         //storing dealer ship data type/ class 
         // puts it into position 0
+        // added a second dealership in position 1 toms dealer 
 
 		// sets the hard coded dealer ship 
 
@@ -138,37 +143,10 @@ public class GEMO5CarDealerShipLab
 		System.out.println("Make:"+this.getMake());
 
 	}
+			
+			
+		
 	
-	public void AddCar() {
-		
-		return AddCar();
-		
-		if(currentlot < Lotsize) {
-			
-			cars[currentlot] = newCar;
-			
-			currentlot++;
-			// update the current lot variable to use for the if statement
-            System.out.println("Success! car Added the dealership ");
-            
-            // print out car added
-            
-            System.out.println("Updated current lot count: " + allDealerships[1].currentlot);
-            
-            // update the lot count 
-            
-        } else {
-        	
-        	System.out.println("error the lot is full! YOU CANNOT ADD NEW CARS");
-        	
-        	//print out error if lot size is smaller than current cars 
-			
-			
-		}
-			
-			
-		
-	}
 }
 	// end of the car class
 	// this is a print method that will print out the details of the car to the console
@@ -229,6 +207,33 @@ public class GEMO5CarDealerShipLab
 		return Name;
 
 	}
+	
+	public void AddCar(Car newCar) {
+		
+		return AddCar();
+		
+		if(currentlot < Lotsize) {
+			
+			cars[currentlot] = newCar;
+			
+			currentlot++;
+			// update the current lot variable to use for the if statement
+            System.out.println("Success! car Added the dealership ");
+            
+            // print out car added
+            
+            System.out.println("Updated current lot count: " + allDealerships[1].currentlot);
+            
+            // update the lot count to further compare 
+        } 
+		
+		else {
+        	
+        	System.out.println("error the lot is full! YOU CANNOT ADD NEW CARS");
+        	
+        	//print out error if lot size is smaller than current cars 
+			
+		}
 	// end of the get dealer name method 
 
 	public void printDealershipDetails(){
