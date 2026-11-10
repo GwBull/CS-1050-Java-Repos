@@ -13,25 +13,30 @@ public class GEMO5CarDealerShipLab
 		Car[] allcars = new Car [1];
 		
 		// create a new car array length of 1
-		// called allcars
+		// called all cars
+		// 
 		
 		Dealership[] allDealerships = new Dealership [1];
 		
 		//create a new dealer ship array length of 1
-		// called allDealerships 
-		//  holds the dealer ship class/data type
+		//called allDealerships 
+		//holds the dealer ship class/data type
 
 		//  example for a car
-        Car myCar1 = new Car("Toyota","Tacoma",40000);
+        allcars[0] = new Car("Toyota","Tacoma",40000);
 
 		// sets  values to the car that cannot be changed
 		// make is Toyota model is Tacoma price is 40000
+        // puts it into the all cars array at position one
         
         //  example for a dealer ship
-        Dealership myDealership1 = new Dealership(60.0, 22.0, "Georges Dealer");
+        allDealerships[0] = new Dealership(60.0, 22.0, "Georges Dealer");
 		// create new dealer ship that has final values that wont change 
 		// 22.0 is the current lot size 
 		//and 60.0 is the max lot based on the dealer ship class
+        // puts it into the all dealerships array 
+        //storing dealer ship data type/ class 
+        // puts it into position 0
 
 		// sets the hard coded dealer ship 
 
@@ -40,12 +45,12 @@ public class GEMO5CarDealerShipLab
 
 		// formatting for car details print out a cars make model and price 
 
-        myCar1.PrintCarDetails();
+        allcars[0].PrintCarDetails();
 
         System.out.println("**************Dealer Details****************");
 		// format the dealer details 
 
-        myDealership1.printDealershipDetails();
+        allDealerships[1].printDealershipDetails();
 		// print out each attribute of a car dealer ship 
 
 	}
@@ -148,13 +153,13 @@ public class GEMO5CarDealerShipLab
             
             // print out car added
             
-            System.out.println("Updated current lot count: " + dealership[1].currentlot);
+            System.out.println("Updated current lot count: " + allDealerships[1].currentlot);
             
             // update the lot count 
             
         } else {
         	
-        	System.out.println("error the lot is full!");
+        	System.out.println("error the lot is full! YOU CANNOT ADD NEW CARS");
         	
         	//print out error if lot size is smaller than current cars 
 			
