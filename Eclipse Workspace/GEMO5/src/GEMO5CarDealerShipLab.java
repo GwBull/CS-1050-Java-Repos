@@ -12,16 +12,19 @@ public class GEMO5CarDealerShipLab
 
 		System.out.println("Please enter the amount of dealerships");
 
-		double DealershipAmount = KeyboardInput.nextDouble();
+		int DealershipAmount = KeyboardInput.nextInt();
 
 		System.out.println("Please enter the amount of cars");
 
-		double CarAmount = KeyboardInput.nextDouble();
+		int CarAmount = KeyboardInput.nextInt();
 
 		// asks user for amount of cars and amount of dealerships for lengths
 
-		Dealership [] Dealerships = new Dealership[10];
+		Dealership [] Dealerships = new Dealership[DealershipAmount];
 		// create new dealerships array with a length of 10 
+
+		Car[] Cars = new Car[CarAmount];
+		// creates new car array 
 		
 
 	}
@@ -104,9 +107,9 @@ public class GEMO5CarDealerShipLab
 	  
 	public void PrintCarDetails() {
 		
-		System.out.println("Price:"+Car.getPrice())
-		System.out.println("Model:"+Car.getModel())
-		System.out.println("Make:"+Car.getMake())
+		System.out.println("Price:"+this.getPrice())
+		System.out.println("Model:"+this.getModel())
+		System.out.println("Make:"+this.getMake())
 
 	}
 }
