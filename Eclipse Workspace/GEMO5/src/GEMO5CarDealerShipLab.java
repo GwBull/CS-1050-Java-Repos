@@ -142,7 +142,7 @@ public class GEMO5CarDealerShipLab
 		
 		return currentlot;
 	}
-	
+	// this will get the current
 	// end of the get lot size method 
 
 	
