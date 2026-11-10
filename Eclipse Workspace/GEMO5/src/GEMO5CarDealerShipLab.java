@@ -33,7 +33,7 @@ public class GEMO5CarDealerShipLab
         
         //  example for a dealer ship
         allDealerships[0] = new Dealership(60.0, 22.0, "Georges Dealer");
-        allDealerships[0] = new Dealership(40.0, 30.0, "Toms Dealer");
+        allDealerships[1] = new Dealership(40.0, 30.0, "Toms Dealer");
 
 		// create new dealer ship that has final values that wont change 
 		// 22.0 is the current lot size 
