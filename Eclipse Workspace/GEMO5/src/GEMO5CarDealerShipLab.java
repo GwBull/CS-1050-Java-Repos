@@ -8,34 +8,45 @@ public class GEMO5CarDealerShipLab
 	{
 		Scanner KeyboardInput = new Scanner(System.in); 
 
-		// intialize scanner 
+		// Initialize scanner 
+		
+		Car[] allcars = new Car [1];
+		
+		// create a new car array length of 1
+		// called allcars
+		
+		Dealership[] allDealerships = new Dealership [1];
+		
+		//create a new dealer ship array length of 1
+		// called allDealerships 
+		//  holds the dealer ship class/data type
 
 		//  example for a car
-        Car myCar = new Car("Toyota","Tacoma",40000);
+        Car myCar1 = new Car("Toyota","Tacoma",40000);
 
 		// sets  values to the car that cannot be changed
-		// make is toyota model is Tacoma price is 40000
+		// make is Toyota model is Tacoma price is 40000
         
-        //  example for a dealership
-        Dealership myDealership = new Dealership(60.0, 22.0, "Georges Dealer");
-		// create new dealership that has final values that wont change 
+        //  example for a dealer ship
+        Dealership myDealership1 = new Dealership(60.0, 22.0, "Georges Dealer");
+		// create new dealer ship that has final values that wont change 
 		// 22.0 is the current lot size 
-		//and 60.0 is the max lot based on the dealership class
+		//and 60.0 is the max lot based on the dealer ship class
 
-		// sets the hard coded dealership 
+		// sets the hard coded dealer ship 
 
         // Print out the details of both objects
         System.out.println("************** Car Details ***********");
 
 		// formatting for car details print out a cars make model and price 
 
-        myCar.PrintCarDetails();
+        myCar1.PrintCarDetails();
 
         System.out.println("**************Dealer Details****************");
 		// format the dealer details 
 
-        myDealership.printDealershipDetails();
-		// print out each attribute of a car dealership 
+        myDealership1.printDealershipDetails();
+		// print out each attribute of a car dealer ship 
 
 	}
 	// end of main class
@@ -127,9 +138,30 @@ public class GEMO5CarDealerShipLab
 		
 		return AddCar();
 		
-		if Dealership.getcurrentlot < Dealership.getLotSize
-		
-				
+		if(currentlot < Lotsize) {
+			
+			cars[currentlot] = newCar;
+			
+			currentlot++;
+			// update the current lot variable to use for the if statement
+            System.out.println("Success! car Added the dealership ");
+            
+            // print out car added
+            
+            System.out.println("Updated current lot count: " + dealership[1].currentlot);
+            
+            // update the lot count 
+            
+        } else {
+        	
+        	System.out.println("error the lot is full!");
+        	
+        	//print out error if lot size is smaller than current cars 
+			
+			
+		}
+			
+			
 		
 	}
 }
@@ -163,19 +195,19 @@ public class GEMO5CarDealerShipLab
 		this.currentlot = currentlot;
 		this.Name = Name;
 	}
-	// constructor to make a new dealership
-	// if we want to make a new dealership we will need to use the constructor to make a new dealership
-	// for example if we want to make a new dealership we will need to use the constructor
-	// to make a new dealership we will use the consturtor Dealership(double lotsize,double currentlot,String Name);
-	//this will create a new dealership with the lotsize, currentlot and name that we specify when we call the constructor
+	// constructor to make a new dealer ship
+	// if we want to make a new dealer ship we will need to use the constructor to make a new dealer ship
+	// for example if we want to make a new dealer ship we will need to use the constructor
+	// to make a new dealer ship we will use the constructor Dealer ship(double lotsize,double currentlot,String Name);
+	//this will create a new dealer ship with the lotsize, currentlot and name that we specify when we call the constructor
 
 	public double getLotsize(){
 		
 		return lotsize;
 	}
 	// end of the get lotsize method
-	// if we want to get the lotsize of the dealership we will need to use the
-	// car1.getLotsize() method to access it from the dealership class
+	// if we want to get the lotsize of the dealer ship we will need to use the
+	// car1.getLotsize() method to access it from the dealer ship class
 	// then store it into the main method 
 
 	public double getcurrentlot(){
