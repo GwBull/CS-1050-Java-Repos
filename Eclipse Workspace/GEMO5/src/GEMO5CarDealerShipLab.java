@@ -10,15 +10,15 @@ public class GEMO5CarDealerShipLab
 
 		// Initialize scanner 
 		
-		Car[] allcars = new Car [1];
+		Car[] allcars = new Car [2];
 		
-		// create a new car array length of 1
+		// create a new car array length of 2
 		// called all cars
 		// 
 		
-		Dealership[] allDealerships = new Dealership [1];
+		Dealership[] allDealerships = new Dealership [2];
 		
-		//create a new dealer ship array length of 1
+		//create a new dealer ship array length of 2
 		//called allDealerships 
 		//holds the dealer ship class/data type
 
@@ -38,10 +38,10 @@ public class GEMO5CarDealerShipLab
 		// create new dealer ship that has final values that wont change 
 		// 22.0 is the current lot size 
 		//and 60.0 is the max lot based on the dealer ship class
-        // puts it into the all dealerships array 
+        // puts it into the all dealer ships array 
         //storing dealer ship data type/ class 
         // puts it into position 0
-        // added a second dealership in position 1 toms dealer 
+        // added a second dealer ship in position 1 toms dealer 
 
 		// sets the hard coded dealer ship 
 
@@ -143,8 +143,6 @@ public class GEMO5CarDealerShipLab
 		System.out.println("Make:"+this.getMake());
 
 	}
-			
-			
 		
 	
 }
@@ -209,20 +207,17 @@ public class GEMO5CarDealerShipLab
 	}
 	
 	public void AddCar(Car newCar) {
-		
-		return AddCar();
-		
-		if(currentlot < Lotsize) {
-			
-			cars[currentlot] = newCar;
-			
+				
+		if(currentlot < lotsize) {
+						
 			currentlot++;
 			// update the current lot variable to use for the if statement
+			// if allowed to add car update the current lot 
             System.out.println("Success! car Added the dealership ");
             
             // print out car added
             
-            System.out.println("Updated current lot count: " + allDealerships[1].currentlot);
+            System.out.println("Updated current lot count: " +currentlot);
             
             // update the lot count to further compare 
         } 
@@ -234,6 +229,17 @@ public class GEMO5CarDealerShipLab
         	//print out error if lot size is smaller than current cars 
 			
 		}
+		
+		// HOW ITS USED IN MAIN 
+	    // allDealerships[1].AddCar(allcars[0]);
+		// this adds a car to dealership in Alldealers array position 1 which is toms dealer 
+	    // - allDealerships[1] picks Tom's Dealer from the array
+	    // - .AddCar(******) calls this method on that dealership
+	    // - allcars[0] (the Toyota Tacoma) is passed into the method as newCar
+	    // Each call that succeeds raises currentlot by 1, so calling it
+	    // again with allcars[1] would add the Subaru as well.
+
+	}
 	// end of the get dealer name method 
 
 	public void printDealershipDetails(){
