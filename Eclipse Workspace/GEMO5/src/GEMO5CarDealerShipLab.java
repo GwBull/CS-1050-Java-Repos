@@ -147,7 +147,14 @@ public class GEMO5CarDealerShipLab
 	// it will return it to the main method 
 	// end of the get lot size method 
 
-	
+	public String getDealerName(){
+
+		return Name;
+
+	}
+	// end of the get dealer name method 
+
+
 	
 
 	
