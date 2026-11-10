@@ -10,7 +10,6 @@ public class GEMO5CarDealerShipLab
 
 		// intialize scanner 
 
-
 		System.out.println("Please enter the amount of dealerships");
 
 		double DealershipAmount = KeyboardInput.nextDouble();
@@ -82,7 +81,7 @@ public class GEMO5CarDealerShipLab
 	  //in code this will look like this double price = Car.getPrice();
 	  // this will get the price of the car from the car class and store it in the variable price in the main method
 	  // we can then use the variable price that is stored back into the main
-	  }
+	  
 			  
 	}
 	  // get make method 
@@ -110,6 +109,7 @@ public class GEMO5CarDealerShipLab
 		System.out.println("Make:"+Car.getMake())
 
 	}
+}
 	// end of the car class
 	// this is a print method that will print out the details of the car to the console
 	// if we want to print out the details of the car we will need to use the PrintCarDetails method to access it from the car class
