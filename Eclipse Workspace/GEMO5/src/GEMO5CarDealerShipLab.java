@@ -13,8 +13,8 @@ public class GEMO5CarDealerShipLab
 		//  example for a car
         Car myCar = new Car("Toyota","Tacoma",40000);
 
-		// sets unchangable values to the car 
-		// make is toyota model is tacoma price is 40000
+		// sets  values to the car that cannot be changed
+		// make is toyota model is Tacoma price is 40000
         
         //  example for a dealership
         Dealership myDealership = new Dealership(60.0, 22.0, "Georges Dealer");
@@ -22,7 +22,7 @@ public class GEMO5CarDealerShipLab
 		// 22.0 is the current lot size 
 		//and 60.0 is the max lot based on the dealership class
 
-		// sets the hardcoded dealership 
+		// sets the hard coded dealership 
 
         // Print out the details of both objects
         System.out.println("  the Car Details are ");
@@ -69,7 +69,7 @@ public class GEMO5CarDealerShipLab
 	// for example if we want to get the model of the car we will need to use the getModel method to access it from the car class
 	// get.make and get.model are methods that will be used to access the make and model of the car from the car class
 	
-	public Car(String make,String model,Double price)
+	public Car(String make,String model,double price)
 	// constructor to make a new car
 	
 	{ 
@@ -80,7 +80,7 @@ public class GEMO5CarDealerShipLab
 	// constructor to make a new car 
 	// if we want to make a new car we will need to use the constructor to make a new car
 	// for example if we want to make a new car we will need to use the constructor
-	// to make a new car we will use the consturtor car(String make,String Model,Double Price);
+	// to make a new car we will use the constructor car(String make,String Model,Double Price);
 	//this will create a new car with the make, model and price that we specify when we call the constructor
 	// to make a new car if we put in the main method car("Toyota","Tacoma",30000); this will create a new car with the make Toyota, model Tacoma and price 30000
 	 
