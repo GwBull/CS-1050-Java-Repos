@@ -23,11 +23,7 @@ public class GEMO5CarDealerShipLab
 
 		Dealership [] Dealerships = new Dealership[10];
 		// create new dealerships array with a length of 10 
-
-		Car [] Cars = new Car[10];
-		// create a new array for cars with a length of 10 
 		
-
 
 	}
 	// end of main class
