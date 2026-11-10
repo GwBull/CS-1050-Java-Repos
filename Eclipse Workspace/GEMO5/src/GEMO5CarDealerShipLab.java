@@ -25,14 +25,14 @@ public class GEMO5CarDealerShipLab
 		// sets the hard coded dealership 
 
         // Print out the details of both objects
-        System.out.println("  the Car Details are ");
+        System.out.println("************** Car Details ***********");
 
 		// formatting for car details print out a cars make model and price 
 
         myCar.PrintCarDetails();
 
-        System.out.println("dealer deatils");
-		// format the dealer deatils 
+        System.out.println("**************Dealer Details****************");
+		// format the dealer details 
 
         myDealership.printDealershipDetails();
 		// print out each attribute of a car dealership 
@@ -122,6 +122,16 @@ public class GEMO5CarDealerShipLab
 		System.out.println("Make:"+this.getMake());
 
 	}
+	
+	public void AddCar() {
+		
+		return AddCar();
+		
+		if Dealership.getcurrentlot < Dealership.getLotSize
+		
+				
+		
+	}
 }
 	// end of the car class
 	// this is a print method that will print out the details of the car to the console
@@ -129,7 +139,7 @@ public class GEMO5CarDealerShipLab
 	// for example printCarDetails() is a method that will 
 	
 	// print out to console make models and price 
-	// start the dealership class
+	// start the dealer class
 	
 	static class Dealership
 	
@@ -140,10 +150,10 @@ public class GEMO5CarDealerShipLab
 		
 		private String Name;
 
-		// creates attributes of the dealership class
-		// every dealership will have a lot size, current lot and name
-		// make it private so that it can only be accessed by the dealership class
-		// to get the lot size, current lot and name of the dealership we will need to use a get method to access it from the dealership class
+		// creates attributes of the dealer class
+		// every dealer will have a lot size, current lot and name
+		// make it private so that it can only be accessed by the dealer class
+		// to get the lot size, current lot and name of the dealer we will need to use a get method to access it from the dealer class
 		
 
 	public  Dealership(double lotsize,double currentlot,String Name)
@@ -186,12 +196,12 @@ public class GEMO5CarDealerShipLab
 
 	public void printDealershipDetails(){
 
-		System.out.println("the dealership can hold"+lotsize+"cars");
+		System.out.println("the dealership can hold "+lotsize+" cars");
 		System.out.println("the dealership is holding"+currentlot+"cars");
 		System.out.println("the dealerships is:"+Name);
 	}
 	// end of the print car details method 
-	// when the method is called it will print out the dealership details 
+	// when the method is called it will print out the dealer details 
 	//
 	
 	}
