@@ -107,9 +107,9 @@ public class GEMO5CarDealerShipLab
 	  
 	public void PrintCarDetails() {
 		
-		System.out.println("Price:"+this.getPrice())
-		System.out.println("Model:"+this.getModel())
-		System.out.println("Make:"+this.getMake())
+		System.out.println("Price:"+this.getPrice();
+		System.out.println("Model:"+this.getModel();
+		System.out.println("Make:"+this.getMake();
 
 	}
 }
