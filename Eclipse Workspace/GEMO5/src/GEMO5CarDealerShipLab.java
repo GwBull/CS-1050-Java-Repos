@@ -128,6 +128,23 @@ public class GEMO5CarDealerShipLab
 	// for example if we want to make a new dealership we will need to use the constructor
 	// to make a new dealership we will use the consturtor Dealership(double lotsize,double currentlot,String Name);
 	//this will create a new dealership with the lotsize, currentlot and name that we specify when we call the constructor
+
+	public double getLotsize(){
+		
+		return lotsize;
+	}
+	// end of the get lotsize method
+	// if we want to get the lotsize of the dealership we will need to use the
+	// car1.getLotsize() method to access it from the dealership class
+	// then store it into the main method 
+
+	public double getcurrentlot(){
+		
+		return currentlot;
+	}
+	
+	// end of the get lot size method 
+
 	
 
 	 
