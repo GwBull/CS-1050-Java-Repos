@@ -1,10 +1,31 @@
 
+import java.util.Scanner;
+
 public class GEMO5CarDealerShipLab
 {
 
 	public static void main(String[] args)
 	{
-		// TODO Auto-generated method stub
+		Scanner KeyboardInput = new Scanner(System.in); 
+
+		// intialize scanner 
+
+
+		System.out.println("Please enter the amount of dealerships");
+
+		double DealershipAmount = KeyboardInput.nextDouble();
+
+		System.out.println("Please enter the amount of cars");
+
+		double CarAmount = KeyboardInput.nextDouble();\
+
+		// asks user for amount of cars and amount of dealerships for lengths
+
+		Dealership [] Dealerships = new Dealership[10];
+		// create new dealerships array with a length of 10 
+
+		Car [] Cars = new Car[10];
+		// create a new array for cars with a length of 10 
 		
 
 
@@ -154,21 +175,15 @@ public class GEMO5CarDealerShipLab
 	}
 	// end of the get dealer name method 
 
+	public void printDealershipDetails(){
 
-	
-
-	
-
-	 
-
-	
-
-	  
-	
-			  
-	  
-	
-	
+		System.out.println("the dealership can hold"+lotsize+"cars");
+		System.out.println("the dealership is holding"+currentlot+"cars");
+		System.out.println("the dealerships is:"+Name);
+	}
+	// end of the print car details method 
+	// when the method is called it will print out the dealership details 
+	//
 	
 	}
 }
