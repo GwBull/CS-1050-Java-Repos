@@ -40,7 +40,7 @@ public class GEMO5CarDealerShipLab
 	// for example if we want to get the model of the car we will need to use the getModel method to access it from the car class
 	// get.make and get.model are methods that will be used to access the make and model of the car from the car class
 	
-	public void car(String make,String Model,Double Price);
+	public Car(String make,String Model,Double Price);
 	// constructor to make a new car
 	
 	{ 
@@ -53,6 +53,7 @@ public class GEMO5CarDealerShipLab
 	// for example if we want to make a new car we will need to use the constructor
 	// to make a new car we will use the consturtor car(String make,String Model,Double Price);
 	//this will create a new car with the make, model and price that we specify when we call the constructor
+	// to make a new car if we put in the main method car("Toyota","Tacoma",30000); this will create a new car with the make Toyota, model Tacoma and price 30000
 	 
 	 // get price method 
 	  double getPrice(){
@@ -73,6 +74,10 @@ public class GEMO5CarDealerShipLab
 		  return make;
 				  
 	}
+	// end of the get make method
+	// if we want to get the make of the car we will need to use the getMake method to access it from the car class
+	// for example if we code this in the main method String make = Car.getMake(); this will get the make of the car from the car class and store it in the variable make in the main method
+	// then we can use the variable make that is stored back into the main method
 	  
 	  //get model method 
 	  String getModel(){
@@ -83,14 +88,18 @@ public class GEMO5CarDealerShipLab
 	  
 	public void PrintCarDetails() {
 		
-		System.out.println("Price:"+Car.getPrice);
-		System.out.println("Model:"+Car.getModle);
-		System.out.println("Make:"+Car.getMake);
+		System.out.println("Price:"+Car.getPrice());
+		System.out.println("Model:"+Car.getModel());
+		System.out.println("Make:"+Car.getMake());
 
 	}
+	// end of the car class
+	// this is a print method that will print out the details of the car to the console
+	// if we want to print out the details of the car we will need to use the PrintCarDetails method to access it from the car class
+	// for example printCarDetails() is a method that will 
 	
 	// print out to console make models and price 
-	// start 
+	// start the dealership class
 	
 	static class Dealership
 	
@@ -100,16 +109,25 @@ public class GEMO5CarDealerShipLab
 		private double currentlot;
 		
 		private String Name;
-	
-	
-	
-	public void Dealership(double lotsize,doulbe currentlot,String Name);
+
+		// creates attributes of the dealership class
+		// every dealership will have a lot size, current lot and name
+		// make it private so that it can only be accessed by the dealership class
+		// to get the lot size, current lot and name of the dealership we will need to use a get method to access it from the dealership class
+		
+
+	public void Dealership(double lotsize,double currentlot,String Name);
 	
 	{
 		this.lotsize = lotsize;
 		this.currentlot = currentlot;
 		this.Name = Name;
 	}
+	// constructor to make a new dealership
+	// if we want to make a new dealership we will need to use the constructor to make a new dealership
+	// for example if we want to make a new dealership we will need to use the constructor
+	// to make a new dealership we will use the consturtor Dealership(double lotsize,double currentlot,String Name);
+	//this will create a new dealership with the lotsize, currentlot and name that we specify when we call the constructor
 	
 
 	 
