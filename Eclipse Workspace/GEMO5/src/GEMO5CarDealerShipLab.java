@@ -159,10 +159,11 @@ public class GEMO5CarDealerShipLab
 
 		// start if to compare prices
 
-		if (AllCars[i].getPrice() > MostExpensive.getprice())
+		if (AllCars[i].getPrice() > MostExpensive.getPrice())
 
 			// if the current car in the array gioven the postion of i is greaster  than  the current 
 			// its true meaning is becomes the most expensive 
+			// we use the .getprice method to rerunt the value of the pricve wihtin the car  in the index position
 
 		{
 
