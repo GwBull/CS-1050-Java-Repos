@@ -1,13 +1,63 @@
 
 import java.util.Scanner;
-//bring in scanner class 
 
 public class GEMO5CarDealerShipLab
 {
 
 	public static void main(String[] args)
 	{
-	// MAIN MEHTOD NOTHING TO SEE HERE
+		Scanner KeyboardInput = new Scanner(System.in); 
+
+		// Initialize scanner 
+		
+		Car[] allcars = new Car [2];
+		
+		// create a new car array length of 2
+		// called all cars
+		
+		
+		Dealership[] allDealerships = new Dealership [2];
+		
+		//create a new dealer ship array length of 2
+		//called allDealerships 
+		//holds the dealer ship class/data type
+
+		//  example for a car
+        allcars[0] = new Car("Toyota","Tacoma",40000);
+        allcars[1] = new Car("Subaru","CrossTrek",20000);
+
+		// sets  values to the car that cannot be changed
+		// make is Toyota model is Tacoma price is 40000
+        // puts it into the all cars array at position one
+        // add a second car Subaru CrossTrek 20000
+        
+        //  example for a dealer ship
+        allDealerships[0] = new Dealership(60.0, 22.0, "Georges Dealer");
+        allDealerships[1] = new Dealership(40.0, 30.0, "Toms Dealer");
+
+		// create new dealer ship that has final values that wont change 
+		// 22.0 is the current lot size 
+		//and 60.0 is the max lot based on the dealer ship class
+        // puts it into the all dealer ships array 
+        //storing dealer ship data type/ class 
+        // puts it into position 0
+        // added a second dealer ship in position 1 toms dealer 
+
+		// sets the hard coded dealer ship 
+
+        // Print out the details of both objects
+        System.out.println("************** Car Details ***********");
+
+		// formatting for car details print out a cars make model and price 
+
+        allcars[0].PrintCarDetails();
+
+        System.out.println("**************Dealer Details****************");
+		// format the dealer details 
+
+        allDealerships[1].printDealershipDetails();
+		// print out each attribute of a car dealer ship 
+
 	}
 	// end of main class
 
@@ -19,34 +69,53 @@ public class GEMO5CarDealerShipLab
 	private double price;
 	
 	// creates attribute of a car the price 
+	// creates an attribute of the car price
+	// every car will have a price
+	// make it private so that it can only be accessed by the car class
 	
 	private String make;
 	
 	// creates attributes of the car make 
+	// every car will have a make
+	// make it private so that it can only be accessed by the car class
+	//to get the make of the car we will need to use a get method to access it from the car class
+	//for example if we want to get the make of the car we will need to use the getMake method to access it from the car class
 	  
 	private String model;
 	
 	// creates an attribute of the car model
+	// every car will have a model
+	// make it private so that it can only be accessed by the car class
+	//to get the model of the car we will need to use a get method to access it from the car class
+	// for example if we want to get the model of the car we will need to use the getModel method to access it from the car class
+	// get.make and get.model are methods that will be used to access the make and model of the car from the car class
 	
-	public  Car (String Make,String Model,Double Price)
+	public Car(String make,String model,double price)
+	// constructor to make a new car
 	
 	{ 
-		this.price = Price;
-		this.make = Make;
-		this.model = Model;
+		this.price = price;
+		this.make = make;
+		this.model = model;
 	}
 	// constructor to make a new car 
-	// the user will input the make model and price of the car and it will be stored in the private data fields of the car class
-	// like car ca1 = new car("Subaru","Impreza", 20000);
-	// this will create a new car object called ca1 and the make will be subaru
-	// .this means that the make of the car object caR1 will be subaru and the model will be impreza and the price will be 20000
+	// if we want to make a new car we will need to use the constructor to make a new car
+	// for example if we want to make a new car we will need to use the constructor
+	// to make a new car we will use the constructor car(String make,String Model,Double Price);
+	//this will create a new car with the make, model and price that we specify when we call the constructor
+	// to make a new car if we put in the main method car("Toyota","Tacoma",30000); this will create a new car with the make Toyota, model Tacoma and price 30000
 	 
 	 // get price method 
 	  double getPrice(){
 	  
 	  return price;
-	  // returns the price of the car object to the user input using the return keyword
-	  // if we do .getPrice() it will return the price of the car object
+	  // returns the price of the car to the main method when called
+	  // for example if we want to get the price of the car we will need to use the getPrice method to access it from the car class
+	  // double getPrice() is a method that will be used to access the price of the car from the car class
+	  //in code this will look like this double price = Car.getPrice();
+	  // this will get the price of the car from the car class and store it in the variable price in the main method
+	  // we can then use the variable price that is stored back into the main
+	  
 			  
 	}
 	  // get make method 
@@ -55,6 +124,10 @@ public class GEMO5CarDealerShipLab
 		  return make;
 				  
 	}
+	// end of the get make method
+	// if we want to get the make of the car we will need to use the getMake method to access it from the car class
+	// for example if we code this in the main method String make = Car.getMake(); this will get the make of the car from the car class and store it in the variable make in the main method
+	// then we can use the variable make that is stored back into the main method
 	  
 	  //get model method 
 	  String getModel(){
@@ -62,49 +135,26 @@ public class GEMO5CarDealerShipLab
 		  return model;
 				  
 	}
-
-	double setPrice(double Price){
-		
-		this.price = Price;
-		return price;
-	}
-
-	String setMake(String Make){
-		// allows the user to set the make of the car object using the setMake method
-		this.make = Make;
-		// sets the make of the car object to the user input using the this keyword
-		return make;
-		// returns the make of the car object to the user input using the return keyword
-
-		// if we do .setmake("Subaru") it will set the make of the car object to Subaru and return Subaru
-		// we can do car1.setMake("Subaru") and it will set the make of the car object to Subaru and return Subaru
-	}
-
-	String setModel(String Model){
-		
-		this.model = Model;
-		return model;
-	}
 	  
-	public void PrintCarDetails(double price, String make, String model) {
-
-		// prints out the details of the car object to the console using the print statement
+	public void PrintCarDetails() {
 		
-		System.out.println("Price:"+price);
-		// prints out the price of the car object 
-		System.out.println("Model:"+model);
-		// prints out the model of the car object
-		System.out.println("Make:"+make);
-		// prints out the make of the car object
+		System.out.println("Price:"+this.getPrice());
+		System.out.println("Model:"+this.getModel());
+		System.out.println("Make:"+this.getMake());
 
 	}
+		
+	
 }
+	// end of the car class
+	// this is a print method that will print out the details of the car to the console
+	// if we want to print out the details of the car we will need to use the PrintCarDetails method to access it from the car class
+	// for example printCarDetails() is a method that will 
 	
 	// print out to console make models and price 
-	// start 
+	// start the dealer class
 	
 	static class Dealership
-	//creates a new data type called dealership 
 	
 	{
 		private double lotsize;
@@ -113,96 +163,96 @@ public class GEMO5CarDealerShipLab
 		
 		private String Name;
 
-		// creates attrubute essentially saying when we create a new dealership object 
-		//this data type will hold the lot size, current lot and name of the dealership
-	
-	
-	public Dealership(double lotsize,double currentlot,String Name)
+		// creates attributes of the dealer class
+		// every dealer will have a lot size, current lot and name
+		// make it private so that it can only be accessed by the dealer class
+		// to get the lot size, current lot and name of the dealer we will need to use a get method to access it from the dealer class
+		
 
-	// constructor to make a new dealership object
-	// the user will input this data 
-	// to create a new dealership it will be like this Dealership d1 = new Dealership(lotsize=100, currentlot=50, Name="Georges Dealership");
+	public  Dealership(double lotsize,double currentlot,String Name)
 	
 	{
 		this.lotsize = lotsize;
-		// sets the lotsize of the dealership object to the user input using the this keyword
 		this.currentlot = currentlot;
 		this.Name = Name;
-
-		// these are essentially say this.name = Name meaning make the name of the dealership object equal = to anything 
-		//we can call this in the main method by doing d1.Name = "Georges Dealership" and it will set the name of the dealership object to Georges Dealership
-		// it sets the current lot of the dealership object to the user input using the this keyword
-		// so dealership.name = "Georges Dealership" will set the name of the dealership object to Georges Dealership
-		// so in main method we can do d1.currentlot = 50 and it will set the current lot of the dealership object to 50
 	}
+	// constructor to make a new dealer ship
+	// if we want to make a new dealer ship we will need to use the constructor to make a new dealer ship
+	// for example if we want to make a new dealer ship we will need to use the constructor
+	// to make a new dealer ship we will use the constructor Dealer ship(double lotsize,double currentlot,String Name);
+	//this will create a new dealer ship with the lotsize, currentlot and name that we specify when we call the constructor
 
-	public double getLotsize() {
+	public double getLotsize(){
+		
 		return lotsize;
-		// returns the lot size of the dealership data type
-		// so we can do d1.getLotsize() and it will return the lot size of the dealership object
 	}
+	// end of the get lotsize method
+	// if we want to get the lotsize of the dealer ship we will need to use the
+	// car1.getLotsize() method to access it from the dealer ship class
+	// then store it into the main method 
 
-	public double getCurrentlot() {
+	public double getcurrentlot(){
+		
 		return currentlot;
-		// returns the current lot of the dealership data type
-		// so we can do d1.getCurrentlot() and it will return the current lot of the dealership object
 	}
+	// this will get the current lot and return it to the main method 
+	// if we code car1().getcurrentlot 
+	// it will return it to the main method 
+	// end of the get lot size method 
 
-	public String getName() {
+	public String getDealerName(){
+
 		return Name;
-		// returns the name of the dealership data type
-		// so we can do d1.getName() and it will return the name of the dealership object
-	}
 
-	public String setName(String Name) {
-		this.Name = Name;
-		return Name;
-		// sets the name of the dealership data type
-		// so we can do d1.setName("Georges Dealership") and it will set the name of the dealership object to Georges Dealership
-		// this is becuase the varibale in this class is private and we cannot access it directly 
-		// from the main method 
 	}
+	
+	public void AddCar(Car newCar) {
+				
+		if(currentlot < lotsize) {
+						
+			currentlot++;
+			// update the current lot variable to use for the if statement
+			// if allowed to add car update the current lot 
+            System.out.println("Success! car Added the dealership ");
+            
+            // print out car added
+            
+            System.out.println("Updated current lot count: " +currentlot);
+            
+            // update the lot count to further compare 
+        } 
+		
+		else {
+        	
+        	System.out.println("error the lot is full! YOU CANNOT ADD NEW CARS");
+        	
+        	//print out error if lot size is smaller than current cars 
+			
+		}
+		
+		// HOW ITS USED IN MAIN 
+	    // allDealerships[1].AddCar(allcars[0]);
+		// this adds a car to dealership in Alldealers array position 1 which is toms dealer 
+	    // - allDealerships[1] picks Tom's Dealer from the array
+	    // - .AddCar(******) calls this method on that dealership
+	    // - allcars[0] (the Toyota Tacoma) is passed into the method as newCar
+	    // Each call that succeeds raises currentlot by 1, so calling it
+	    // again with allcars[1] would add the Subaru as well.
+		// we 
+		
 
-	public double setLotsize(double lotsize) {
-		this.lotsize = lotsize;
-		return lotsize;
-		// sets the lot size of the dealership data type
-		// so we can do d1.setLotsize(100) and it will set the lot size 
-		// this is becuase the varibale in this class is private and we cannot access it directly
-		//we use this to change the private variable lotsize to the user input lotsize and return the new lotsize
 	}
+	// end of the get dealer name method 
 
-	public double setCurrentlot(double currentlot) {
-		this.currentlot = currentlot;
-		return currentlot;
-		// sets the current lot of the dealership data type
-		// so we can do d1.setCurrentlot(50) and it will set the current lot 
-		// this is becuase the varibale in this class is private and we cannot access it directly
-		//we use this to change the private variable currentlot to the user input currentlot and return the new currentlot
+	public void printDealershipDetails(){
+
+		System.out.println("the dealership can hold "+lotsize+" cars");
+		System.out.println("the dealership is holding"+currentlot+"cars");
+		System.out.println("the dealerships is:"+Name);
+	}
+	// end of the print car details method 
+	// when the method is called it will print out the dealer details 
+	//
+	
 	}
 }
-
-// end of dealership class
-
-}
-
-//end of main class 
-
-
-
-
-	
-
-	 
-
-	
-
-	  
-	
-			  
-	  
-	
-	
-	
-
-	
