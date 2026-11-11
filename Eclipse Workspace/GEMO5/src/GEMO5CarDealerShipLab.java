@@ -238,7 +238,7 @@ public class GEMO5CarDealerShipLab
 	    // - allcars[0] (the Toyota Tacoma) is passed into the method as newCar
 	    // Each call that succeeds raises currentlot by 1, so calling it
 	    // again with allcars[1] would add the Subaru as well.
-		// we 
+		// we need this for the main 
 		
 
 	}
