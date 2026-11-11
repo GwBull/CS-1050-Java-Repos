@@ -1,11 +1,13 @@
 
+import java.util.Scanner;
+//bring in scanner class 
+
 public class GEMO5CarDealerShipLab
 {
 
 	public static void main(String[] args)
 	{
-		// TODO Auto-generated method stub
-
+	// MAIN MEHTOD NOTHING TO SEE HERE
 	}
 	// end of main class
 
@@ -17,28 +19,16 @@ public class GEMO5CarDealerShipLab
 	private double price;
 	
 	// creates attribute of a car the price 
-	// creates an attribute of the car price
-	// every car will have a price
-	// make it private so that it can only be accessed by the car class
 	
 	private String make;
 	
 	// creates attributes of the car make 
-	// every car will have a make
-	// make it private so that it can only be accessed by the car class
-	//to get the make of the car we will need to use a get method to access it from the car class
-	//for example if we want to get the make of the car we will need to use the getMake method to access it from the car class
 	  
 	private String model;
 	
 	// creates an attribute of the car model
-	// every car will have a model
-	// make it private so that it can only be accessed by the car class
-	//to get the model of the car we will need to use a get method to access it from the car class
-	// for example if we want to get the model of the car we will need to use the getModel method to access it from the car class
-	// get.make and get.model are methods that will be used to access the make and model of the car from the car class
 	
-	public void car(String make,String Model,Double Price);
+	public  Car (String Make,String Model,Double Price)
 	
 	{ 
 		this.price = Price;
@@ -46,11 +36,17 @@ public class GEMO5CarDealerShipLab
 		this.model = Model;
 	}
 	// constructor to make a new car 
+	// the user will input the make model and price of the car and it will be stored in the private data fields of the car class
+	// like car ca1 = new car("Subaru","Impreza", 20000);
+	// this will create a new car object called ca1 and the make will be subaru
+	// .this means that the make of the car object caR1 will be subaru and the model will be impreza and the price will be 20000
 	 
 	 // get price method 
 	  double getPrice(){
 	  
 	  return price;
+	  // returns the price of the car object to the user input using the return keyword
+	  // if we do .getPrice() it will return the price of the car object
 			  
 	}
 	  // get make method 
@@ -59,10 +55,6 @@ public class GEMO5CarDealerShipLab
 		  return make;
 				  
 	}
-	// end of the get make method
-	// if we want to get the make of the car we will need to use the getMake method to access it from the car class
-	// for example if we code this in the main method String make = Car.getMake(); this will get the make of the car from the car class and store it in the variable make in the main method
-	// then we can use the variable make that is stored back into the main method
 	  
 	  //get model method 
 	  String getModel(){
@@ -98,14 +90,18 @@ public class GEMO5CarDealerShipLab
 
 		// prints out the details of the car object to the console using the print statement
 		
-		System.out.println("Price:"+Car.getPrice);
-		System.out.println("Model:"+Car.getModle);
-		System.out.println("Make:"+Car.getMake);
+		System.out.println("Price:"+price);
+		// prints out the price of the car object 
+		System.out.println("Model:"+model);
+		// prints out the model of the car object
+		System.out.println("Make:"+make);
+		// prints out the make of the car object
 
 	}
+}
 	
 	// print out to console make models and price 
-	// start the dealer class
+	// start 
 	
 	static class Dealership
 	//creates a new data type called dealership 
@@ -116,17 +112,85 @@ public class GEMO5CarDealerShipLab
 		private double currentlot;
 		
 		private String Name;
+
+		// creates attrubute essentially saying when we create a new dealership object 
+		//this data type will hold the lot size, current lot and name of the dealership
 	
 	
-	
-	public void Dealership(double lotsize,doulbe currentlot,String Name);
+	public Dealership(double lotsize,double currentlot,String Name)
+
+	// constructor to make a new dealership object
+	// the user will input this data 
+	// to create a new dealership it will be like this Dealership d1 = new Dealership(lotsize=100, currentlot=50, Name="Georges Dealership");
 	
 	{
 		this.lotsize = lotsize;
 		// sets the lotsize of the dealership object to the user input using the this keyword
 		this.currentlot = currentlot;
 		this.Name = Name;
+
+		// these are essentially say this.name = Name meaning make the name of the dealership object equal = to anything 
+		//we can call this in the main method by doing d1.Name = "Georges Dealership" and it will set the name of the dealership object to Georges Dealership
+		// it sets the current lot of the dealership object to the user input using the this keyword
+		// so dealership.name = "Georges Dealership" will set the name of the dealership object to Georges Dealership
+		// so in main method we can do d1.currentlot = 50 and it will set the current lot of the dealership object to 50
 	}
+
+	public double getLotsize() {
+		return lotsize;
+		// returns the lot size of the dealership data type
+		// so we can do d1.getLotsize() and it will return the lot size of the dealership object
+	}
+
+	public double getCurrentlot() {
+		return currentlot;
+		// returns the current lot of the dealership data type
+		// so we can do d1.getCurrentlot() and it will return the current lot of the dealership object
+	}
+
+	public String getName() {
+		return Name;
+		// returns the name of the dealership data type
+		// so we can do d1.getName() and it will return the name of the dealership object
+	}
+
+	public String setName(String Name) {
+		this.Name = Name;
+		return Name;
+		// sets the name of the dealership data type
+		// so we can do d1.setName("Georges Dealership") and it will set the name of the dealership object to Georges Dealership
+		// this is becuase the varibale in this class is private and we cannot access it directly 
+		// from the main method 
+	}
+
+	public double setLotsize(double lotsize) {
+		this.lotsize = lotsize;
+		return lotsize;
+		// sets the lot size of the dealership data type
+		// so we can do d1.setLotsize(100) and it will set the lot size 
+		// this is becuase the varibale in this class is private and we cannot access it directly
+		//we use this to change the private variable lotsize to the user input lotsize and return the new lotsize
+	}
+
+	public double setCurrentlot(double currentlot) {
+		this.currentlot = currentlot;
+		return currentlot;
+		// sets the current lot of the dealership data type
+		// so we can do d1.setCurrentlot(50) and it will set the current lot 
+		// this is becuase the varibale in this class is private and we cannot access it directly
+		//we use this to change the private variable currentlot to the user input currentlot and return the new currentlot
+	}
+}
+
+// end of dealership class
+
+}
+
+//end of main class 
+
+
+
+
 	
 
 	 
@@ -140,4 +204,5 @@ public class GEMO5CarDealerShipLab
 	
 	
 	
-}
+
+	
