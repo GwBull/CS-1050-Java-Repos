@@ -143,6 +143,28 @@ public class GEMO5CarDealerShipLab
 		System.out.println("Make:"+this.getMake());
 
 	}
+
+	public Car getMostExpensiveCar (Car[]AllCars)
+
+	Car best = AllCars[0];
+
+	// we assume that the first car in the all cars array is the most expesnive 
+	//its more than likley not but to create a variable we have to assign it a value and to start 
+	// we can assign it to the first car within the length 
+
+	for (int i = 0; i < AllCars.length; i++ )
+	{
+		// creates a for loop to go through each iteration of the cars in the arrary
+		// uses a .length to get the total length of the array to get the value of the for loop to compare
+
+		// start if to compare prices
+
+		if AllCar[i].getprice() > MostExepensive.
+
+
+	}
+
+
 		
 	
 }
@@ -262,3 +284,5 @@ public class GEMO5CarDealerShipLab
 	
 	}
 }
+
+
