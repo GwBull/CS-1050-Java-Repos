@@ -229,6 +229,12 @@ public class GEMO5CarDealerShipLab
         	//print out error if lot size is smaller than current cars 
 			
 		}
+
+		//  HOW TO USE THIS METHOD IN main:
+		// 1. make a car:       Car myCar = new Car("Honda", "Civic", 25000);
+		// 2. pick a dealership: allDealerships[1] (Tom's Dealer)
+		// 3. call the method:   allDealerships[1].AddCar(myCar);
+		// The dealership checks its lot size and updates its count if there is room.
 		
 		// HOW ITS USED IN MAIN 
 	    // allDealerships[1].AddCar(allcars[0]);
