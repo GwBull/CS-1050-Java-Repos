@@ -146,7 +146,7 @@ public class GEMO5CarDealerShipLab
 
 	public Car getMostExpensiveCar (Car[]AllCars)
 
-	Car best = AllCars[0];
+	Car MostExpensive = AllCars[0];
 
 	// we assume that the first car in the all cars array is the most expesnive 
 	//its more than likley not but to create a variable we have to assign it a value and to start 
@@ -159,10 +159,23 @@ public class GEMO5CarDealerShipLab
 
 		// start if to compare prices
 
-		if AllCar[i].getprice() > MostExepensive.
+		if (AllCars[i].getPrice() > MostExpensive.getprice())
+
+		{
+
+			MostExpensive = AllCars[i];
+
+			// this sets the if ststament to if it greater than the current it  is the new most expensive car
+			// the for loop goes through the whole array
+
+		}
+	}
+	// end the for loop 
 
 
 	}
+
+	//  end of the most expesnive car method 
 
 
 		
