@@ -161,6 +161,9 @@ public class GEMO5CarDealerShipLab
 
 		if (AllCars[i].getPrice() > MostExpensive.getprice())
 
+			// if the current car in the array gioven the postion of i is greaster  than  the current 
+			// its true meaning is becomes the most expensive 
+
 		{
 
 			MostExpensive = AllCars[i];
