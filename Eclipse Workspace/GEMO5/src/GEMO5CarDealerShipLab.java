@@ -253,8 +253,8 @@ public class GEMO5CarDealerShipLab
 	public void printDealershipDetails(){
 
 		System.out.println("the dealership can hold "+lotsize+" cars");
-		System.out.println("the dealership is holding"+currentlot+"cars");
-		System.out.println("the dealerships is:"+Name);
+		System.out.println("the dealership is holding "+currentlot+"cars");
+		System.out.println("the dealerships is: "+Name);
 	}
 	// end of the print car details method 
 	// when the method is called it will print out the dealer details 
