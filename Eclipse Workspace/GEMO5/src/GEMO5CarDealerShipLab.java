@@ -53,7 +53,7 @@ public class GEMO5CarDealerShipLab
 	double MaxLot = KeyboardInput.nextDouble();
 
 
-    Dealership dealership = new dealership(MaxLot, 0, Name);
+    Dealership dealership = new Dealership(MaxLot, 0, Name);
 
 	return dealership;
 
@@ -94,7 +94,7 @@ public class GEMO5CarDealerShipLab
 
 	}
 }
-}
+
 
 
 
@@ -328,7 +328,7 @@ public class GEMO5CarDealerShipLab
 
 		{
 
-			MostExpensive = cars[i];
+			MostExpensive = AllCars[i];
 
 			// this sets the if ststament to if it greater than the current it  is the new most expensive car
 			// the for loop goes through the whole array
@@ -370,7 +370,9 @@ public class GEMO5CarDealerShipLab
 	// end of the print car details method 
 	// when the method is called it will print out the dealer details 
 	//
+	}
 }
+
 		
 	
 
