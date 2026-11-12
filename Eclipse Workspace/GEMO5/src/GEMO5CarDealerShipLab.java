@@ -16,22 +16,21 @@ public class GEMO5CarDealerShipLab
 		System.out.println("* WELCOME TO THE CAR DEALER PROGRAM*");
 		System.out.println("************************************");
 		// formatting to start the car dealership program
-		Dealership[] allDealerships = new Dealership [1];
 		// create the array for the dealerships set to 1 hardcoded
 
 		Dealership Dealership1 = AddDealer(KeyboardInput);
 		
 		// adds a dealership to position 0 in the all dealerships array 
         
-        AddCar(KeyboardInput, allDealerships);
+        AddCar(KeyboardInput, Dealership1);
 		// uses the add car method to add a car to the dealerships data type in the array 
 
         System.out.println("******** ALL CAR INVENTORY ********");
-        allDealerships[0].displayAllCars();
+        Dealership1.displayAllCars();
 		// displays all of the inventory in dealership in array position 0 
 		System.out.println("******** MOST EXPENSIVE CAR  ********");
 		// starts the most epxensive car 
-		Car mostExpensive = allDealerships[0].getMostExpensiveCar();
+        Car mostExpensive = Dealership1.getMostExpensiveCar(Dealership1.getCars());		
 		// gets the most expesnive car from dealership in position array [0]
 		
 		
@@ -47,13 +46,14 @@ public class GEMO5CarDealerShipLab
 	System.out.print("Dealership Name: ");
 	//prompts user for Car 
 	String Name = KeyboardInput.nextLine();
-	// sets make to keyboard input 
+	// sets name to keyboard input from the user 
+
 
 	System.out.print("Whats the Maximum Lot Size: ");
 	String MaxLot = KeyboardInput.nextLine();
 
 
-	Dealership dealership = new Dealership(Name, MaxLot,Currentlot);
+    Dealership dealership = new Dealership(MaxLot, 0, Name);
 
 	return Dealership;
 
