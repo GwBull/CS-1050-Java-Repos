@@ -19,6 +19,13 @@ public class GEMO5CarDealerShipLab
 
 		AddDealer(KeyboardInput);
 		// adds the single dealer by prompting the user for the name cars lot ect 
+		AddCar(KeyboardInput);
+
+	System.out.println("******** ALL CAR INVENTORY ********");
+
+	allDealerships[].displayAllCars();
+
+	getMostExpensiveCar (Car[]AllCars)
 		
 		
 
@@ -44,6 +51,8 @@ public class GEMO5CarDealerShipLab
 
 
 	Dealership Dealerships = new Dealership(Name, MaxLot, CurrentLot);
+
+	return Dealership
 
 	// creates a new dealer ship that 
 	// assigns the values from the user above into the dealership
