@@ -17,12 +17,21 @@ public class GEMO5CarDealerShipLab
 		System.out.println("************************************");
 		// formatting to start the car dealer ship program
 		// create the array for the dealer ships set to 1 hard coded
+		
+		Car [] allcars= new Car[0];
+		// create the car array to store hardcded cars 
+		
+		allcars[0] = new Car("Toyota", "Tacoma", 35000);
+		allcars[1]=new Car("Subaru", "Crosstrek", 30000);
+		allcars [1] = new Car("Honda", "civic", 25000);
+		// adds all these into to array 
+		
 
 		Dealership Dealership1 = AddDealer(KeyboardInput);
 		
 		// adds a dealer ship to position 0 in the all dealer ships array 
         
-        AddCar(KeyboardInput, Dealership1);
+        
 		// uses the add car method to add a car to the dealer ships data type in the array 
 
         System.out.println("******** ALL CAR INVENTORY ********");
@@ -40,7 +49,7 @@ public class GEMO5CarDealerShipLab
 	// end of main class
 
 	public static Dealership AddDealer(Scanner KeyboardInput)
-	// only need to pass the keyboard input to this method becasue we use = keyboard input.nextline
+	// only need to pass the keyboard input to this method because we use = keyboard input.nextline
 	{
 
 	System.out.print("Dealership Name: ");
@@ -60,42 +69,13 @@ public class GEMO5CarDealerShipLab
 	}
 
 	// creates a new dealer ship that 
-	// assigns the values from the user above into the dealership
+	// assigns the values from the user above into the dealer ship
 
 	
 
-	public static Void AddCar(Scanner KeyboardInput, Dealership dealership1)
-	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
-{
-	for (int i = 0; i>CurrentCars;i++)
-	{
-	// creates a for loop to ask cars and thier data based on the current cars gotten from the dealership prompt
-	System.out.print("Make: ");
-	//prompts user for Car 
-	String make = KeyboardInput.nextLine();
-	// sets make to keyboard input 
-
-	System.out.print("Model: ");
-	String model = KeyboardInput.nextLine();
-
-	System.out.print("Price: ");
-	double price = KeyboardInput.nextLine();
-
-	// asks user for the make model and price
-
-	Car Cars = new Car(make, model, price);
-// calls the Car constructor with the three values the user typed
-// the order must match the constructor (make, model, price)
-// the new car is stored in the variable myCar
-// that will then 
-	myDealership.AddCar(myCar);
-	//check if there is room within the lot before adding
-
-
-	}
-	
+		
 }
-}
+
 	// these are methods that will need to called into main to get the input from the user
 	// we cant put these anywehre else like inside a class cause then main cant reach them off the heap
 
@@ -229,6 +209,7 @@ public class GEMO5CarDealerShipLab
 	//this will create a new dealer ship with the lotsize, currentlot and name that we specify when we call the constructor
 	// new Car[lotsize] builds a new array that can hold  cars that and has a length of the max lot size that it can hold 
 	// this. means "this dealership's own cars", so every dealership gets its own array
+	
 
 
 	public double getLotsize(){
