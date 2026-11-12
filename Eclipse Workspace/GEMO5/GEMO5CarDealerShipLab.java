@@ -12,9 +12,9 @@ public class GEMO5CarDealerShipLab
 
 		// Initialize scanner 
 
-		System.out.println("**************************************");
+		System.out.println("***************************************");
 		System.out.println("** WELCOME TO THE CAR DEALER PROGRAM **");
-		System.out.println("**************************************");
+		System.out.println("***************************************");
 		// formatting to start the car dealer ship program
 		// create the array for the dealer ships set to 1 hard coded
 		
@@ -41,8 +41,7 @@ public class GEMO5CarDealerShipLab
         System.out.println("----------------- ALL CAR INVENTORY ----------------- ");
         Dealership1.displayAllCars(allcars);
 		// displays all of the inventory in dealer ship in array position 0 
-		System.out.println("----------------- MOST EXPENSIVE CAR ----------------- ");
-		// starts the most expensive car 
+        // starts the most expensive car 
 		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);	
 		
 		mostExpensive.PrintCarDetails();
