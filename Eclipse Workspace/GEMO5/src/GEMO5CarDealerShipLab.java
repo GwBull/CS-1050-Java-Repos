@@ -154,8 +154,10 @@ public class GEMO5CarDealerShipLab
 	// asks user for the make model and price
 
 	Car myCar = new Car(make, model, price);
-	// creates a new car and assings it to Car/myCar
-
+// calls the Car constructor with the three values the user typed
+// the order must match the constructor (make, model, price)
+// the new car is stored in the variable myCar
+// that will then 
 	myDealership.AddCar(myCar);
 	//check if there is room within the lot before adding
 	}
@@ -203,14 +205,9 @@ public class GEMO5CarDealerShipLab
 		}
 	}
 	// end the for loop 
-
-
 	}
 
 	//  end of the most expesnive car method 
-
-
-		
 	
 }
 	// end of the car class
@@ -230,10 +227,13 @@ public class GEMO5CarDealerShipLab
 		
 		private String Name;
 
+		private Car[] cars;
+
 		// creates attributes of the dealer class
-		// every dealer will have a lot size, current lot and name
+		// every dealer will have a lot size, current lot and name and array thats full of cars 
 		// make it private so that it can only be accessed by the dealer class
 		// to get the lot size, current lot and name of the dealer we will need to use a get method to access it from the dealer class
+		// in the end we will have an array of dealerships that contain the lot size name current lot and an array of cars thats with that specific dealership 
 		
 
 	public  Dealership(double lotsize,double currentlot,String Name)
