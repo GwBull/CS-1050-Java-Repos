@@ -15,21 +15,21 @@ public class GEMO5CarDealerShipLab
 		System.out.println("************************************");
 		System.out.println("* WELCOME TO THE CAR DEALER PROGRAM*");
 		System.out.println("************************************");
-		// formatting to start the car dealership program
-		// create the array for the dealerships set to 1 hardcoded
+		// formatting to start the car dealer ship program
+		// create the array for the dealer ships set to 1 hard coded
 
 		Dealership Dealership1 = AddDealer(KeyboardInput);
 		
-		// adds a dealership to position 0 in the all dealerships array 
+		// adds a dealer ship to position 0 in the all dealer ships array 
         
         AddCar(KeyboardInput, Dealership1);
-		// uses the add car method to add a car to the dealerships data type in the array 
+		// uses the add car method to add a car to the dealer ships data type in the array 
 
         System.out.println("******** ALL CAR INVENTORY ********");
         Dealership1.displayAllCars();
 		// displays all of the inventory in dealership in array position 0 
 		System.out.println("******** MOST EXPENSIVE CAR  ********");
-		// starts the most epxensive car 
+		// starts the most expensive car 
         String mostExpensive = Dealership1.getMostExpensiveCar(Dealership1.getCars());		
 		// gets the most expesnive car from dealership in position array [0]
 		
@@ -93,6 +93,8 @@ public class GEMO5CarDealerShipLab
 
 
 	}
+	
+}
 
 
 
