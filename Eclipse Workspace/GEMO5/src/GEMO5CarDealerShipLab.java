@@ -27,7 +27,8 @@ public class GEMO5CarDealerShipLab
         System.out.println("******** ALL CAR INVENTORY ********");
         allDealerships[0].displayAllCars();
 		// displays all of the inventory in dealership in array position 0 
-		
+		Car mostExpensive = allDealerships[0].getMostExpensiveCar();
+		// gets the most expesnive car from dealership in position array [0]
 		
 		
 
