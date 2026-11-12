@@ -21,14 +21,15 @@ public class GEMO5CarDealerShipLab
 		// adds a dealership into the all dealerships array at position [0]
 		// this should use the method to prompt the user for the input 
 		
-		AddCar(KeyboardInput);
+		Car[] cars; = AddCar(KeyboardInput);
 		// uses the add car method to prompt the user for the cars currently on the lot
 
-	System.out.println("******** ALL CAR INVENTORY ********");
-
-	allDealerships[1].displayAllCars();
-
-	getMostExpensiveCar (Car[]AllCars)
+		System.out.println("******** ALL CAR INVENTORY ********");
+		// print all cars 
+		Mydealership.displayallcars();
+		
+		
+		String MostExpsensive = getMostExpensiveCar (Car[]AllCars)
 		
 		
 
