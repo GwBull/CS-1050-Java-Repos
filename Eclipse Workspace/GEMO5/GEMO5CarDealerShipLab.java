@@ -5,7 +5,7 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.PrintWriter;
 import java.util.Scanner;
-//
+//imports all needed to read and write from a file 
 
 
 public class GEMO5CarDealerShipLab
