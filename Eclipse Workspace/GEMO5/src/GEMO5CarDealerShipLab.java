@@ -18,8 +18,9 @@ public class GEMO5CarDealerShipLab
 		// formatting to start the car dealership program
 		Dealership[] allDealerships = new Dealership [1];
 		// create the array for the dealerships set to 1 hardcoded
+
+		Dealership Dealership1 = AddDealer(KeyboardInput);
 		
-        allDealerships[0] = Dealership AddDealer(KeyboardInput);
 		// adds a dealership to position 0 in the all dealerships array 
         
         AddCar(KeyboardInput, allDealerships[0]);
@@ -51,9 +52,6 @@ public class GEMO5CarDealerShipLab
 	System.out.print("Whats the Maximum Lot Size: ");
 	String MaxLot = KeyboardInput.nextLine();
 
-	System.out.print("Whats the current Lot Size: ");
-	String CurrentLot = KeyboardInput.nextLine();
-
 
 	Dealership dealership = new Dealership(Name, MaxLot, CurrentLot);
 
@@ -68,8 +66,9 @@ public class GEMO5CarDealerShipLab
 
 	public static Void AddCar(KeyboardInput)
 	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
+{
+	for (int i = 0; i>CurrentCars;i++)
 	{
-	for (int i = 0; i>CurrentCars;i++){
 	// creates a for loop to ask cars and thier data based on the current cars gotten from the dealership prompt
 	System.out.print("Make: ");
 	//prompts user for Car 
@@ -95,6 +94,11 @@ public class GEMO5CarDealerShipLab
 
 	}
 }
+}
+
+
+
+
 
 
 
@@ -142,8 +146,7 @@ public class GEMO5CarDealerShipLab
 	// for example if we want to make a new car we will need to use the constructor
 	// to make a new car we will use the constructor car(String make,String Model,Double Price);
 	//this will create a new car with the make, model and price that we specify when we call the constructor
-	// to make a new car if we put in the main method car("Toyota","Tacoma",30000); this will create a new car with the make Toyota, model Tacoma and price 30000
-	 
+
 	 // get price method 
 	  double getPrice(){
 	  
@@ -302,7 +305,7 @@ public class GEMO5CarDealerShipLab
 
 	}
 
-	public Car getMostExpensiveCar (Car[]AllCars)
+	public Car getMostExpensiveCar (Car[]AllCars){
 
 	Car MostExpensive = AllCars[0];
 
@@ -332,16 +335,21 @@ public class GEMO5CarDealerShipLab
 
 			System.out.println("The Most expensive Car on the lot is: "+MostExpensive);
 
-		}
-
+					}
 	}
+	return MostExpensive;
+	}
+
+		
+
+	
 	// end of the get dealer name method 
 
 	// method to display all cars and there details 
 
 	public void displayAllCars(){
 
-    for (int i = 0; i < currentlot; i++) {
+    for (int i = 0; i < currentlot; i++) 
     // start the for loop to iterate through all the cars on the lot 
 	// we know how long this will be because we have the current lot which is how many cars we have 
 	
@@ -351,7 +359,7 @@ public class GEMO5CarDealerShipLab
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
     
 	}
-	}
+
 	
 	public void printDealershipDetails(){
 
@@ -362,9 +370,10 @@ public class GEMO5CarDealerShipLab
 	// end of the print car details method 
 	// when the method is called it will print out the dealer details 
 	//
+}
+		
 	
-		}
-	}
+
 	
 	
 
