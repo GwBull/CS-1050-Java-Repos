@@ -4,6 +4,8 @@ import java.util.Scanner;
 public class GEMO5CarDealerShipLab
 {
 
+
+
 	public static void main(String[] args)
 	{
 		Scanner KeyboardInput = new Scanner(System.in); 
@@ -92,14 +94,9 @@ public class GEMO5CarDealerShipLab
 
 
 	}
-	
-
-
 
 	// these are methods that will need to called into main to get the input from the user
 	// we cant put these anywehre else like inside a class cause then main cant reach them off the heap
-
-
 
 	// start of the car class 
 	class Car
@@ -185,11 +182,7 @@ public class GEMO5CarDealerShipLab
 
 	}
 
-	
-	// end the for loop 
-	
-
-	//  end of the most expesnive car method 
+}
 	
 
 	// end of the car class
@@ -206,7 +199,6 @@ public class GEMO5CarDealerShipLab
 
 	{
 	
-
 		private double lotsize;
 		
 		private double currentlot;
@@ -357,7 +349,7 @@ public class GEMO5CarDealerShipLab
     }
 	}
 	}
-
+	
 	public void printDealershipDetails(){
 
 		System.out.println("the dealership can hold "+lotsize+" cars");
@@ -368,8 +360,10 @@ public class GEMO5CarDealerShipLab
 	// when the method is called it will print out the dealer details 
 	//
 	
+		}
 	}
-	}
+}
+	
 
 
 
