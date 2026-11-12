@@ -32,13 +32,12 @@ public class GEMO5CarDealerShipLab
 		// gets the most expesnive car from dealership in position array [0]
 		
 		
-
-        
-
 	}
+}
+
 	// end of main class
 
-	public static Void AddDealer(Scanner KeyboardInput)
+	public static Dealership AddDealer(Scanner KeyboardInput)
 	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
 	{
 
@@ -54,9 +53,9 @@ public class GEMO5CarDealerShipLab
 	String CurrentLot = KeyboardInput.nextLine();
 
 
-	Dealership Dealerships = new Dealership(Name, MaxLot, CurrentLot);
+	Dealership dealership = new Dealership(Name, MaxLot, CurrentLot);
 
-	return Dealership
+	return Dealership;
 
 	// creates a new dealer ship that 
 	// assigns the values from the user above into the dealership
@@ -99,7 +98,7 @@ public class GEMO5CarDealerShipLab
 
 
 	// start of the car class 
-	 static class Car
+	class Car
 	 
 	{ 
 	private double price;
@@ -197,7 +196,7 @@ public class GEMO5CarDealerShipLab
 	// print out to console make models and price 
 	// start the dealer class
 	
-	static class Dealership
+	 class Dealership
 	
 	{
 		private double lotsize;
@@ -342,6 +341,7 @@ public class GEMO5CarDealerShipLab
     for (int i = 0; i < currentlot; i++) {
     // start the for loop to iterate through all the cars on the lot 
 	// we know how long this will be because we have the current lot which is how many cars we have 
+	{
         cars[i].PrintCarDetails();
         // cars[i] is the cars in the array we start at 0 and go through the array untile to current lot 
         // PrintCarDetails() is your method in the Car class that prints price, model and make
@@ -361,5 +361,7 @@ public class GEMO5CarDealerShipLab
 	
 	}
 }
+
+
 
 
