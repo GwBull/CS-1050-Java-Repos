@@ -4,10 +4,18 @@ import java.util.Scanner;
 public class GEMO5CarDealerShipLab
 {
 
-
-
+	
 	public static void main(String[] args)
 	{
+		
+		//File outputFile = new File("cars_output.txt");
+		
+		//construct a reference to a file called cars output.txt
+		
+		//String absoluteFilePath = gradeFile.getAbsolutePath(); 
+		
+		// this will be equal to the file path located on the computer where the txt file will be 
+
 		Scanner KeyboardInput = new Scanner(System.in); 
 
 		// Initialize scanner 
@@ -30,7 +38,6 @@ public class GEMO5CarDealerShipLab
 		Dealership Dealership1 = AddDealer(KeyboardInput);
 		
 		// adds a dealer ship to position 0 in the all dealer ships array 
-        
         
 		// uses the add car method to add a car to the dealer ships data type in the array 
 		
@@ -343,7 +350,7 @@ public class GEMO5CarDealerShipLab
 	// we know how long this will be because we have the current lot which is how many cars we have 
 	
         allcars[i].PrintCarDetails();
-        // cars[i] is the cars in the array we start at 0 and go through the array untile to current lot 
+        // cars[i] is the cars in the array we start at 0 and go through the array until to current lot 
         // PrintCarDetails() is your method in the Car class that prints price, model and make
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
     	// we call 
