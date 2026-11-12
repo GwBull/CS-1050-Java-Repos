@@ -165,8 +165,10 @@ public class GEMO5CarDealerShipLab
 	// prints out the make by using .getmake to get the make
 	// then using the get model to get the model 
 	// then by using get price to get the price
-	// this prints out each car once this is then put into a for loop
+	// this prints out each car once this is then put into a for loop 
 	// that iterates through the array using this method to print out each car
+	// so essentially this is a helper method that helps another method get the data
+	// it needs to 
 		
 
 	}
