@@ -35,13 +35,12 @@ public class GEMO5CarDealerShipLab
 		// uses the add car method to add a car to the dealer ships data type in the array 
 
         System.out.println("******** ALL CAR INVENTORY ********");
-        Dealership1.displayAllCars();
+        Dealership1.displayAllCars(allcars);
 		// displays all of the inventory in dealer ship in array position 0 
 		System.out.println("******** MOST EXPENSIVE CAR  ********");
 		// starts the most expensive car 
 		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);	
 		
-		System.out.println("the most expesnive car is: ");
 		mostExpensive.PrintCarDetails();
 		// gets the most expensive car from dealer ship in position array [0]
 		
@@ -323,13 +322,13 @@ public class GEMO5CarDealerShipLab
 
 	// method to display all cars and there details 
 
-	public void displayAllCars(){
+	public void displayAllCars(Car allcars[]){
 
-    for (int i = 0; i < currentlot; i++) 
+    for (int i = 0; i < allcars.length; i++) 
     // start the for loop to iterate through all the cars on the lot 
 	// we know how long this will be because we have the current lot which is how many cars we have 
 	
-        cars[i].PrintCarDetails();
+        allcars[i].PrintCarDetails();
         // cars[i] is the cars in the array we start at 0 and go through the array untile to current lot 
         // PrintCarDetails() is your method in the Car class that prints price, model and make
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
