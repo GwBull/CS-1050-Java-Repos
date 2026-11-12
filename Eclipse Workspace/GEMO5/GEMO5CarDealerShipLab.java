@@ -218,9 +218,10 @@ public class GEMO5CarDealerShipLab
 	//this will create a new dealer ship with the lotsize, currentlot and name that we specify when we call the constructor
 	// new Car[lotsize] builds a new array that can hold  cars that and has a length of the max lot size that it can hold 
 	// this. means "this dealership's own cars", so every dealership gets its own array
+	// Without “this.”, Java would just set the parameter equal to itself, and the dealerlot would stay 0.
+	// because the feild are private in the dealership class
 	
-
-
+	
 	public double getLotsize(){
 		
 		return lotsize;
