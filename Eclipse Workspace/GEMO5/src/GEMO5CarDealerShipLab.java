@@ -289,7 +289,7 @@ public class GEMO5CarDealerShipLab
 	    // allDealerships[1].AddCar(allcars[0]);
 		// this adds a car to dealership in Alldealers array position 1 which is toms dealer 
 	    // - allDealerships[1] picks Tom's Dealer from the array
-	    // - .AddCar(******) calls this method on that dealership
+	    // - .AddCar(******) calls this method on that dealer ship
 	    // - allcars[0] (the Toyota Tacoma) is passed into the method as newCar
 	    // Each call that succeeds raises currentlot by 1, so calling it
 	    // again with allcars[1] would add the Subaru as well.
@@ -308,22 +308,22 @@ public class GEMO5CarDealerShipLab
 
 	for (int i = 0; i < AllCars.length; i++ )
 	{
-		// creates a for loop to go through each iteration of the cars in the arrary
+		// creates a for loop to go through each iteration of the cars in the array
 		// uses a .length to get the total length of the array to get the value of the for loop to compare
 
 		// start if to compare prices
 
 		if (AllCars[i].getPrice() > MostExpensive.getPrice())
 
-			// if the current car in the array given the postion of i is greater  than  the current 
+			// if the current car in the array given the position of i is greater  than  the current 
 			// its true meaning is becomes the most expensive 
-			// we use the .getprice method to rerunt the value of the pricve wihtin the car  in the index position
+			// we use the .getprice method to return the value of the price within the car  in the index position
 
 		{
 
-			MostExpensive = AllCars[i];
+			Double MostExpensive = AllCars[i];
 
-			// this sets the if ststament to if it greater than the current it  is the new most expensive car
+			// this sets the if statement to if it greater than the current it  is the new most expensive car
 			// the for loop goes through the whole array
 
 			System.out.println("The Most expensive Car on the lot is: "+MostExpensive);
