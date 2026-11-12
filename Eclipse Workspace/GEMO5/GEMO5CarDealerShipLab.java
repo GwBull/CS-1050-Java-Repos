@@ -34,10 +34,10 @@ public class GEMO5CarDealerShipLab
         
 		// uses the add car method to add a car to the dealer ships data type in the array 
 
-        System.out.println("******** ALL CAR INVENTORY ********");
+        System.out.println("----------------- ALL CAR INVENTORY ----------------- ");
         Dealership1.displayAllCars(allcars);
 		// displays all of the inventory in dealer ship in array position 0 
-		System.out.println("******** MOST EXPENSIVE CAR  ********");
+		System.out.println("----------------- MOST EXPENSIVE CAR ----------------- ");
 		// starts the most expensive car 
 		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);	
 		
@@ -158,11 +158,14 @@ public class GEMO5CarDealerShipLab
 	  
 	public void PrintCarDetails() {
 		
-		System.out.println("Price:\n"+this.getPrice());
-		// \n adds a new line to print to the console 
-		System.out.println("Model:\n"+this.getModel());
 		
-		System.out.println("Make:\n"+this.getMake());
+	System.out.println(getMake() + " " + getModel() + " " + getPrice());
+	// prints out the make by using .getmake to get the make
+	// then using the get model to get the model 
+	// then by using get price to get the price
+	// this prints out each car once this is then put into a for loop
+	// that iterates through the array using this method to print out each car
+		
 
 	}
 
@@ -195,7 +198,7 @@ public class GEMO5CarDealerShipLab
 		// every dealer will have a lot size, current lot and name and array thats full of cars 
 		// make it private so that it can only be accessed by the dealer class
 		// to get the lot size, current lot and name of the dealer we will need to use a get method to access it from the dealer class
-		// in the end we will have an array of dealerships that contain the lot size name current lot and an array of cars thats with that specific dealership 
+		// in the end we will have an array of dealer ships that contain the lot size name current lot and an array of cars thats with that specific dealership 
 		
 
 	public  Dealership(double lotsize,double currentlot,String Name)
