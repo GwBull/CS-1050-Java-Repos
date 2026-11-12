@@ -17,6 +17,10 @@ public class DealershipFileTest
 		String absoluteFilePath = gradeFile.getAbsolutePath(); 
 				
 		// this will be equal to the file path located on the computer where the txt file will be 
+		
+		System.out.println("File location: " + absoluteFilePath);
+		// this is a simple print to the console the path 
+		// absolute file path is equal to the file path so it prints out full file path 
 
 	}
 
