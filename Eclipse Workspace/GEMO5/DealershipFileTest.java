@@ -10,7 +10,13 @@ public class DealershipFileTest
 
 	public static void main(String[] args)
 	{
-		System.out.println("Test");
+		File outputFile = new File("cars_output.txt");
+		
+		//construct a reference to a file called cars output.txt
+				
+		String absoluteFilePath = gradeFile.getAbsolutePath(); 
+				
+		// this will be equal to the file path located on the computer where the txt file will be 
 
 	}
 
