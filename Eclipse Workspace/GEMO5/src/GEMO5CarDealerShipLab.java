@@ -104,7 +104,7 @@ public class GEMO5CarDealerShipLab
 	// start of the car class 
 	class Car
 	 
-	{ 
+{
 	private double price;
 	
 	// creates attribute of a car the price 
@@ -199,8 +199,12 @@ public class GEMO5CarDealerShipLab
 	
 	// print out to console make models and price 
 	// start the dealer class
+
+
 	
 	class Dealership
+
+	{
 	
 
 		private double lotsize;
@@ -352,7 +356,7 @@ public class GEMO5CarDealerShipLab
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
     }
 	}
-}
+	}
 
 	public void printDealershipDetails(){
 
@@ -365,7 +369,7 @@ public class GEMO5CarDealerShipLab
 	//
 	
 	}
-}
+	}
 
 
 
