@@ -172,6 +172,8 @@ public class GEMO5CarDealerShipLab
 			// this sets the if ststament to if it greater than the current it  is the new most expensive car
 			// the for loop goes through the whole array
 
+			System.out.println("The Most expensive Car on the lot is: "+MostExpensive);
+
 		}
 	}
 	// end the for loop 
