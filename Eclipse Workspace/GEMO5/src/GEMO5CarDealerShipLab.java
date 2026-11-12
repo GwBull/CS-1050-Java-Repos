@@ -16,7 +16,6 @@ public class GEMO5CarDealerShipLab
 		// formatting to start the car dealership program
 		Dealership[] allDealerships = new Dealership [1];
 		// create the array for the dealerships set to 1 hardcoded
-
 		
         allDealerships[0] = AddDealer(KeyboardInput);
 		// adds a dealership to position 0 in the all dealerships array 
@@ -27,6 +26,8 @@ public class GEMO5CarDealerShipLab
         System.out.println("******** ALL CAR INVENTORY ********");
         allDealerships[0].displayAllCars();
 		// displays all of the inventory in dealership in array position 0 
+		System.out.println("******** MOST EXPENSIVE CAR  ********");
+		// starts the most epxensive car 
 		Car mostExpensive = allDealerships[0].getMostExpensiveCar();
 		// gets the most expesnive car from dealership in position array [0]
 		
@@ -181,40 +182,9 @@ public class GEMO5CarDealerShipLab
 
 	}
 
-	public Car getMostExpensiveCar (Car[]AllCars)
-
-	Car MostExpensive = AllCars[0];
-
-	// we assume that the first car in the all cars array is the most expesnive 
-	//its more than likley not but to create a variable we have to assign it a value and to start 
-	// we can assign it to the first car within the length 
-
-	for (int i = 0; i < AllCars.length; i++ )
-	{
-		// creates a for loop to go through each iteration of the cars in the arrary
-		// uses a .length to get the total length of the array to get the value of the for loop to compare
-
-		// start if to compare prices
-
-		if (AllCars[i].getPrice() > MostExpensive.getPrice())
-
-			// if the current car in the array gioven the postion of i is greaster  than  the current 
-			// its true meaning is becomes the most expensive 
-			// we use the .getprice method to rerunt the value of the pricve wihtin the car  in the index position
-
-		{
-
-			MostExpensive = AllCars[i];
-
-			// this sets the if ststament to if it greater than the current it  is the new most expensive car
-			// the for loop goes through the whole array
-
-			System.out.println("The Most expensive Car on the lot is: "+MostExpensive);
-
-		}
-	}
+	
 	// end the for loop 
-	}
+	
 
 	//  end of the most expesnive car method 
 	
@@ -327,6 +297,40 @@ public class GEMO5CarDealerShipLab
 	    // again with allcars[1] would add the Subaru as well.
 		// we need this for the main method to create a new car 
 		
+
+	}
+
+	public Car getMostExpensiveCar (Car[]AllCars)
+
+	Car MostExpensive = AllCars[0];
+
+	// we assume that the first car in the all cars array is the most expesnive 
+	//its more than likley not but to create a variable we have to assign it a value and to start 
+	// we can assign it to the first car within the length 
+
+	for (int i = 0; i < AllCars.length; i++ )
+	{
+		// creates a for loop to go through each iteration of the cars in the arrary
+		// uses a .length to get the total length of the array to get the value of the for loop to compare
+
+		// start if to compare prices
+
+		if (AllCars[i].getPrice() > MostExpensive.getPrice())
+
+			// if the current car in the array gioven the postion of i is greaster  than  the current 
+			// its true meaning is becomes the most expensive 
+			// we use the .getprice method to rerunt the value of the pricve wihtin the car  in the index position
+
+		{
+
+			MostExpensive = AllCars[i];
+
+			// this sets the if ststament to if it greater than the current it  is the new most expensive car
+			// the for loop goes through the whole array
+
+			System.out.println("The Most expensive Car on the lot is: "+MostExpensive);
+
+		}
 
 	}
 	// end of the get dealer name method 
