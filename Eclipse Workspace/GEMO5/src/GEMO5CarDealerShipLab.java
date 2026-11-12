@@ -10,27 +10,15 @@ public class GEMO5CarDealerShipLab
 
 		// Initialize scanner 
 		
-		Car[] allcars = new Car [2];
-		
-		// create a new car array length of 2
-		// called all cars
-		
 		
 		Dealership[] allDealerships = new Dealership [2];
 		
 		//create a new dealer ship array length of 2
 		//called allDealerships 
 		//holds the dealer ship class/data type
+		// this also holds the array of cars that that specific dealership has 
+		// theres an array of cars inside the array of dealerships 
 
-		//  example for a car
-        allcars[0] = new Car("Toyota","Tacoma",40000);
-        allcars[1] = new Car("Subaru","CrossTrek",20000);
-
-		// sets  values to the car that cannot be changed
-		// make is Toyota model is Tacoma price is 40000
-        // puts it into the all cars array at position one
-        // add a second car Subaru CrossTrek 20000
-        
         //  example for a dealer ship
         allDealerships[0] = new Dealership(60.0, 22.0, "Georges Dealer");
         allDealerships[1] = new Dealership(40.0, 30.0, "Toms Dealer");
@@ -43,14 +31,8 @@ public class GEMO5CarDealerShipLab
         // puts it into position 0
         // added a second dealer ship in position 1 toms dealer 
 
-		// sets the hard coded dealer ship 
+		// sets the hard coded dealer ships
 
-        // Print out the details of both objects
-        System.out.println("************** Car Details ***********");
-
-		// formatting for car details print out a cars make model and price 
-
-        allcars[0].PrintCarDetails();
 
         System.out.println("**************Dealer Details****************");
 		// format the dealer details 
@@ -153,7 +135,7 @@ public class GEMO5CarDealerShipLab
 
 	// asks user for the make model and price
 
-	Car myCar = new Car(make, model, price);
+	Car Cars = new Car(make, model, price);
 // calls the Car constructor with the three values the user typed
 // the order must match the constructor (make, model, price)
 // the new car is stored in the variable myCar
@@ -246,6 +228,7 @@ public class GEMO5CarDealerShipLab
 		this.Name = Name;
 		this.Car = new car[Lotsize]
 	}
+
 	// constructor to make a new dealer ship
 	// if we want to make a new dealer ship we will need to use the constructor to make a new dealer ship
 	// for example if we want to make a new dealer ship we will need to use the constructor
@@ -253,6 +236,30 @@ public class GEMO5CarDealerShipLab
 	//this will create a new dealer ship with the lotsize, currentlot and name that we specify when we call the constructor
 	// new Car[lotsize] builds a new array that can hold  cars that and has a length of the max lot size that it can hold 
 	// this. means "this dealership's own cars", so every dealership gets its own array
+
+	public Void AddDealer(KeyboardInput)
+	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
+	{
+
+	System.out.print("Dealership Name: ");
+	//prompts user for Car 
+	String Name = KeyboardInput.nextLine();
+	// sets make to keyboard input 
+
+	System.out.print("Whats the Maximum Lot Size: ");
+	String MaxLot = KeyboardInput.nextLine();
+
+	System.out.print("Whats the current Lot Size: ");
+	String CurrentLot = KeyboardInput.nextLine();
+
+
+	Dealership Dealerships = new Dealership(Name, MaxLot, CurrentLot);
+
+	// creates a new dealer ship that 
+	// assigns the values from the user above into the dealership
+
+	}
+
 
 	public double getLotsize(){
 		
