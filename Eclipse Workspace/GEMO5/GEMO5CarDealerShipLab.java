@@ -165,7 +165,7 @@ public class GEMO5CarDealerShipLab
 	public void PrintCarDetails() {
 		
 		
-	System.out.println(getMake() + " " + getModel() + " " + getPrice());
+	System.out.println(getMake() + " " + getModel() + " $" + getPrice());
 	// prints out the make by using .getmake to get the make
 	// then using the get model to get the model 
 	// then by using get price to get the price
