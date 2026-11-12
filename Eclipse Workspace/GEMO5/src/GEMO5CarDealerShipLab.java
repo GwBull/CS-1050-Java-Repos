@@ -30,8 +30,8 @@ public class GEMO5CarDealerShipLab
 		// displays all of the inventory in dealership in array position 0 
 		System.out.println("******** MOST EXPENSIVE CAR  ********");
 		// starts the most expensive car 
-        String mostExpensive = Dealership1.getMostExpensiveCar(Dealership1.getCars());		
-		// gets the most expesnive car from dealership in position array [0]
+        String mostExpensive = Dealership1.getMostExpensiveCar(Dealership1.getcurrentlot());		
+		// gets the most expensive car from dealer ship in position array [0]
 		
 		
 	}
@@ -40,7 +40,7 @@ public class GEMO5CarDealerShipLab
 	// end of main class
 
 	public static Dealership AddDealer(Scanner KeyboardInput)
-	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
+	// only need to pass the keyboard input to this method becasue we use = keyboard input.nextline
 	{
 
 	System.out.print("Dealership Name: ");
@@ -64,7 +64,7 @@ public class GEMO5CarDealerShipLab
 
 	
 
-	public static Void AddCar(KeyboardInput, Dealership dealership1)
+	public static Void AddCar(Scanner KeyboardInput, Dealership dealership1)
 	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
 {
 	for (int i = 0; i>CurrentCars;i++)
@@ -95,15 +95,7 @@ public class GEMO5CarDealerShipLab
 	}
 	
 }
-
-
-
-
-
-
-
-
-
+}
 	// these are methods that will need to called into main to get the input from the user
 	// we cant put these anywehre else like inside a class cause then main cant reach them off the heap
 
@@ -228,8 +220,7 @@ public class GEMO5CarDealerShipLab
 		this.lotsize = lotsize;
 		this.currentlot = currentlot;
 		this.Name = Name;
-		this.Car = new car
-	}
+		this.cars = new Car[(int) lotsize];	}
 
 	// constructor to make a new dealer ship
 	// if we want to make a new dealer ship we will need to use the constructor to make a new dealer ship
@@ -312,7 +303,7 @@ public class GEMO5CarDealerShipLab
 	Car MostExpensive = AllCars[0];
 
 	// we assume that the first car in the all cars array is the most expensive 
-	//its more than likley not but to create a variable we have to assign it a value and to start 
+	//its more than likely not but to create a variable we have to assign it a value and to start 
 	// we can assign it to the first car within the length 
 
 	for (int i = 0; i < AllCars.length; i++ )
@@ -373,7 +364,7 @@ public class GEMO5CarDealerShipLab
 	// when the method is called it will print out the dealer details 
 	//
 	}
-}
+
 
 		
 	
