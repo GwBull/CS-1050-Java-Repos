@@ -33,6 +33,10 @@ public class GEMO5CarDealerShipLab
         
         
 		// uses the add car method to add a car to the dealer ships data type in the array 
+		
+
+        System.out.println("----------------- Dealership Details ----------------- ");
+        Dealership1.printDealershipDetails();
 
         System.out.println("----------------- ALL CAR INVENTORY ----------------- ");
         Dealership1.displayAllCars(allcars);
@@ -350,9 +354,9 @@ public class GEMO5CarDealerShipLab
 	
 	public void printDealershipDetails(){
 
-		System.out.println("the dealership can hold "+lotsize+" cars");
-		System.out.println("the dealership is holding "+currentlot+"cars");
-		System.out.println("the dealerships is: "+Name);
+		System.out.println("the dealership can hold: "+lotsize+" cars");
+		System.out.println("the dealership is currently holding: "+currentlot+" cars");
+		System.out.println("Dealership Name: "+Name);
 	}
 	// end of the print car details method 
 	// when the method is called it will print out the dealer details 
