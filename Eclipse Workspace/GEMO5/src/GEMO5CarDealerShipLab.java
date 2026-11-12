@@ -50,12 +50,12 @@ public class GEMO5CarDealerShipLab
 
 
 	System.out.print("Whats the Maximum Lot Size: ");
-	String MaxLot = KeyboardInput.nextLine();
+	double MaxLot = KeyboardInput.nextDouble();
 
 
-    Dealership dealership = new Dealership(MaxLot, 0, Name);
+    Dealership dealership = new dealership(MaxLot, 0, Name);
 
-	return Dealership;
+	return dealership;
 
 	}
 
@@ -64,7 +64,7 @@ public class GEMO5CarDealerShipLab
 
 	
 
-	public static Void AddCar(KeyboardInput, dealership)
+	public static Void AddCar(KeyboardInput, Dealership dealership1)
 	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
 {
 	for (int i = 0; i>CurrentCars;i++)
