@@ -21,7 +21,7 @@ public class GEMO5CarDealerShipLab
 		// adds a dealership to position 0 in the all dealerships array 
         
         AddCar(KeyboardInput, allDealerships[0]);
-		// uses the add 
+		// uses the add car method to add a car to the dealerships data type in the array 
 
         System.out.println("******** ALL CAR INVENTORY ********");
         allDealerships[0].displayAllCars();
@@ -57,6 +57,8 @@ public class GEMO5CarDealerShipLab
 
 	return Dealership;
 
+	}
+
 	// creates a new dealer ship that 
 	// assigns the values from the user above into the dealership
 
@@ -90,6 +92,8 @@ public class GEMO5CarDealerShipLab
 
 
 	}
+	}
+
 
 
 	// these are methods that will need to called into main to get the input from the user
