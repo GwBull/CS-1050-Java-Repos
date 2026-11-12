@@ -18,12 +18,12 @@ public class GEMO5CarDealerShipLab
 		// formatting to start the car dealer ship program
 		// create the array for the dealer ships set to 1 hard coded
 		
-		Car [] allcars= new Car[0];
+		Car [] allcars= new Car[3];
 		// create the car array to store hard coded  cars 
 		
 		allcars[0] = new Car("Toyota", "Tacoma", 35000);
 		allcars[1]=new Car("Subaru", "Crosstrek", 30000);
-		allcars [1] = new Car("Honda", "civic", 25000);
+		allcars [2] = new Car("Honda", "civic", 25000);
 		// adds all these into to array 
 		
 
@@ -39,7 +39,7 @@ public class GEMO5CarDealerShipLab
 		// displays all of the inventory in dealership in array position 0 
 		System.out.println("******** MOST EXPENSIVE CAR  ********");
 		// starts the most expensive car 
-        String mostExpensive = Dealership1.getMostExpensiveCar(Dealership1.getcurrentlot());		
+		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);		
 		// gets the most expensive car from dealer ship in position array [0]
 		
 		
@@ -302,20 +302,20 @@ public class GEMO5CarDealerShipLab
 
 		{
 
-			Double MostExpensive = allcars[i];
+			 MostExpensive = allcars[i];
 
 			// this sets the if statement to if it greater than the current it  is the new most expensive car
 			// the for loop goes through the whole array
 
-			System.out.println("The Most expensive Car on the lot is: "+MostExpensive);
 
 					}
-	}
-	}
-
-		
+		}
+	
+	return MostExpensive;
 
 	
+	}
+
 	// end of the get dealer name method 
 
 	// method to display all cars and there details 
