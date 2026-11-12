@@ -44,7 +44,6 @@ public class GEMO5CarDealerShipLab
 
 		Dealership Dealership1 = AddDealer(KeyboardInput);
 		
-		// adds a dealer ship to position 0 in the all dealer ships array 
         
 		// uses the add car method to add a car to the dealer ships data type in the array 
 		
