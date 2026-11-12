@@ -61,9 +61,7 @@ public class GEMO5CarDealerShipLab
 		mostExpensive.PrintCarDetails();
 		// gets the most expensive car from dealer ship in position array [0]
 		
-		
 	}
-
 
 	// end of main class
 
@@ -90,9 +88,6 @@ public class GEMO5CarDealerShipLab
 	// creates a new dealer ship that 
 	// assigns the values from the user above into the dealer ship
 
-	
-
-		
 }
 
 	// these are methods that will need to called into main to get the input from the user
@@ -153,7 +148,6 @@ public class GEMO5CarDealerShipLab
 	  // this will get the price of the car from the car class and store it in the variable price in the main method
 	  // we can then use the variable price that is stored back into the main
 	  
-			  
 	}
 	  // get make method 
 	  String getMake(){
