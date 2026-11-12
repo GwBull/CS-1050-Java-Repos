@@ -137,7 +137,7 @@ public class GEMO5CarDealerShipLab
 	}
 
 	public Void AddCar(KeyboardInput)
-	
+	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
 	{
 
 	System.out.print("Make: ");
@@ -160,6 +160,8 @@ public class GEMO5CarDealerShipLab
 // that will then 
 	myDealership.AddCar(myCar);
 	//check if there is room within the lot before adding
+
+
 	}
 
 	
@@ -242,12 +244,15 @@ public class GEMO5CarDealerShipLab
 		this.lotsize = lotsize;
 		this.currentlot = currentlot;
 		this.Name = Name;
+		this.Car = new car[Lotsize]
 	}
 	// constructor to make a new dealer ship
 	// if we want to make a new dealer ship we will need to use the constructor to make a new dealer ship
 	// for example if we want to make a new dealer ship we will need to use the constructor
 	// to make a new dealer ship we will use the constructor Dealer ship(double lotsize,double currentlot,String Name);
 	//this will create a new dealer ship with the lotsize, currentlot and name that we specify when we call the constructor
+	// new Car[lotsize] builds a new array that can hold  cars that and has a length of the max lot size that it can hold 
+	// this. means "this dealership's own cars", so every dealership gets its own array
 
 	public double getLotsize(){
 		
@@ -316,6 +321,20 @@ public class GEMO5CarDealerShipLab
 
 	}
 	// end of the get dealer name method 
+
+	// method to display all cars and there details 
+
+	public void displayAllCars() {
+
+    for (int i = 0; i < currentlot; i++) {
+    // start the for loop to iterate through all the cars on the lot 
+	// we know how long this will be because we have the current lot which is how many cars we have 
+        cars[i].PrintCarDetails();
+        // cars[i] is the cars in the array we start at 0 and go through the array untile to current lot 
+        // PrintCarDetails() is your method in the Car class that prints price, model and make
+		// thats in the car class so we are able to pull into the method to print out each car and make model price 
+    }
+}
 
 	public void printDealershipDetails(){
 
