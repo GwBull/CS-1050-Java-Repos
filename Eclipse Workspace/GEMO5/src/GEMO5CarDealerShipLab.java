@@ -17,7 +17,7 @@ public class GEMO5CarDealerShipLab
 		Dealership[] allDealerships = new Dealership [1];
 		// create the array for the dealerships set to 1 hardcoded
 		
-        allDealerships[0] = AddDealer(KeyboardInput);
+        allDealerships[0] = Dealership AddDealer(KeyboardInput);
 		// adds a dealership to position 0 in the all dealerships array 
         
         AddCar(KeyboardInput, allDealerships[0]);
@@ -196,9 +196,9 @@ public class GEMO5CarDealerShipLab
 	// print out to console make models and price 
 	// start the dealer class
 	
-	 class Dealership
+class Dealership
 	
-	{
+{
 		private double lotsize;
 		
 		private double currentlot;
