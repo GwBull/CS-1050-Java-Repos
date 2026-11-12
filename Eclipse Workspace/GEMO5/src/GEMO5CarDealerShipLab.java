@@ -17,13 +17,16 @@ public class GEMO5CarDealerShipLab
 		Dealership[] allDealerships = new Dealership [1];
 		// create the array for the dealerships set to 1 hardcoded
 
-		AddDealer(KeyboardInput);
-		// adds the single dealer by prompting the user for the name cars lot ect 
+		allDealerships[0] = AddDealer(KeyboardInput);
+		// adds a dealership into the all dealerships array at position [0]
+		// this should use the method to prompt the user for the input 
+		
 		AddCar(KeyboardInput);
+		// uses the add car method to prompt the user for the cars currently on the lot
 
 	System.out.println("******** ALL CAR INVENTORY ********");
 
-	allDealerships[].displayAllCars();
+	allDealerships[1].displayAllCars();
 
 	getMostExpensiveCar (Car[]AllCars)
 		
@@ -57,7 +60,7 @@ public class GEMO5CarDealerShipLab
 	// creates a new dealer ship that 
 	// assigns the values from the user above into the dealership
 
-	}
+	
 
 	public static Void AddCar(KeyboardInput)
 	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
