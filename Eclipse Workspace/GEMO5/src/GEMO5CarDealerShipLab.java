@@ -94,6 +94,7 @@ public class GEMO5CarDealerShipLab
 
 
 	}
+}
 
 
 
@@ -350,7 +351,7 @@ public class GEMO5CarDealerShipLab
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
     
 	}
-}
+	}
 	
 	public void printDealershipDetails(){
 
@@ -364,7 +365,7 @@ public class GEMO5CarDealerShipLab
 	
 		}
 	}
-}
+	
 	
 
 
