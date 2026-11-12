@@ -39,7 +39,9 @@ public class GEMO5CarDealerShipLab
 		// displays all of the inventory in dealership in array position 0 
 		System.out.println("******** MOST EXPENSIVE CAR  ********");
 		// starts the most expensive car 
-		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);		
+		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);	
+		
+		System.out.println("the most expesnive car is: "+mostExpensive);
 		// gets the most expensive car from dealer ship in position array [0]
 		
 		
@@ -262,9 +264,9 @@ public class GEMO5CarDealerShipLab
 
 		//  HOW TO USE THIS METHOD IN main:
 		// 1. make a car:       Car myCar = new Car("Honda", "Civic", 25000);
-		// 2. pick a dealership: allDealerships[1] (Tom's Dealer)
+		// 2. pick a dealer ship: allDealerships[1] (Tom's Dealer)
 		// 3. call the method:   allDealerships[1].AddCar(myCar);
-		// The dealership checks its lot size and updates its count if there is room.
+		// The dealer ship checks its lot size and updates its count if there is room.
 		
 		// HOW ITS USED IN MAIN 
 	    // allDealerships[1].AddCar(allcars[0]);
