@@ -77,7 +77,7 @@ public class GEMO5CarDealerShipLab
 }
 
 	// these are methods that will need to called into main to get the input from the user
-	// we cant put these anywehre else like inside a class cause then main cant reach them off the heap
+	// we can't put these any where  else like inside a class cause then main can't reach them off the heap
 
 	// start of the car class 
 	class Car
