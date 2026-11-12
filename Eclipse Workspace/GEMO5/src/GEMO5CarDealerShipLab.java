@@ -69,7 +69,7 @@ public class GEMO5CarDealerShipLab
 	public static Void AddCar(KeyboardInput)
 	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
 	{
-	for (int i = 0; i>CurrentCars;i++);{
+	for (int i = 0; i>CurrentCars;i++){
 	// creates a for loop to ask cars and thier data based on the current cars gotten from the dealership prompt
 	System.out.print("Make: ");
 	//prompts user for Car 
@@ -94,6 +94,8 @@ public class GEMO5CarDealerShipLab
 
 
 	}
+
+
 
 	// these are methods that will need to called into main to get the input from the user
 	// we cant put these anywehre else like inside a class cause then main cant reach them off the heap
@@ -148,7 +150,7 @@ public class GEMO5CarDealerShipLab
 	  // returns the price of the car to the main method when called
 	  // for example if we want to get the price of the car we will need to use the getPrice method to access it from the car class
 	  // double getPrice() is a method that will be used to access the price of the car from the car class
-	  //in code this will look like this double price = Car.getPrice();
+	  //in code this will look like this d5ouble price = Car.getPrice();
 	  // this will get the price of the car from the car class and store it in the variable price in the main method
 	  // we can then use the variable price that is stored back into the main
 	  
@@ -336,19 +338,19 @@ public class GEMO5CarDealerShipLab
 
 	// method to display all cars and there details 
 
-	public void displayAllCars() {
+	public void displayAllCars(){
 
     for (int i = 0; i < currentlot; i++) {
     // start the for loop to iterate through all the cars on the lot 
 	// we know how long this will be because we have the current lot which is how many cars we have 
-	{
+	
         cars[i].PrintCarDetails();
         // cars[i] is the cars in the array we start at 0 and go through the array untile to current lot 
         // PrintCarDetails() is your method in the Car class that prints price, model and make
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
-    }
+    
 	}
-	}
+}
 	
 	public void printDealershipDetails(){
 
