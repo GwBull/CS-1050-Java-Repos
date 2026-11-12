@@ -9,39 +9,80 @@ public class GEMO5CarDealerShipLab
 		Scanner KeyboardInput = new Scanner(System.in); 
 
 		// Initialize scanner 
+
+		System.out.println("************************************");
+		System.out.println("* WELCOME TO THE CAR DEALER PROGRAM*");
+		System.out.println("************************************");
+		// formatting to start the car dealership program
+		Dealership[] allDealerships = new Dealership [1];
+		// create the array for the dealerships set to 1 hardcoded
+
+		AddDealer(KeyboardInput);
+		// adds the single dealer by prompting the user for the name cars lot ect 
 		
 		
-		Dealership[] allDealerships = new Dealership [2];
-		
-		//create a new dealer ship array length of 2
-		//called allDealerships 
-		//holds the dealer ship class/data type
-		// this also holds the array of cars that that specific dealership has 
-		// theres an array of cars inside the array of dealerships 
 
-        //  example for a dealer ship
-        allDealerships[0] = new Dealership(60.0, 22.0, "Georges Dealer");
-        allDealerships[1] = new Dealership(40.0, 30.0, "Toms Dealer");
-
-		// create new dealer ship that has final values that wont change 
-		// 22.0 is the current lot size 
-		//and 60.0 is the max lot based on the dealer ship class
-        // puts it into the all dealer ships array 
-        //storing dealer ship data type/ class 
-        // puts it into position 0
-        // added a second dealer ship in position 1 toms dealer 
-
-		// sets the hard coded dealer ships
-
-
-        System.out.println("**************Dealer Details****************");
-		// format the dealer details 
-
-        allDealerships[1].printDealershipDetails();
-		// print out each attribute of a car dealer ship 
+        
 
 	}
 	// end of main class
+
+	public static Void AddDealer(Scanner KeyboardInput)
+	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
+	{
+
+	System.out.print("Dealership Name: ");
+	//prompts user for Car 
+	String Name = KeyboardInput.nextLine();
+	// sets make to keyboard input 
+
+	System.out.print("Whats the Maximum Lot Size: ");
+	String MaxLot = KeyboardInput.nextLine();
+
+	System.out.print("Whats the current Lot Size: ");
+	String CurrentLot = KeyboardInput.nextLine();
+
+
+	Dealership Dealerships = new Dealership(Name, MaxLot, CurrentLot);
+
+	// creates a new dealer ship that 
+	// assigns the values from the user above into the dealership
+
+	}
+
+	public static Void AddCar(KeyboardInput)
+	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
+	{
+	for (int i = 0; i>CurrentCars;i++);{
+	// creates a for loop to ask cars and thier data based on the current cars gotten from the dealership prompt
+	System.out.print("Make: ");
+	//prompts user for Car 
+	String make = KeyboardInput.nextLine();
+	// sets make to keyboard input 
+
+	System.out.print("Model: ");
+	String model = KeyboardInput.nextLine();
+
+	System.out.print("Price: ");
+	double price = KeyboardInput.nextLine();
+
+	// asks user for the make model and price
+
+	Car Cars = new Car(make, model, price);
+// calls the Car constructor with the three values the user typed
+// the order must match the constructor (make, model, price)
+// the new car is stored in the variable myCar
+// that will then 
+	myDealership.AddCar(myCar);
+	//check if there is room within the lot before adding
+
+
+	}
+
+
+	// these are methods that will need to called into main to get the input from the user
+	// we cant put these anywehre else like inside a class cause then main cant reach them off the heap
+
 
 
 	// start of the car class 
@@ -116,34 +157,6 @@ public class GEMO5CarDealerShipLab
 		  
 		  return model;
 				  
-	}
-
-	public Void AddCar(KeyboardInput)
-	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
-	{
-
-	System.out.print("Make: ");
-	//prompts user for Car 
-	String make = KeyboardInput.nextLine();
-	// sets make to keyboard input 
-
-	System.out.print("Model: ");
-	String model = KeyboardInput.nextLine();
-
-	System.out.print("Price: ");
-	double price = KeyboardInput.nextLine();
-
-	// asks user for the make model and price
-
-	Car Cars = new Car(make, model, price);
-// calls the Car constructor with the three values the user typed
-// the order must match the constructor (make, model, price)
-// the new car is stored in the variable myCar
-// that will then 
-	myDealership.AddCar(myCar);
-	//check if there is room within the lot before adding
-
-
 	}
 
 	
@@ -236,29 +249,6 @@ public class GEMO5CarDealerShipLab
 	//this will create a new dealer ship with the lotsize, currentlot and name that we specify when we call the constructor
 	// new Car[lotsize] builds a new array that can hold  cars that and has a length of the max lot size that it can hold 
 	// this. means "this dealership's own cars", so every dealership gets its own array
-
-	public Void AddDealer(KeyboardInput)
-	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
-	{
-
-	System.out.print("Dealership Name: ");
-	//prompts user for Car 
-	String Name = KeyboardInput.nextLine();
-	// sets make to keyboard input 
-
-	System.out.print("Whats the Maximum Lot Size: ");
-	String MaxLot = KeyboardInput.nextLine();
-
-	System.out.print("Whats the current Lot Size: ");
-	String CurrentLot = KeyboardInput.nextLine();
-
-
-	Dealership Dealerships = new Dealership(Name, MaxLot, CurrentLot);
-
-	// creates a new dealer ship that 
-	// assigns the values from the user above into the dealership
-
-	}
 
 
 	public double getLotsize(){
