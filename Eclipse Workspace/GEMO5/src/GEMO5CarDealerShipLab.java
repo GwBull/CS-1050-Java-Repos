@@ -33,7 +33,7 @@ public class GEMO5CarDealerShipLab
 		
 		
 	}
-}
+
 
 	// end of main class
 
@@ -351,6 +351,7 @@ class Dealership
         // PrintCarDetails() is your method in the Car class that prints price, model and make
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
     }
+	}
 }
 
 	public void printDealershipDetails(){
