@@ -121,7 +121,9 @@ public class GEMO5CarDealerShipLab
 	// if we want to make a new car we will need to use the constructor to make a new car
 	// for example if we want to make a new car we will need to use the constructor
 	// to make a new car we will use the constructor car(String make,String Model,Double Price);
-	//this will create a new car with the make, model and price that we specify when we call the constructor
+	// this will create a new car with the make, model and price that we specify when we call the constructor
+	// think of the car data type as a blank it start with blank model make price
+	//
 
 	 // get price method 
 	  double getPrice(){
@@ -198,7 +200,7 @@ public class GEMO5CarDealerShipLab
 		// every dealer will have a lot size, current lot and name and array thats full of cars 
 		// make it private so that it can only be accessed by the dealer class
 		// to get the lot size, current lot and name of the dealer we will need to use a get method to access it from the dealer class
-		// in the end we will have an array of dealer ships that contain the lot size name current lot and an array of cars thats with that specific dealership 
+		// in the end we will have an array of dealer ships that contain the lot size name current lot and an array of cars thats with that specific dealer ship 
 		
 
 	public  Dealership(double lotsize,double currentlot,String Name)
@@ -337,6 +339,7 @@ public class GEMO5CarDealerShipLab
         // cars[i] is the cars in the array we start at 0 and go through the array untile to current lot 
         // PrintCarDetails() is your method in the Car class that prints price, model and make
 		// thats in the car class so we are able to pull into the method to print out each car and make model price 
+    	// we call 
     
 	}
 
