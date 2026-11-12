@@ -92,7 +92,7 @@ public class GEMO5CarDealerShipLab
 
 
 	}
-	}
+	
 
 
 
@@ -191,7 +191,7 @@ public class GEMO5CarDealerShipLab
 
 	//  end of the most expesnive car method 
 	
-}
+
 	// end of the car class
 	// this is a print method that will print out the details of the car to the console
 	// if we want to print out the details of the car we will need to use the PrintCarDetails method to access it from the car class
@@ -200,9 +200,9 @@ public class GEMO5CarDealerShipLab
 	// print out to console make models and price 
 	// start the dealer class
 	
-class Dealership
+	class Dealership
 	
-{
+
 		private double lotsize;
 		
 		private double currentlot;
