@@ -23,7 +23,7 @@ public class GEMO5CarDealerShipLab
 		
 		// adds a dealership to position 0 in the all dealerships array 
         
-        AddCar(KeyboardInput, allDealerships[0]);
+        AddCar(KeyboardInput, allDealerships);
 		// uses the add car method to add a car to the dealerships data type in the array 
 
         System.out.println("******** ALL CAR INVENTORY ********");
@@ -53,7 +53,7 @@ public class GEMO5CarDealerShipLab
 	String MaxLot = KeyboardInput.nextLine();
 
 
-	Dealership dealership = new Dealership(Name, MaxLot, CurrentLot);
+	Dealership dealership = new Dealership(Name, MaxLot,Currentlot);
 
 	return Dealership;
 
@@ -64,7 +64,7 @@ public class GEMO5CarDealerShipLab
 
 	
 
-	public static Void AddCar(KeyboardInput)
+	public static Void AddCar(KeyboardInput, dealership)
 	// onlt need to pass the keyboard input to this method becasue we use = keyboard input.nextline
 {
 	for (int i = 0; i>CurrentCars;i++)
@@ -328,7 +328,7 @@ public class GEMO5CarDealerShipLab
 
 		{
 
-			MostExpensive = AllCars[i];
+			MostExpensive = cars[i];
 
 			// this sets the if ststament to if it greater than the current it  is the new most expensive car
 			// the for loop goes through the whole array
