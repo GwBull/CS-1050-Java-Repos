@@ -30,7 +30,7 @@ public class GEMO5CarDealerShipLab
 		// displays all of the inventory in dealership in array position 0 
 		System.out.println("******** MOST EXPENSIVE CAR  ********");
 		// starts the most epxensive car 
-        Car mostExpensive = Dealership1.getMostExpensiveCar(Dealership1.getCars());		
+        String mostExpensive = Dealership1.getMostExpensiveCar(Dealership1.getCars());		
 		// gets the most expesnive car from dealership in position array [0]
 		
 		
@@ -226,7 +226,7 @@ public class GEMO5CarDealerShipLab
 		this.lotsize = lotsize;
 		this.currentlot = currentlot;
 		this.Name = Name;
-		this.Car = new car[Lotsize]
+		this.Car = new car
 	}
 
 	// constructor to make a new dealer ship
