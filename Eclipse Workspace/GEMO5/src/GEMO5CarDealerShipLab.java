@@ -19,7 +19,7 @@ public class GEMO5CarDealerShipLab
 		// create the array for the dealer ships set to 1 hard coded
 		
 		Car [] allcars= new Car[0];
-		// create the car array to store hardcded cars 
+		// create the car array to store hard coded  cars 
 		
 		allcars[0] = new Car("Toyota", "Tacoma", 35000);
 		allcars[1]=new Car("Subaru", "Crosstrek", 30000);
@@ -279,22 +279,22 @@ public class GEMO5CarDealerShipLab
 
 	}
 
-	public Car getMostExpensiveCar (Car[]AllCars){
+	public Car getMostExpensiveCar (Car[]allcars){
 
-	Car MostExpensive = AllCars[0];
+	Car MostExpensive = allcars[0];
 
 	// we assume that the first car in the all cars array is the most expensive 
 	//its more than likely not but to create a variable we have to assign it a value and to start 
 	// we can assign it to the first car within the length 
 
-	for (int i = 0; i < AllCars.length; i++ )
+	for (int i = 0; i < allcars.length; i++ )
 	{
 		// creates a for loop to go through each iteration of the cars in the array
 		// uses a .length to get the total length of the array to get the value of the for loop to compare
 
 		// start if to compare prices
 
-		if (AllCars[i].getPrice() > MostExpensive.getPrice())
+		if (allcars[i].getPrice() > MostExpensive.getPrice())
 
 			// if the current car in the array given the position of i is greater  than  the current 
 			// its true meaning is becomes the most expensive 
@@ -302,7 +302,7 @@ public class GEMO5CarDealerShipLab
 
 		{
 
-			Double MostExpensive = AllCars[i];
+			Double MostExpensive = allcars[i];
 
 			// this sets the if statement to if it greater than the current it  is the new most expensive car
 			// the for loop goes through the whole array
@@ -311,7 +311,6 @@ public class GEMO5CarDealerShipLab
 
 					}
 	}
-	return MostExpensive;
 	}
 
 		
