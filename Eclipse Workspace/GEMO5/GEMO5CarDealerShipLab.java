@@ -168,7 +168,8 @@ public class GEMO5CarDealerShipLab
 	// this prints out each car once this is then put into a for loop 
 	// that iterates through the array using this method to print out each car
 	// so essentially this is a helper method that helps another method get the data
-	// it needs to 
+	// it needs to print out all of the car because this just prints out one 
+	// leads to displayAll car method to print out 
 		
 
 	}
