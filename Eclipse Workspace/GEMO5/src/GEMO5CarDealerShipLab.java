@@ -135,6 +135,32 @@ public class GEMO5CarDealerShipLab
 		  return model;
 				  
 	}
+
+	public Void AddCar(KeyboardInput)
+	
+	{
+
+	System.out.print("Make: ");
+	//prompts user for Car 
+	String make = KeyboardInput.nextLine();
+	// sets make to keyboard input 
+
+	System.out.print("Model: ");
+	String model = KeyboardInput.nextLine();
+
+	System.out.print("Price: ");
+	double price = KeyboardInput.nextLine();
+
+	// asks user for the make model and price
+
+	Car myCar = new Car(make, model, price);
+	// creates a new car and assings it to Car/myCar
+
+	myDealership.AddCar(myCar);
+	//check if there is room within the lot before adding
+	}
+
+	
 	  
 	public void PrintCarDetails() {
 		
