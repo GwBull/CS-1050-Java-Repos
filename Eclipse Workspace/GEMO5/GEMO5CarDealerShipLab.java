@@ -138,6 +138,7 @@ public class GEMO5CarDealerShipLab
 	// we need this instead of making a blank car and setting make, model and price one by one,
 	// because the constructor fills them all in at once so every car starts complete.
 	// this.model essentially say in this instance of a car set each field  like make model an dprice to the valuve that was pass in 
+	// example: new Car("Toyota", "Camry", 25000) means this.model = "Camry" for that car
 
 	 // get price method 
 	  double getPrice(){
