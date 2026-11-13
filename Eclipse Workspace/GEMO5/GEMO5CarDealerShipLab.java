@@ -55,7 +55,7 @@ public class GEMO5CarDealerShipLab
         Dealership1.displayAllCars(allcars);
 		// displays all of the inventory in dealer ship in array position 0 
         // starts the most expensive car 
-		System.out.println("----------------- MOST EXPENSIVE CAR  INVENTORY ----------------- ");
+		System.out.println("----------------- MOST EXPENSIVE CAR INVENTORY ----------------- ");
 		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);	
 		
 		mostExpensive.PrintCarDetails();
