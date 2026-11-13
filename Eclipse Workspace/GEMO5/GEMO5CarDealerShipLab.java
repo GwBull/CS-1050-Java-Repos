@@ -131,11 +131,13 @@ public class GEMO5CarDealerShipLab
 	}
 	// constructor to make a new car 
 	// if we want to make a new car we will need to use the constructor to make a new car
-	// for example if we want to make a new car we will need to use the constructor
+	// for example if we want to make a new car we will need to use this constructor
 	// to make a new car we will use the constructor car(String make,String Model,Double Price);
 	// this will create a new car with the make, model and price that we specify when we call the constructor
 	// think of the car data type as a blank it start with blank model make price
-	//
+	// we need this instead of making a blank car and setting make, model and price one by one,
+	// because the constructor fills them all in at once so every car starts complete.
+	// this.model essentially say in this instance of a car set each field  like make model an dprice to the valuve that was pass in 
 
 	 // get price method 
 	  double getPrice(){
@@ -167,7 +169,6 @@ public class GEMO5CarDealerShipLab
 				  
 	}
 
-	
 	  
 	public void PrintCarDetails() {
 		
