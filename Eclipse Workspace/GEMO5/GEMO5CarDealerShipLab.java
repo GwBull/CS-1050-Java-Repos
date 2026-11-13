@@ -182,21 +182,13 @@ public class GEMO5CarDealerShipLab
 	// it needs to print out all of the car because this just prints out one 
 	// leads to displayAll car method to print out 
 		
-
 	}
 
 }
-	
 
 	// end of the car class
-	// this is a print method that will print out the details of the car to the console
-	// if we want to print out the details of the car we will need to use the PrintCarDetails method to access it from the car class
-	// for example printCarDetails() is a method that will 
 	
-	// print out to console make models and price 
 	// start the dealer class
-
-
 	
 	class Dealership
 
