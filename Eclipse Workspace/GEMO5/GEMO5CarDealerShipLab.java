@@ -48,7 +48,7 @@ public class GEMO5CarDealerShipLab
 		// uses the add car method to add a car to the dealer ships data type in the array 
 		
 
-        System.out.println("----------------- Dealership Details ----------------- ");
+        System.out.println("----------------- DEALERSHIP DETAILS ----------------- ");
         Dealership1.printDealershipDetails();
 
         System.out.println("----------------- ALL CAR INVENTORY ----------------- ");
