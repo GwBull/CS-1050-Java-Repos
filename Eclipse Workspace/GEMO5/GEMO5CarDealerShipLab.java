@@ -119,7 +119,7 @@ public class GEMO5CarDealerShipLab
 	// make it private so that it can only be accessed by the car class
 	//to get the model of the car we will need to use a get method to access it from the car class
 	// for example if we want to get the model of the car we will need to use the getModel method to access it from the car class
-	// get.make and get.model are methods that will be used to access the make and model of the car from the car class
+	// get.make and get.model are methods that will be used to access the make and model of the car from the car class that if called from main would return the value back to the main
 	
 	public Car(String make,String model,double price)
 	// constructor to make a new car
@@ -139,6 +139,8 @@ public class GEMO5CarDealerShipLab
 	// because the constructor fills them all in at once so every car starts complete.
 	// this.model essentially say in this instance of a car set each field  like make model an dprice to the valuve that was pass in 
 	// example: new Car("Toyota", "Camry", 25000) means this.model = "Camry" for that car
+	// so if we say this.printcardetails this would print out all the car details to the console
+	// it assumes that the car we just created is .this car 
 
 	 // get price method 
 	  double getPrice(){
