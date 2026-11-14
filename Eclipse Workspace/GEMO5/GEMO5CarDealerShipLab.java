@@ -22,6 +22,7 @@ public class GEMO5CarDealerShipLab
 		//String absoluteFilePath = gradeFile.getAbsolutePath(); 
 		
 		// this will be equal to the file path located on the computer where the txt file will be 
+	
 
 		Scanner KeyboardInput = new Scanner(System.in); 
 
