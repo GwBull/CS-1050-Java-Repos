@@ -12,7 +12,7 @@ public class DealershipFileTest
 	{
 		File outputFile = new File("cars_output.txt");
 		
-		//construct a reference to a file called cars output.txt
+		//construct a reference to a file called cars output.txt this just prints out where it is 
 				
 		String absoluteFilePath = gradeFile.getAbsolutePath(); 
 				

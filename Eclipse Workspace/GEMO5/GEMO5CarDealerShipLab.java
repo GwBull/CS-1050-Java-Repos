@@ -23,6 +23,7 @@ public class GEMO5CarDealerShipLab
 		//String absoluteFilePath = gradeFile.getAbsolutePath(); 
 		
 		// this will be equal to the file path located on the computer where the txt file will be 
+	
 
 		Scanner KeyboardInput = new Scanner(System.in); 
 
@@ -45,26 +46,24 @@ public class GEMO5CarDealerShipLab
 
 		Dealership Dealership1 = AddDealer(KeyboardInput);
 		
-		// adds a dealer ship to position 0 in the all dealer ships array 
         
 		// uses the add car method to add a car to the dealer ships data type in the array 
 		
 
-        System.out.println("----------------- Dealership Details ----------------- ");
+        System.out.println("----------------- DEALERSHIP DETAILS ----------------- ");
         Dealership1.printDealershipDetails();
 
         System.out.println("----------------- ALL CAR INVENTORY ----------------- ");
         Dealership1.displayAllCars(allcars);
 		// displays all of the inventory in dealer ship in array position 0 
         // starts the most expensive car 
+		System.out.println("----------------- MOST EXPENSIVE CAR INVENTORY ----------------- ");
 		Car mostExpensive = Dealership1.getMostExpensiveCar(allcars);	
 		
 		mostExpensive.PrintCarDetails();
 		// gets the most expensive car from dealer ship in position array [0]
 		
-		
 	}
-
 
 	// end of main class
 
@@ -91,9 +90,6 @@ public class GEMO5CarDealerShipLab
 	// creates a new dealer ship that 
 	// assigns the values from the user above into the dealer ship
 
-	
-
-		
 }
 
 	// these are methods that will need to called into main to get the input from the user
@@ -125,7 +121,7 @@ public class GEMO5CarDealerShipLab
 	// make it private so that it can only be accessed by the car class
 	//to get the model of the car we will need to use a get method to access it from the car class
 	// for example if we want to get the model of the car we will need to use the getModel method to access it from the car class
-	// get.make and get.model are methods that will be used to access the make and model of the car from the car class
+	// get.make and get.model are methods that will be used to access the make and model of the car from the car class that if called from main would return the value back to the main
 	
 	public Car(String make,String model,double price)
 	// constructor to make a new car
@@ -137,11 +133,16 @@ public class GEMO5CarDealerShipLab
 	}
 	// constructor to make a new car 
 	// if we want to make a new car we will need to use the constructor to make a new car
-	// for example if we want to make a new car we will need to use the constructor
+	// for example if we want to make a new car we will need to use this constructor
 	// to make a new car we will use the constructor car(String make,String Model,Double Price);
 	// this will create a new car with the make, model and price that we specify when we call the constructor
 	// think of the car data type as a blank it start with blank model make price
-	//
+	// we need this instead of making a blank car and setting make, model and price one by one,
+	// because the constructor fills them all in at once so every car starts complete.
+	// this.model essentially say in this instance of a car set each field  like make model an dprice to the valuve that was pass in 
+	// example: new Car("Toyota", "Camry", 25000) means this.model = "Camry" for that car
+	// so if we say this.printcardetails this would print out all the car details to the console
+	// it assumes that the car we just created is .this car 
 
 	 // get price method 
 	  double getPrice(){
@@ -154,7 +155,6 @@ public class GEMO5CarDealerShipLab
 	  // this will get the price of the car from the car class and store it in the variable price in the main method
 	  // we can then use the variable price that is stored back into the main
 	  
-			  
 	}
 	  // get make method 
 	  String getMake(){
@@ -174,7 +174,6 @@ public class GEMO5CarDealerShipLab
 				  
 	}
 
-	
 	  
 	public void PrintCarDetails() {
 		
@@ -189,21 +188,13 @@ public class GEMO5CarDealerShipLab
 	// it needs to print out all of the car because this just prints out one 
 	// leads to displayAll car method to print out 
 		
-
 	}
 
 }
-	
 
 	// end of the car class
-	// this is a print method that will print out the details of the car to the console
-	// if we want to print out the details of the car we will need to use the PrintCarDetails method to access it from the car class
-	// for example printCarDetails() is a method that will 
 	
-	// print out to console make models and price 
 	// start the dealer class
-
-
 	
 	class Dealership
 
