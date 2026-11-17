@@ -294,7 +294,7 @@ public class GEMO5CarDealerShipLab
 	    // - allDealerships[1] picks Tom's Dealer from the array
 	    // - .AddCar(******) calls this method on that dealer ship
 	    // - allcars[0] (the Toyota Tacoma) is passed into the method as newCar
-	    // Each call that succeeds raises currentlot by 1, so calling it
+	    // Each call that succeeds raises current lot by 1, so calling it
 	    // again with allcars[1] would add the Subaru as well.
 		// we need this for the main method to create a new car 
 		
